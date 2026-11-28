@@ -5,10 +5,11 @@ import hashlib,json,subprocess,tempfile
 ROOT=Path(__file__).resolve().parents[2]
 SRC=ROOT/'distribution/jcdrbox-macro-management'
 # Unpublished candidate chain: validate against previous successful immutable report.
-manifest=json.loads((ROOT/'distribution/jcdrbox-auto-box-mode/output/build-report.json').read_text())
+manifest=json.loads((ROOT/'approved22/distribution/jcdrbox-auto-box-mode/output/build-report.json').read_text())
 assert manifest['version']=='JB26.3.22' and manifest['base']=='JB26.3.21'
-BASE=ROOT/'distribution/jcdrbox-auto-box-mode/output/JCDRbox_JB26.3.22_Auto_Box_Mode_TEST.zip'
+BASE=ROOT/'approved22/distribution/jcdrbox-auto-box-mode/output/JCDRbox_JB26.3.22_Auto_Box_Mode_TEST.zip'
 SHA=manifest['sha256']
+assert SHA=='4476110b135b23a950e256c7eb885f61327cbd019a6dbb3f277229eaa78deea2'
 OUT=SRC/'output';OUT.mkdir(exist_ok=True)
 TARGET=OUT/'JCDRbox_JB26.3.23_Macro_Management_TEST.zip'
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -111,11 +112,11 @@ with ZipFile(TARGET) as out,tempfile.TemporaryDirectory() as temp:
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-team-invite/test_tm_ui.lua'),str(Path(temp)/'TeamPlannerUI.lua')],check=True)
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-team-invite/test_invite.lua'),str(Path(temp)/'TeamPlanner.lua')],check=True)
     (Path(temp)/'Core.lua').write_bytes(out.read('HaploBox/Core.lua'))
-    subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-legacy-accept/test_accept.lua'),str(Path(temp)/'CharacterManagement.lua'),str(Path(temp)/'Core.lua')],check=True)
+    subprocess.run(['lua5.1',str(ROOT/'approved20a/distribution/jcdrbox-party-loot-fix/test_accept.lua'),str(Path(temp)/'CharacterManagement.lua'),str(Path(temp)/'Core.lua')],check=True)
     (Path(temp)/'ControlBar.lua').write_bytes(out.read('HaploBox/ControlBar.lua'))
     (Path(temp)/'Party.lua').write_bytes(out.read('HaploBox/Party.lua'))
     (Path(temp)/'Gameplay.lua').write_bytes(out.read('HaploBox/Gameplay.lua'))
-    subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-party-loot/test_party_loot.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua'),str(Path(temp)/'RegisterSync.lua'),str(Path(temp)/'ControlBar.lua')],check=True)
+    subprocess.run(['lua5.1',str(ROOT/'approved20a/distribution/jcdrbox-party-loot-fix/test_party_loot.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua'),str(Path(temp)/'RegisterSync.lua'),str(Path(temp)/'ControlBar.lua')],check=True)
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-auto-roles/test_roles.lua'),str(Path(temp)/'TeamPlanner.lua'),str(Path(temp)/'Core.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua')],check=True)
     (Path(temp)/'BoxMode.lua').write_bytes(out.read('HaploBox/BoxMode.lua'))
     (Path(temp)/'Gameplay.lua').write_bytes(out.read('HaploBox/Gameplay.lua'))
