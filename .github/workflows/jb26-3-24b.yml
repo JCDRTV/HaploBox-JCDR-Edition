@@ -1,0 +1,50 @@
+name: JB26.3.24b Smart Assist
+on:
+  push:
+    branches: [dev/jb26.3.24b-assist-migration]
+    paths: ['distribution/jcdrbox-assist-migration/build.py', 'distribution/jcdrbox-assist-migration/test_migration.lua', '.github/workflows/jb26-3-24b.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: b479c8557b5f5a1cd6265fc6ca4b6525ee119362
+          path: approved20a
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y lua5.1 lua-bitop
+          python3 distribution/jcdrbox-assist-migration/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JB26.3.24b-TEST
+          path: distribution/jcdrbox-assist-migration/output/
+      - name: Save tested candidate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f distribution/jcdrbox-assist-migration/output/
+          git diff --cached --quiet || git commit -m "JB26.3.24b verified smart assist candidate"
+          git push origin HEAD:dev/jb26.3.24b-assist-migration
+      - name: Publish verified TEST manifest only
+        run: |
+          git fetch origin main
+          git worktree add --detach /tmp/jb24b-publish origin/main
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          report=json.loads(pathlib.Path('distribution/jcdrbox-assist-migration/output/build-report.json').read_text())
+          sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          p=pathlib.Path('/tmp/jb24b-publish/distribution/test/manifest.json')
+          m=json.loads(p.read_text())
+          assert m['version']=='JB26.3.24a' and m['channel']=='test'
+          assert m['sha256']==report['base_sha256']
+          m.update(version='JB26.3.24b',sha256=report['sha256'],zip_url=f'https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/{sha}/distribution/jcdrbox-assist-migration/output/JCDRbox_JB26.3.24b_Assist_Migration_TEST.zip',notes='Existing HB Assist macro migration; automated tests passed; ingame acceptance open. STABLE unchanged.')
+          p.write_text(json.dumps(m,indent=2)+'\n')
+          PY
+          git -C /tmp/jb24b-publish add distribution/test/manifest.json
+          git -C /tmp/jb24b-publish commit -m "Publish verified JB26.3.24b TEST only"
+          git -C /tmp/jb24b-publish push origin HEAD:main
