@@ -5,10 +5,11 @@ import hashlib,json,subprocess,tempfile
 ROOT=Path(__file__).resolve().parents[2]
 SRC=ROOT/'distribution/jcdrbox-auto-box-mode'
 # Unpublished candidate chain: validate against previous successful immutable report.
-manifest=json.loads((ROOT/'distribution/jcdrbox-auto-roles/output/build-report.json').read_text())
-assert manifest['version']=='JB26.3.21' and manifest['base']=='JB26.3.20'
-BASE=ROOT/'distribution/jcdrbox-auto-roles/output/JCDRbox_JB26.3.21_Auto_Roles_TEST.zip'
+manifest=json.loads((ROOT/'approved21/distribution/jcdrbox-auto-roles/output/build-report.json').read_text())
+assert manifest['version']=='JB26.3.21' and manifest['base']=='JB26.3.20a'
+BASE=ROOT/'approved21/distribution/jcdrbox-auto-roles/output/JCDRbox_JB26.3.21_Auto_Roles_TEST.zip'
 SHA=manifest['sha256']
+assert SHA=='72401e5c2233b521d6fd44987ddb7ca4ee8c15d7777426ea1aa8b0b5ebdb7299'
 OUT=SRC/'output';OUT.mkdir(exist_ok=True)
 TARGET=OUT/'JCDRbox_JB26.3.22_Auto_Box_Mode_TEST.zip'
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -65,10 +66,10 @@ with ZipFile(TARGET) as out,tempfile.TemporaryDirectory() as temp:
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-team-invite/test_tm_ui.lua'),str(Path(temp)/'TeamPlannerUI.lua')],check=True)
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-team-invite/test_invite.lua'),str(Path(temp)/'TeamPlanner.lua')],check=True)
     (Path(temp)/'Core.lua').write_bytes(out.read('HaploBox/Core.lua'))
-    subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-legacy-accept/test_accept.lua'),str(Path(temp)/'CharacterManagement.lua'),str(Path(temp)/'Core.lua')],check=True)
+    subprocess.run(['lua5.1',str(ROOT/'approved20a/distribution/jcdrbox-party-loot-fix/test_accept.lua'),str(Path(temp)/'CharacterManagement.lua'),str(Path(temp)/'Core.lua')],check=True)
     (Path(temp)/'ControlBar.lua').write_bytes(out.read('HaploBox/ControlBar.lua'))
     (Path(temp)/'Party.lua').write_bytes(out.read('HaploBox/Party.lua'))
-    subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-party-loot/test_party_loot.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua'),str(Path(temp)/'RegisterSync.lua'),str(Path(temp)/'ControlBar.lua')],check=True)
+    subprocess.run(['lua5.1',str(ROOT/'approved20a/distribution/jcdrbox-party-loot-fix/test_party_loot.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua'),str(Path(temp)/'RegisterSync.lua'),str(Path(temp)/'ControlBar.lua')],check=True)
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-auto-roles/test_roles.lua'),str(Path(temp)/'TeamPlanner.lua'),str(Path(temp)/'Core.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua')],check=True)
     subprocess.run(['lua5.1',str(SRC/'test_box.lua'),str(Path(temp)/'BoxMode.lua'),str(Path(temp)/'Gameplay.lua')],check=True)
 report={'version':'JB26.3.22','base':'JB26.3.21','base_sha256':SHA,'sha256':digest(TARGET),'unchanged_files':len(original)-len(mods),'modified_files':list(mods),'status':'CM-only automatic local BOX mode; normal OFF in solo/guest/raid, combat defer, local manual override, legacy remote switching retired; candidate only'}
