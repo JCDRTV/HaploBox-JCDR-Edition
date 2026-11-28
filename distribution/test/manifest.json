@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.22",
+  "version": "JB26.3.23",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/2bba8632e7762f8a68d84049383f6be281fc0c5c/distribution/jcdrbox-auto-box-mode/output/JCDRbox_JB26.3.22_Auto_Box_Mode_TEST.zip",
-  "sha256": "4476110b135b23a950e256c7eb885f61327cbd019a6dbb3f277229eaa78deea2",
-  "notes": "Auto Box Mode on published JB26.3.21; automated tests passed; ingame acceptance open. F1 issue deferred to .25; STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/a22ceb6b413c004d28bcb88314261adc06fdacde/distribution/jcdrbox-macro-management/output/JCDRbox_JB26.3.23_Macro_Management_TEST.zip",
+  "sha256": "c8ea9804a67bbf437d4ad88e2c1f7e5ca6d74ed7a96fe958e9832b0a6c29b1a4",
+  "notes": "Macro Management on accepted JB26.3.22; automated tests passed; ingame acceptance open. F1 issue deferred to .25; STABLE unchanged."
 }
