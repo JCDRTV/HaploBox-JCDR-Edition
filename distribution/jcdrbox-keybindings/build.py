@@ -22,8 +22,6 @@ with ZipFile(BASE) as old:
     b=original[box].decode()
     b=replace(b,r'return profile=="on" and "#showtooltip\n/assist party1" or "#showtooltip\n/stopmacro"',r'return "#showtooltip\n/assist party1"')
     # Migrate already-owned F3 macro bodies, never custom edits.
-    anchor='        else\n            local nextBody='
-    assert b.count(anchor)==1
     # Override the selected body after ownership validation, including stored old profiles.
     import re
     b,n=re.subn(r'(\s+if type\(nextBody\)~="string")',lambda m:'\n            if entry.kind=="boxassist" and not entry.legacyBody then nextBody="#showtooltip\\n/assist party1" end'+m[1],b,count=1)
