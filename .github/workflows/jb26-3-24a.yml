@@ -1,0 +1,50 @@
+name: JB26.3.24a Smart Assist
+on:
+  push:
+    branches: [dev/jb26.3.24a-keybindings]
+    paths: ['distribution/jcdrbox-keybindings/build.py', 'distribution/jcdrbox-keybindings/test_assist.lua', 'distribution/jcdrbox-keybindings/test_box.lua', '.github/workflows/jb26-3-24a.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: b479c8557b5f5a1cd6265fc6ca4b6525ee119362
+          path: approved20a
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y lua5.1 lua-bitop
+          python3 distribution/jcdrbox-keybindings/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JB26.3.24a-TEST
+          path: distribution/jcdrbox-keybindings/output/
+      - name: Save tested candidate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f distribution/jcdrbox-keybindings/output/
+          git diff --cached --quiet || git commit -m "JB26.3.24a verified smart assist candidate"
+          git push origin HEAD:dev/jb26.3.24a-keybindings
+      - name: Publish verified TEST manifest only
+        run: |
+          git fetch origin main
+          git worktree add --detach /tmp/jb24a-publish origin/main
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          report=json.loads(pathlib.Path('distribution/jcdrbox-keybindings/output/build-report.json').read_text())
+          sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          p=pathlib.Path('/tmp/jb24a-publish/distribution/test/manifest.json')
+          m=json.loads(p.read_text())
+          assert m['version']=='JB26.3.24' and m['channel']=='test'
+          assert m['sha256']==report['base_sha256']
+          m.update(version='JB26.3.24a',sha256=report['sha256'],zip_url=f'https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/{sha}/distribution/jcdrbox-keybindings/output/JCDRbox_JB26.3.24a_Keybindings_TEST.zip',notes='Fixed F3 macro; mixed parties retain BOX; automated tests passed; ingame acceptance open. STABLE unchanged.')
+          p.write_text(json.dumps(m,indent=2)+'\n')
+          PY
+          git -C /tmp/jb24a-publish add distribution/test/manifest.json
+          git -C /tmp/jb24a-publish commit -m "Publish verified JB26.3.24a TEST only"
+          git -C /tmp/jb24a-publish push origin HEAD:main
