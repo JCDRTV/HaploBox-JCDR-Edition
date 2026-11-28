@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.24a",
+  "version": "JB26.3.24b",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/6af958de302028de833f8a6bfd41544cbef3c7a0/distribution/jcdrbox-keybindings/output/JCDRbox_JB26.3.24a_Keybindings_TEST.zip",
-  "sha256": "65e5a3c4a53d6b7418385656af80dffb6890f665b4116b89f72337aa91a03571",
-  "notes": "Fixed F3 macro; mixed parties retain BOX; automated tests passed; ingame acceptance open. STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/cf3969c36f676d642301b63fddf2745b6d9297e4/distribution/jcdrbox-assist-migration/output/JCDRbox_JB26.3.24b_Assist_Migration_TEST.zip",
+  "sha256": "476080f4af9d8c478f675cc8c07a9c26ce444d325937227a97c7044b17c6a7a8",
+  "notes": "Existing HB Assist macro migration; automated tests passed; ingame acceptance open. STABLE unchanged."
 }
