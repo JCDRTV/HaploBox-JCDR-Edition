@@ -1,8 +1,8 @@
 {
   "version": "JB26.3.21",
-  "base": "JB26.3.20",
-  "base_sha256": "e736374406c113b04fa09fa7a8f7a5dabee19bef2d778c290f72300de76a573f",
-  "sha256": "09cf9fd4517c9ceb625fea1a063d72e07adcd408bbf24b0d818037e3b54c960a",
+  "base": "JB26.3.20a",
+  "base_sha256": "536ae8585867459b55a43c3e9032193b74f80d20b08ccbcb1c425f9391b7bf37",
+  "sha256": "72401e5c2233b521d6fd44987ddb7ca4ee8c15d7777426ea1aa8b0b5ebdb7299",
   "unchanged_files": 177,
   "modified_files": [
     "HaploBox/HaploBox.toc",
