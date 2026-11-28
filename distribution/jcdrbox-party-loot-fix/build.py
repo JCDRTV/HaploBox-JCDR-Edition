@@ -94,6 +94,8 @@ with ZipFile(TARGET) as out,tempfile.TemporaryDirectory() as temp:
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-team-invite/test_invite.lua'),str(Path(temp)/'TeamPlanner.lua')],check=True)
     (Path(temp)/'Core.lua').write_bytes(out.read('HaploBox/Core.lua'))
     subprocess.run(['lua5.1',str(SRC/'test_accept.lua'),str(Path(temp)/'CharacterManagement.lua'),str(Path(temp)/'Core.lua')],check=True)
+    for name in ('Party.lua','Gameplay.lua','RegisterSync.lua','ControlBar.lua'):
+        (Path(temp)/name).write_bytes(out.read('HaploBox/'+name))
     subprocess.run(['lua5.1',str(SRC/'test_party_loot.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua'),str(Path(temp)/'RegisterSync.lua'),str(Path(temp)/'ControlBar.lua')],check=True)
 
 report={'version':'JB26.3.20a','base':'JB26.3.20','base_sha256':SHA,'sha256':digest(TARGET),'modified_files':list(mods),'unchanged_files':len(original)-len(mods)}
