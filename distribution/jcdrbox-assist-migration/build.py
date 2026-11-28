@@ -76,7 +76,7 @@ with ZipFile(TARGET) as out,tempfile.TemporaryDirectory() as temp:
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-auto-roles/test_roles.lua'),str(Path(temp)/'TeamPlanner.lua'),str(Path(temp)/'Core.lua'),str(Path(temp)/'Party.lua'),str(Path(temp)/'Gameplay.lua')],check=True)
     (Path(temp)/'BoxMode.lua').write_bytes(out.read('HaploBox/BoxMode.lua'))
     (Path(temp)/'Gameplay.lua').write_bytes(out.read('HaploBox/Gameplay.lua'))
-    subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-keybindings/test_box.lua'),str(Path(temp)/'BoxMode.lua'),str(Path(temp)/'Gameplay.lua')],check=True)
+    subprocess.run(['lua5.1',str(SRC/'test_box.lua'),str(Path(temp)/'BoxMode.lua'),str(Path(temp)/'Gameplay.lua')],check=True)
     (Path(temp)/'MacroLibrary.lua').write_bytes(out.read('HaploBox/MacroLibrary.lua'))
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-macro-management/test_macro.lua'),str(Path(temp)/'MacroLibrary.lua')],check=True)
     subprocess.run(['lua5.1',str(ROOT/'distribution/jcdrbox-keybindings/test_assist.lua'),str(Path(temp)/'BoxMode.lua')],check=True)
