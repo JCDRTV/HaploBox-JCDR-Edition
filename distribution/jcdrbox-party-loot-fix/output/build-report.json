@@ -1,0 +1,12 @@
+{
+  "version": "JB26.3.20a",
+  "base": "JB26.3.20",
+  "base_sha256": "e736374406c113b04fa09fa7a8f7a5dabee19bef2d778c290f72300de76a573f",
+  "sha256": "536ae8585867459b55a43c3e9032193b74f80d20b08ccbcb1c425f9391b7bf37",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/Core.lua",
+    "HaploBox/Gameplay.lua"
+  ],
+  "unchanged_files": 179
+}
