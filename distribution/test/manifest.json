@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.20",
+  "version": "JB26.3.20a",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/ca27ed7406e366c0dc3d5d4cba981c71a4573fa5/distribution/jcdrbox-party-loot/output/JCDRbox_JB26.3.20_Party_Loot_TEST.zip",
-  "sha256": "e736374406c113b04fa09fa7a8f7a5dabee19bef2d778c290f72300de76a573f",
-  "notes": "JB26.3.20: live Party Frames ordered by active Team Management POS using GUIDs, guests appended; existing register change hooks refresh layout, combat-safe. Auto Loot uses CM registered GUID/account trust only: FFA for owned party, Group Loot for outsiders, real leader only; manual OFF respected, combat exit and leader change recheck. Invite/Accept unchanged. No new polling. Automated tests passed; ingame acceptance open. STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/b479c8557b5f5a1cd6265fc6ca4b6525ee119362/distribution/jcdrbox-party-loot-fix/output/JCDRbox_JB26.3.20a_Party_Loot_Fix_TEST.zip",
+  "sha256": "536ae8585867459b55a43c3e9032193b74f80d20b08ccbcb1c425f9391b7bf37",
+  "notes": "JB26.3.20a TEST: delayed invite popup cleanup and external party loot transition fixes. Automated tests passed; ingame acceptance open. STABLE unchanged."
 }
