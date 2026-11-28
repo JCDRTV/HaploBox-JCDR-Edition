@@ -1,0 +1,12 @@
+{
+  "version": "JB26.3.24b",
+  "base": "JB26.3.24a",
+  "base_sha256": "65e5a3c4a53d6b7418385656af80dffb6890f665b4116b89f72337aa91a03571",
+  "sha256": "476080f4af9d8c478f675cc8c07a9c26ce444d325937227a97c7044b17c6a7a8",
+  "unchanged_files": 180,
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/BoxMode.lua"
+  ],
+  "status": "Explicit existing HB Assist migration; ingame acceptance open"
+}
