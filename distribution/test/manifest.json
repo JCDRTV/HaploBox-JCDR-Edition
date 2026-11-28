@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.21",
+  "version": "JB26.3.22",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/c1aec251dd4eb7a955e65f4c0a815e5e57b51c56/distribution/jcdrbox-auto-roles/output/JCDRbox_JB26.3.21_Auto_Roles_TEST.zip",
-  "sha256": "72401e5c2233b521d6fd44987ddb7ca4ee8c15d7777426ea1aa8b0b5ebdb7299",
-  "notes": "Auto Roles on approved JB26.3.20a; automated tests passed; ingame acceptance open. STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/2bba8632e7762f8a68d84049383f6be281fc0c5c/distribution/jcdrbox-auto-box-mode/output/JCDRbox_JB26.3.22_Auto_Box_Mode_TEST.zip",
+  "sha256": "4476110b135b23a950e256c7eb885f61327cbd019a6dbb3f277229eaa78deea2",
+  "notes": "Auto Box Mode on published JB26.3.21; automated tests passed; ingame acceptance open. F1 issue deferred to .25; STABLE unchanged."
 }
