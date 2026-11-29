@@ -1,0 +1,10 @@
+{
+  "version": "JB26.3.25",
+  "base_sha256": "476080f4af9d8c478f675cc8c07a9c26ce444d325937227a97c7044b17c6a7a8",
+  "sha256": "3066cc5ea89f663bd2371707ce798f4622c81c1ba4a786f3ab260a03a361ad25",
+  "lua_5_1_syntax": "PASS",
+  "core_mock_tests": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
