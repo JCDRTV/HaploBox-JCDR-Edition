@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.24b",
+  "version": "JB26.3.25",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/cf3969c36f676d642301b63fddf2745b6d9297e4/distribution/jcdrbox-assist-migration/output/JCDRbox_JB26.3.24b_Assist_Migration_TEST.zip",
-  "sha256": "476080f4af9d8c478f675cc8c07a9c26ce444d325937227a97c7044b17c6a7a8",
-  "notes": "Existing HB Assist macro migration; automated tests passed; ingame acceptance open. STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/1beebebed01c53c529b336146939a01cace1ed78/distribution/jcdrbox-profession-core/output/JCDRbox_JB26.3.25_Profession_Core_TEST.zip",
+  "sha256": "3066cc5ea89f663bd2371707ce798f4622c81c1ba4a786f3ab260a03a361ad25",
+  "notes": "Team-driven Profession Core; twelve profession cards, saved team GUID snapshots, event-driven sync, Management-style UI. Lua 5.1 syntax, mocked core tests and ZIP CRC pass. Ingame acceptance open. STABLE unchanged."
 }
