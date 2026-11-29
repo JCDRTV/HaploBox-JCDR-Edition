@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.25",
+  "version": "JB26.3.26",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/1beebebed01c53c529b336146939a01cace1ed78/distribution/jcdrbox-profession-core/output/JCDRbox_JB26.3.25_Profession_Core_TEST.zip",
-  "sha256": "3066cc5ea89f663bd2371707ce798f4622c81c1ba4a786f3ab260a03a361ad25",
-  "notes": "Team-driven Profession Core; twelve profession cards, saved team GUID snapshots, event-driven sync, Management-style UI. Lua 5.1 syntax, mocked core tests and ZIP CRC pass. Ingame acceptance open. STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/e4c5f5d8ee750fbbc7499f24ea4778fceadf8624/distribution/jcdrbox-quality-performance/output/JCDRbox_JB26.3.26_Quality_Performance_TEST.zip",
+  "sha256": "6b318c434294aa46561b6e655fda6048c31dc60f7e1673d31775354dbb127ff9",
+  "notes": "Repair Macros button; conservative character-only macro registry recovery on BOX ON; profession sync while a team member has a window open; icons, red training cap, green 300/300. Lua syntax, mocked macro/sync tests, BOX regression and ZIP CRC pass. Ingame acceptance open. STABLE unchanged."
 }
