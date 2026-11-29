@@ -1,0 +1,22 @@
+{
+  "version": "JB26.3.26",
+  "base": "1beebebed01c53c529b336146939a01cace1ed78",
+  "base_sha256": "3066cc5ea89f663bd2371707ce798f4622c81c1ba4a786f3ab260a03a361ad25",
+  "sha256": "6b318c434294aa46561b6e655fda6048c31dc60f7e1673d31775354dbb127ff9",
+  "modified_files": [
+    "HaploBox/BoxMode.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/MacroLibrary.lua",
+    "HaploBox/ProfessionGuide/Core.lua",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/UI.lua"
+  ],
+  "unchanged_files": 176,
+  "lua_5_1_syntax": "PASS",
+  "profession_sync_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
