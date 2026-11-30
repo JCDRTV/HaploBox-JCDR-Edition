@@ -60,7 +60,7 @@ local function roster()
             ids[#ids+1]=r.guid;byGUID[r.guid]=r
         end
     end
-    return table.concat(ids,"/"),ids,byGUID
+    return tostring(team and (team.id or team.name) or "").."/"..table.concat(ids,"/"),ids,byGUID
 end
 function S.TeamChanged()
     local key,ids,members=roster()
@@ -126,7 +126,7 @@ function S.Sync()
     local g=me()
     if not g or not S.members[g] then return false end
     S.RefreshLocal()
-    S.remote={};serial=serial+1
+    S.remote={};S.preview=true;serial=serial+1
     local r={id=g.."-"..now().."-"..serial,teamKey=S.teamKey,targets={},index=0}
     for _,id in ipairs(S.ids) do if id~=g and online(id) then r.targets[#r.targets+1]=id end end
     S.round=r
@@ -237,6 +237,7 @@ function S.InstallCallbacks()
 end
 function S.Init()
     S.TeamChanged();S.InstallCallbacks();S.RefreshLocal()
+    if S.InstallTooltip then S.InstallTooltip() end
 end
 local events=CreateFrame("Frame")
 for _,e in ipairs({"ADDON_LOADED","PLAYER_ENTERING_WORLD","TRADE_SHOW","TRADE_CLOSED"}) do pcall(events.RegisterEvent,events,e) end
@@ -253,7 +254,9 @@ if SlashCmdList then
         msg=(msg or ""):lower():match("^%s*(.-)%s*$")
         if msg=="cancel" then S.Cancel();print("Team Inventory: cancelled")
         elseif msg=="skip" then S.Skip()
-        elseif msg=="status" then print("Team Inventory: "..(S.round and "sampling" or "idle").."; cached snapshots")
+        elseif msg=="hide" then S.preview=false;print("Team Inventory: preview hidden")
+        elseif msg=="show" then S.preview=true
+        elseif msg=="status" then print("Team Inventory: "..(S.round and "sampling member "..S.round.index.."/"..#S.round.targets..", chunk "..S.round.chunk or "idle").."; cached snapshots")
         else S.Sync() end
     end
     S.OnStatus=function(msg) print(msg) end
