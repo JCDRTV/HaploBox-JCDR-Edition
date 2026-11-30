@@ -1,0 +1,3 @@
+# JB26.3.30 — Universal Management Style
+
+Exact .29 ZIP. Central MenuStyle 30px title, 24px slots, 6px spacing, five original transparent TGA icons. Existing locks and close handlers restyled; Party header gains working local lock using existing setter and Quick Menu open/closed grid; no X. Management, legacy Team Management, Profession Advisor/Guide, Config, Options, Macro/Keybindings, Loot Planner/Run, Weapon Sets and Quick Menu visual primitives updated. Existing saved positions, resize behavior, secure clicks and gameplay untouched. Windows without existing complete lock/resize functionality and docking deliberately deferred to .31; special run controls keep existing positions. Mini/HUD unchanged. Live visual acceptance open.
