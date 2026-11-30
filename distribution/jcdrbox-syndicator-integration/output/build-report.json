@@ -1,0 +1,36 @@
+{
+  "version": "JB26.3.35",
+  "base": "eceb1ae0275b52278c8a77c2361b51f5592d9d63",
+  "base_zip": "distribution/jcdrbox-material-engine/output/JCDRbox_JB26.3.34_Material_Engine_TEST.zip",
+  "base_sha256": "8f814c4abc14fc4ca42ef160c9a3f76a74846e60beb124383e8189a65f3d036c",
+  "sha256": "b020f318ca46e048e33addfebdc3a4c8aa4bb28f1f64a9b631cea239dac44043",
+  "recipe_database": "unchanged .34 (11 seed recipes)",
+  "inventory_policy": "explicit open/manual sync; no automatic bag events; cached bank separate",
+  "syndicator_mock": "PASS",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Core.lua",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/Materials.lua",
+    "HaploBox/ProfessionGuide/UI.lua"
+  ],
+  "new_files": [
+    "HaploBox/ProfessionGuide/Inventory.lua"
+  ],
+  "unchanged_files": 191,
+  "lua_5_1_syntax": "PASS",
+  "material_engine_mock": "PASS",
+  "leveling_guide_mock": "PASS",
+  "window_management_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "style_mock": "PASS",
+  "party_bars_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "startup_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "profession_sync_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
