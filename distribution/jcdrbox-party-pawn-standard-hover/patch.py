@@ -21,7 +21,14 @@ local function activeName(g)
 end
 local function eligible()
     local g=type(UnitGUID)=="function" and UnitGUID("player")
-    return TEAM[me()] and activeName(g)==me()
+    if not (TEAM[me()] and activeName(g)==me()) then return false end
+    local seen={}
+    for _,row in ipairs(activeRows()) do
+        local name=who(row.name)
+        if not name or seen[name] then return false end
+        seen[name]=true
+    end
+    return true
 end
 local function trustedSender(sender)
     local tm=HB.TeamManagement
@@ -144,7 +151,7 @@ local function begin(id,anchor,source,link)
         end
     end
     if session then stop() end
-    local scope=scopeOf and scopeOf(anchor,id)
+    local scope=scopeOf and itemString~="item:"..id and scopeOf(anchor,id) or nil
     Cache.Begin(scope)
     local old=attachments[anchor]
     local s={id=id,itemString=itemString,source=source,anchor=anchor,results=Cache.Get(itemString)}
@@ -194,6 +201,15 @@ scopeOf=function(tip,id)
 end
 local function professionOrigin(tip)''')
     r('    if not (alt() or inProfession) then return false end\n','')
+    # Prefer the exact tooltip hyperlink over a bare modern item ID if available.
+    r('    if not id then\n        local num=tonumber(hintID)',
+'''    if not id and type(tooltip.GetItem)=="function" then
+        local ok,_,candidate=pcall(tooltip.GetItem,tooltip)
+        local actual,full=safeItemLink(candidate)
+        if ok and actual and (not hintID or tonumber(hintID)==actual) then id,link=actual,full end
+    end
+    if not id then
+        local num=tonumber(hintID)''')
     # A non-item tooltip must not get an equipment score from unrelated focus.
     r('    id,link=fromBagButton(currentFocus())\n    if id then tooltipLastDetection="BAG_FOCUS";begin(id,tooltip,"BAG_FOCUS",link);return true end\n','')
     b('local altResyncToken=0','local function hookGameTooltip()', '')
@@ -222,6 +238,7 @@ local function professionOrigin(tip)''')
     b('local retryDelay={','local events=CreateFrame("Frame")','''local function refreshPending(p)
     if pending[p.key]~=p then return end
     pending[p.key]=nil
+    if not eligible() or not connectedNames()[p.requester] then return end
     local code,pct,req,lvl,why,owned=eval(p.id,p.itemString)
     if reply(p.requester,p.seq,p.id,code,pct,req,lvl,why,owned) then servedSinceChange=true end
 end
@@ -230,7 +247,7 @@ local function installInvalidationHooks()
     if type(hooksecurefunc)~="function" then return end
     for _,name in ipairs({"CloseAllBags","CloseBackpack","CloseBag",
         "PawnSetStatValue","PawnSetScaleVisible","PawnSetShowUpgradesForWeapons",
-        "PawnSetScaleNormalizationFactor","PawnDeleteScale","PawnAddScale","PawnResetProviderScales"}) do
+        "PawnSetScaleNormalizationFactor","PawnDeleteScale","PawnAddScale","PawnResetProviderScales","PawnOnInventoryChanged"}) do
         if not hooks[name] and type(_G[name])=="function" then
             local cb=name:sub(1,5)=="Close" and reset or invalidateLocal
             local ok=pcall(hooksecurefunc,name,cb)
