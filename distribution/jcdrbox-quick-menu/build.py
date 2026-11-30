@@ -271,7 +271,7 @@ with tempfile.TemporaryDirectory() as d,zipfile.ZipFile(target) as z:
         data=z.read("HaploBox/Media/jcdr-menu-"+n+".tga")
         assert len(data)==18+32*32*4 and struct.unpack("<HHBB",data[12:18])==(32,32,32,0x28)
         a=data[21::4];assert 0 in a and 255 in a and any(0<x<255 for x in a)
-    assert len({z.read("HaploBox/Media/jcdr-header-"+n+".tga") for n in icons})==7
+    assert len({z.read("HaploBox/Media/jcdr-menu-"+n+".tga") for n in icons})==7
     for name,commit,path,args in [
         ("test_style.lua",BASE_COMMIT,"distribution/jcdrbox-management-style/test_style.lua",[str(addon)]),
         ("test_bars.lua","7e575f758ef9f90f14f7622d7e97731b9996db83","distribution/jcdrbox-party-bars/test_bars.lua",[str(addon)]),
