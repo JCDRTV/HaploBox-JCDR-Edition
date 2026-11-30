@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.29",
+  "version": "JB26.3.30",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/7e575f758ef9f90f14f7622d7e97731b9996db83/distribution/jcdrbox-party-bars/output/JCDRbox_JB26.3.29_Party_Bars_TEST.zip",
-  "sha256": "eadef63ef5cf605f88ff82320a445984606a87594af75452e6248fc30a273fca",
-  "notes": "Party bars: HP +7px, full readable HP orange, white HP and XP text, turquoise 5SR marker in mana; unchanged row height and castbar. Lua syntax, geometry and previous regression mocks, ZIP CRC and SHA pass. Ingame acceptance open. Candidate only; main TEST stays .26, STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/657d747771fff73eca4284adc3a45ba9d8d0fd62/distribution/jcdrbox-management-style/output/JCDRbox_JB26.3.30_Management_Style_TEST.zip",
+  "sha256": "c51763437e8e5451355fea3a958e986c7477a53473c3e4a6c2d36119d48a0230",
+  "notes": "Universal Management Style: 30px shared titlebars, original five TGA icons, existing controls restyled, party lock and Quick Menu grid. Style, assets, Lua syntax and cumulative regressions PASS. Ingame acceptance open; docking and remaining lock/resize functionality deferred to .31. Candidate only; main TEST stays .26, STABLE unchanged."
 }
