@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.36",
+  "version": "JB26.3.37",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/66518f1b50e43479c67c19a8bc698389a00c5f91/distribution/jcdrbox-farming-guide/output/JCDRbox_JB26.3.36_Farming_Guide_TEST.zip",
-  "sha256": "f43f9aac786cd20e3182952b69da7a505db7e00f93efbaae226b23c511f3efa8",
-  "notes": "Integrated Leveling/Farming Guide, clickable material allocations, shared Sync Stock, independent windows, 18 intermediate recipes and 29 source entries (partial coverage). No new polling/tickers/bag broadcasts. Cached bank separate, unknown not zero. Lua 5.1 and actual UI mocks PASS; ingame OPEN. Party Pawn unchanged. Main TEST .26 and STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/045123ebab1ea831575d05c5248ced85cdedfa55/distribution/jcdrbox-profession-tooltip/output/JCDRbox_JB26.3.37_Profession_Tooltip_TEST.zip",
+  "sha256": "3ff2787e37bcd2e177cde6354fa4fef9c224cbe6c644fa4fb0eebe7d97011f50",
+  "notes": "Normal KEEP for known present/future material needs; CTRL modifier opens local adjacent profession details, SHIFT optional via /hbprofkey SHIFT; ALT reserved. Active-team cached skills, local skill event refresh, no hover network, no new polling/tickers. Pawn files byte-identical .36; existing profession sync unchanged. Partial recipe coverage, English-name match, live client acceptance OPEN. Lua/tooltip mocks and full prior regression PASS. Main TEST .26 and STABLE untouched."
 }
