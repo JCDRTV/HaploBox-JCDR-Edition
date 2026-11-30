@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.32",
+  "version": "JB26.3.33",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/60599434de2bea42857eddc53fae1ad193ec6136/distribution/jcdrbox-window-management/output/JCDRbox_JB26.3.32_Window_Management_TEST.zip",
-  "sha256": "6c5a45c0bf0b9d21415f809a0b04ed9aedf72f59b8867de465b192fbfe190ed3",
-  "notes": "Independent window opening chain, optional Shift-click docking, saved position/scale/lock, fixed layout scale grip and native Management/Loot resize. Party position and secure handlers unchanged. Specialized HUD/run overlays retain existing controls. Offline CI PASS; ingame OPEN. Main TEST and STABLE not changed."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/aa0ecae2749b0ecdca56e356bd400499245ba1a7/distribution/jcdrbox-profession-guide/output/JCDRbox_JB26.3.33_Profession_Guide_TEST.zip",
+  "sha256": "559883c199643654a42d2e2efd2d33daf0d7eade4d8e1c2d346d80f5335dd4b9",
+  "notes": "160 source-backed Forever leveling steps, 12 professions 1-300; explicit active-team character selection, current objective, trainer/cap guidance and manual browse. Full-range material estimates; offline CI PASS; ingame OPEN. Main TEST and STABLE not changed."
 }
