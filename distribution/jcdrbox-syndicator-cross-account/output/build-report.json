@@ -1,0 +1,43 @@
+{
+  "version": "JB26.3.39",
+  "base": "47bb81e74850de1655393a35f224a4f6688951fc",
+  "base_zip": "distribution/jcdrbox-party-pawn-standard-hover/output/JCDRbox_JB26.3.38_Party_Pawn_Standard_Hover_TEST.zip",
+  "base_sha256": "865da2d048d2a1ae7d61157ce5f9ea9602ef039a9663b363b2312e15713604f0",
+  "sha256": "127c24cdbcc6c6d348a81256e662235cce54d9611c47d8a942a755c888bc0282",
+  "recipe_database": "unchanged .36 (18 intermediate recipes)",
+  "tooltip_advisor_mock": "PASS",
+  "party_pawn_hover_mock": "PASS",
+  "party_pawn": "standard equipment hover; scoped cache; targeted invalidation; existing Need rule and ownership",
+  "modifier_default": "CTRL; SHIFT optional; ALT reserved",
+  "farming_source_count": 29,
+  "farming_model_mock": "PASS",
+  "inventory_policy": "explicit open/manual sync; no automatic bag events; cached bank separate",
+  "syndicator_mock": "PASS",
+  "team_stock_mock": "PASS",
+  "team_stock_policy": "explicit sequential full snapshot for active characters; item ID cache; local Syndicator callbacks; no hover traffic",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Core.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "new_files": [
+    "HaploBox/ProfessionGuide/TeamStock.lua",
+    "HaploBox/ProfessionGuide/TeamStockTooltip.lua"
+  ],
+  "unchanged_files": 198,
+  "lua_5_1_syntax": "PASS",
+  "material_engine_mock": "PASS",
+  "leveling_guide_mock": "PASS",
+  "window_management_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "style_mock": "PASS",
+  "party_bars_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "startup_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "profession_sync_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
