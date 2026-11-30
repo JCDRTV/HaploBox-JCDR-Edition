@@ -1,0 +1,30 @@
+name: JB26.3.28 party header candidate
+on:
+  push:
+    branches:
+      - test/jb26.3.28-party-header
+    paths:
+      - 'distribution/jcdrbox-party-header/**'
+      - '.github/workflows/jb26-3-28-party-header.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: sudo apt-get update -qq && sudo apt-get install -y lua5.1
+      - run: python3 distribution/jcdrbox-party-header/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JB26.3.28-party-header-test
+          path: distribution/jcdrbox-party-header/output/
+      - name: Save tested candidate to development branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f distribution/jcdrbox-party-header/output/
+          git commit -m "Build verified JB26.3.28 candidate [skip ci]"
+          git push origin HEAD:refs/heads/test/jb26.3.28-party-header
