@@ -22,7 +22,7 @@
     end)
     button(run,"Current step",139,-490,120,function() manualIndex=nil;PG.RefreshUI() end)
     button(run,"Next",266,-490,120,function()
-        if code then manualIndex=math.min(math.max(1,#(PG.GUIDES[code] or {})),(manualIndex or run.currentIndex or 1)+1);PG.RefreshUI() end
+        if code then manualIndex=math.min(math.max(1,#(PG.GUIDES[code] or {})),(manualIndex or run.currentIndex or (run.completed and #(PG.GUIDES[code] or {}) or 0))+1);PG.RefreshUI() end
     end)
     button(run,"Back",393,-490,134,function() main:Show();HB.WindowManager.Open(main);run:Hide();PG.RefreshUI() end)
     text(run,"Craft counts are estimates, not bag/bank inventory totals.",12,-524,512,muted)

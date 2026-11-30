@@ -11,7 +11,7 @@ function PG.GuideMembers(rows)
 end
 function PG.ResolveGuideMember(rows,chosen)
     for i,r in ipairs(rows) do if r.guid==chosen then return r,i end end
-    if #rows==1 then return rows[1],1 end
+    if not chosen and #rows==1 then return rows[1],1 end
     return nil,0
 end
 function PG.GuideIndex(skill,steps)
@@ -40,7 +40,7 @@ function PG.GuideDetail(s)
     if not s then return "" end
     local parts={s.name,s.note or ""}
     if (s.crafts or 0)>0 then
-        parts[#parts+1]="Estimated full-range crafts: "..s.crafts
+        parts[#parts+1]="Full range "..s.from.." - "..s.to.." | estimated crafts: "..s.crafts
         local m={}
         for _,v in ipairs(s.materials or {}) do m[#m+1]=v.count.."x "..v.item end
         if #m>0 then parts[#parts+1]="Full-range inputs: "..table.concat(m,", ") end

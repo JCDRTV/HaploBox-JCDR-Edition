@@ -5,7 +5,7 @@
     if lastTeamKey~=teamKey then chosen=nil;manualIndex=nil;lastTeamKey=teamKey end
     local row,idx,rows=selected()
     if chosen and not row then manualIndex=nil end
-    chosen=row and row.guid or nil
+    -- Only explicit clicks persist a selection; a sole known row is provisional.
     run.heading:SetText(PG.PROFESSIONS[code].name)
     run.icon:SetTexture(PG.PROFESSIONS[code].icon)
     run.member:SetText(#rows==0 and "No trained team member with skill data" or #rows==1 and "CHARACTER" or "SELECT CHARACTER")
@@ -15,7 +15,7 @@
             b:SetText(short(r.name))
             local label=b:GetFontString()
             if label then color(label,classColor(r)) end
-            if r.guid==chosen then b:LockHighlight() else b:UnlockHighlight() end
+            if row and r.guid==row.guid then b:LockHighlight() else b:UnlockHighlight() end
             b:Show()
         else b:UnlockHighlight();b:Hide() end
     end
@@ -25,7 +25,8 @@
     color(run.skill,skillColor(row and row.skill))
     local band=""
     for _,b in ipairs(PG.BANDS) do if skill and skill<b.endSkill then band=b.name;break end end
-    run.rank:SetText(skill and (band~="" and band or "Artisan") or "Select a team member or browse the guide manually")
+    local capRank=({[75]="Apprentice",[150]="Journeyman",[225]="Expert",[300]="Artisan"})[cap or 0]
+    run.rank:SetText(skill and (capRank or (band~="" and band or "Artisan")) or "Select a team member or browse the guide manually")
     local steps=PG.GUIDES[code] or {}
     local objective=PG.GuideObjective(code,row)
     run.currentIndex=objective.index
