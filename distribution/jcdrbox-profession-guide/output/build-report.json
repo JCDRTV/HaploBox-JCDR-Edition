@@ -2,7 +2,7 @@
   "version": "JB26.3.33",
   "base": "60599434de2bea42857eddc53fae1ad193ec6136",
   "base_sha256": "6c5a45c0bf0b9d21415f809a0b04ed9aedf72f59b8867de465b192fbfe190ed3",
-  "sha256": "e34ece6d71d30b3b6222126b3816459256fa5ae53332ffd6d067d228dcab10a2",
+  "sha256": "559883c199643654a42d2e2efd2d33daf0d7eade4d8e1c2d346d80f5335dd4b9",
   "modified_files": [
     "HaploBox/HaploBox.toc",
     "HaploBox/ProfessionGuide/Data.lua",
