@@ -126,7 +126,7 @@ function T.RangeText(ranges)
 end
 local function modifier()
     local key=PG.db and PG.db.tooltipModifier
-    if key=="ALT" or key=="SHIFT" or key=="CTRL" then return key end
+    if key=="SHIFT" or key=="CTRL" then return key end
     return T.DEFAULT_MODIFIER
 end
 function T.ModifierDown()
@@ -134,7 +134,7 @@ function T.ModifierDown()
     return not not safe(key=="ALT" and IsAltKeyDown or key=="SHIFT" and IsShiftKeyDown or IsControlKeyDown)
 end
 function T.SetModifier(key)
-    if not PG.db or (key~="CTRL" and key~="SHIFT" and key~="ALT") then return false end
+    if not PG.db or (key~="CTRL" and key~="SHIFT") then return false end
     PG.db.tooltipModifier=key
     if T.UpdateDetails then T.UpdateDetails() end
     return true
