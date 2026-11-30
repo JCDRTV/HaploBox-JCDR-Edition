@@ -1,0 +1,37 @@
+{
+  "version": "JB26.3.31",
+  "base": "657d747771fff73eca4284adc3a45ba9d8d0fd62",
+  "base_sha256": "c51763437e8e5451355fea3a958e986c7477a53473c3e4a6c2d36119d48a0230",
+  "sha256": "195693c5a191efb2655fb73667c8995378485e53b9f44c2b3644b306f3a9ea92",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/ControlBar.lua",
+    "HaploBox/Core.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/LootHover.lua",
+    "HaploBox/LootPlanner.lua"
+  ],
+  "new_files": [
+    "HaploBox/Media/jcdr-menu-layout.tga",
+    "HaploBox/Media/jcdr-menu-loot.tga",
+    "HaploBox/Media/jcdr-menu-macro.tga",
+    "HaploBox/Media/jcdr-menu-pawn.tga",
+    "HaploBox/Media/jcdr-menu-play.tga",
+    "HaploBox/Media/jcdr-menu-profession.tga",
+    "HaploBox/Media/jcdr-menu-team.tga"
+  ],
+  "unchanged_files": 181,
+  "lua_5_1_syntax": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "style_mock": "PASS",
+  "tga_alpha_format": "PASS",
+  "party_bars_mock": "PASS",
+  "party_header_geometry_mock": "PASS (updated header centerline assertion)",
+  "startup_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "profession_sync_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
