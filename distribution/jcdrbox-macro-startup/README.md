@@ -1,0 +1,3 @@
+# JB26.3.27 — Macro startup persistence
+
+Exact immutable JB26.3.26 ZIP, verified SHA-256. Retain previously owned macros when unavailable during startup, retry on UPDATE_MACROS only when a pending macro becomes readable, preserve combat protection and ordinary post-startup stale cleanup. No additional ticker, network activity, macro creation, binding or SavedVariables reset. Account-wide auto-adoption remains prohibited. Pending ownership for a genuinely deleted macro at startup is conservatively retained until readable or otherwise handled; actual Nyra cause and ingame acceptance open. Only TEST development branch; main TEST and STABLE not changed.
