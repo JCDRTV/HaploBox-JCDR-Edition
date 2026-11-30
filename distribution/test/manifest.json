@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.30",
+  "version": "JB26.3.31",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/657d747771fff73eca4284adc3a45ba9d8d0fd62/distribution/jcdrbox-management-style/output/JCDRbox_JB26.3.30_Management_Style_TEST.zip",
-  "sha256": "c51763437e8e5451355fea3a958e986c7477a53473c3e4a6c2d36119d48a0230",
-  "notes": "Universal Management Style: 30px shared titlebars, original five TGA icons, existing controls restyled, party lock and Quick Menu grid. Style, assets, Lua syntax and cumulative regressions PASS. Ingame acceptance open; docking and remaining lock/resize functionality deferred to .31. Candidate only; main TEST stays .26, STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/8def63b34a837395077ef80f84da7644200be1ca/distribution/jcdrbox-quick-menu/output/JCDRbox_JB26.3.31_Quick_Menu_TEST.zip",
+  "sha256": "195693c5a191efb2655fb73667c8995378485e53b9f44c2b3644b306f3a9ea92",
+  "notes": "Quick Menu: seven collapsible categories, direct Pawn, existing whisper forwarding, UI Config links, Dungeon tab and three planned tabs. Auto Sell locked; Team Taxi and new Advisors planned. All offline CI tests pass; ingame open. No main TEST or STABLE changes."
 }
