@@ -1,5 +1,6 @@
 -- integrated controls; both windows call exactly the same inventory function.
 local farm,selectedMaterial
+local lastContext
 local function syncStock()
     if PG.Inventory then PG.Inventory.Sync(run.inventoryStep);PG.RefreshUI() end
 end
@@ -14,22 +15,27 @@ local function rowButton(p,y,fn)
     return b
 end
 local function createFarming()
-    farm=panel("HaploBoxProfessionFarm","JCDRbox | Farming Guide",540,360)
+    farm=panel("HaploBoxProfessionFarm","JCDRbox | Farming Guide",540,370)
     PG.farm=farm
     farm.heading=text(farm,"",12,-37,510,accent)
     farm.selection=text(farm,"",12,-59,510,silver)
     farm.columns=text(farm,"MATERIAL                                    NEED / STOCK / MISSING",12,-83,510,muted)
     farm.rows={}
-    for i=1,5 do farm.rows[i]=text(farm,"",12,-104-(i-1)*21,510,silver) end
-    farm.route=text(farm,"",12,-211,510,muted)
+    for i=1,3 do farm.rows[i]=text(farm,"",12,-104-(i-1)*21,510,silver) end
+    button(farm,"<",12,-169,42,function() farm.page=math.max(1,(farm.page or 1)-3);PG.RefreshUI() end)
+    button(farm,">",60,-169,42,function() farm.page=math.min(farm.maxPage or 1,(farm.page or 1)+3);PG.RefreshUI() end)
+    farm.pageLabel=text(farm,"",113,-173,200,muted)
+    farm.route=text(farm,"",12,-199,510,muted)
     farm.route:SetJustifyV("TOP")
-    farm.stockLabel=text(farm,"",12,-315,390,muted)
-    button(farm,"Sync Stock",415,-307,112,syncStock)
+    farm.stockLabel=text(farm,"",12,-325,390,muted)
+    button(farm,"Sync Stock",415,-317,112,syncStock)
 end
 local function refreshFarming(plan,step,member)
     if not PG.Farming or not farm then return end
     local F=PG.Farming
     local list=F.Direct(plan)
+    local context=tostring(code).."|"..tostring(member and member.guid).."|"..tostring(step and step.from)
+    if context~=lastContext then run.materialPage=1;farm.page=1;lastContext=context end
     selectedMaterial=F.Select(list,selectedMaterial)
     run.craft:SetText(F.CraftText(step,plan))
     local first=math.max(1,math.min(run.materialPage or 1,math.max(1,#list-4)))
@@ -50,6 +56,9 @@ local function refreshFarming(plan,step,member)
     local selected
     for _,r in ipairs(list) do if r.name==selectedMaterial then selected=r end end
     farm.selection:SetText(selected and (selected.name.." | Missing: "..tostring(selected.missing or "?")) or (step and step.name or "Select a guide objective"))
+    farm.maxPage=math.max(1,math.floor((#requirements-1)/3)*3+1)
+    farm.page=math.max(1,math.min(farm.page or 1,farm.maxPage))
+    farm.pageLabel:SetText(#requirements>0 and (farm.page.."-"..math.min(#requirements,farm.page+2).." / "..#requirements) or "")
     local lines={}
     for i,label in ipairs(farm.rows) do
         local r=requirements[(farm.page or 1)+i-1]
