@@ -193,10 +193,12 @@ function L.TeamProgress()
     for _,m in ipairs(members) do
         if tbl(m) then
             local localMember=m.guid==me
-            local level=localMember and safe(UnitLevel,"player") or m.level
+            local level
+            if localMember then level=safe(UnitLevel,"player") else level=m.level end
             if int(level,60) then best(classBest,m.class,level,m,not localMember) end
             local snapshot=safe(PG.GetProfessionSkills,m.guid)
-            local skills=localMember and localSkills or (tbl(snapshot) and snapshot.skills)
+            local skills
+            if localMember then skills=localSkills elseif tbl(snapshot) then skills=snapshot.skills end
             if tbl(skills) then
                 for code,s in pairs(skills) do
                     local p=PG.PROFESSIONS and PG.PROFESSIONS[code]
@@ -217,7 +219,8 @@ function L.BuildModel(currency,challenges,classBest,craftBest)
         local firstMissing={}
         for _,c in ipairs(L.catalog[group]) do
             local a=challenges[c.name]
-            local done=a and not a.ambiguous and a.done
+            local done
+            if a and not a.ambiguous and type(a.done)=="boolean" then done=a.done end
             local state=done==true and "DONE" or done==false and "OPEN" or "UNKNOWN"
             local p=group=="Classes" and classBest[c.key] or group=="Crafting" and craftBest[c.key] or nil
             local row={name=c.name,key=c.key,target=c.target,state=state,progress=p,
@@ -311,6 +314,7 @@ end
 function L.Render()
     if not frame or not frame:IsShown() or not L.model then return end
     local rows=L.Rows(L.model,tab)
+    local y=0
     for i,r in ipairs(rows) do
         local line=frame.lines[i]
         if not line then
@@ -319,15 +323,17 @@ function L.Render()
             line:SetWidth(578);frame.lines[i]=line
         end
         line:ClearAllPoints()
-        line:SetPoint("TOPLEFT",frame.content,"TOPLEFT",4,-(i-1)*23)
+        line:SetPoint("TOPLEFT",frame.content,"TOPLEFT",4,-y)
         line:SetText(r.text)
         if r.state=="HEADER" then line:SetTextColor(.396,.851,1)
         elseif r.state then line:SetTextColor(color(r.state))
         else line:SetTextColor(.87,.91,.95) end
         line:Show()
+        local h=safe(line.GetStringHeight,line)
+        y=y+math.max(23,(type(h)=="number" and h or 14)+7)
     end
     for i=#rows+1,#frame.lines do frame.lines[i]:Hide() end
-    frame.content:SetHeight(math.max(1,#rows*23+4))
+    frame.content:SetHeight(math.max(1,y+4))
 end
 local function button(f,label,x,y,w,fn)
     local b=CreateFrame("Button",nil,f,"UIPanelButtonTemplate")
