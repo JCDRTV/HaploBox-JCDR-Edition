@@ -1,0 +1,28 @@
+{
+  "version": "JB26.3.33",
+  "base": "60599434de2bea42857eddc53fae1ad193ec6136",
+  "base_sha256": "6c5a45c0bf0b9d21415f809a0b04ed9aedf72f59b8867de465b192fbfe190ed3",
+  "sha256": "e34ece6d71d30b3b6222126b3816459256fa5ae53332ffd6d067d228dcab10a2",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/UI.lua"
+  ],
+  "new_files": [],
+  "unchanged_files": 192,
+  "lua_5_1_syntax": "PASS",
+  "leveling_guide_mock": "PASS",
+  "route_coverage": "12 professions, 1-300 contiguous",
+  "window_management_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "style_mock": "PASS",
+  "party_bars_mock": "PASS",
+  "party_header_geometry_mock": "PASS (updated header centerline assertion)",
+  "startup_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "profession_sync_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
