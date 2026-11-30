@@ -1,0 +1,67 @@
+{
+  "Copper Ore": {
+    "kind": "Mining",
+    "location": "Elwynn Forest, Dun Morogh, Teldrassil, Zephras Isle",
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide"
+  },
+  "Tin Ore": {
+    "kind": "Mining",
+    "location": "Wetlands, Westfall, Ashenvale",
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide"
+  },
+  "Silver Ore": {
+    "kind": "Mining",
+    "location": "Wetlands, Westfall, Ashenvale",
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide"
+  },
+  "Iron Ore": {
+    "kind": "Mining",
+    "location": "Riverglades, Arathi Highlands, Thousand Needles, Desolace",
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide"
+  },
+  "Gold Ore": {
+    "kind": "Mining",
+    "location": "Riverglades, Arathi Highlands, Thousand Needles, Desolace",
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide"
+  },
+  "Mithril Ore": {
+    "kind": "Mining",
+    "location": "Hinterlands, Tanaris",
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide"
+  },
+  "Thorium Ore": {
+    "kind": "Mining",
+    "location": "Un'Goro Crater, Felwood, Blasted Lands",
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide"
+  },
+  "Linen Cloth": {
+    "kind": "Loot",
+    "location": "Humanoids; specific zones not verified",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Wool Cloth": {
+    "kind": "Loot",
+    "location": "Humanoids; specific zones not verified",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Silk Cloth": {
+    "kind": "Loot",
+    "location": "Humanoids; specific zones not verified",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Mageweave Cloth": {
+    "kind": "Loot",
+    "location": "Humanoids; specific zones not verified",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Runecloth": {
+    "kind": "Loot",
+    "location": "Humanoids; specific zones not verified",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Coal": {
+    "kind": "Vendor",
+    "location": "Blacksmithing / trade supplies; specific vendor not verified",
+    "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide"
+  }
+}
