@@ -45,7 +45,7 @@ local function widget()
     function f:SetText(s) self.value=s end
     function f:GetText() return self.value end
     function f:GetStringHeight()return 14 end
-    function f:CreateFontString() local l=widget();self.lines[#self.lines+1]=l;return l end
+    function f:CreateFontString() local l=widget();self.fontstrings=self.fontstrings or {};self.fontstrings[#self.fontstrings+1]=l;return l end
     function f:Show()self.shown=true end
     function f:Hide()self.shown=false end
     function f:IsShown()return self.shown end
@@ -82,9 +82,9 @@ assert(not detail or not detail.shown)
 GameTooltip.hooks.OnTooltipSetItem(GameTooltip)
 assert(#GameTooltip.lines==1,"duplicate hooks added duplicate KEEP")
 ctrl=true;T.events.scripts.OnEvent(nil,"MODIFIER_STATE_CHANGED","LCTRL")
-assert(detail and detail.shown and #detail.lines==3)
-assert(detail.lines[2].value:find("Mael") and detail.lines[2].value:find("125%-138"))
-assert(detail.lines[3].value:find("Nyra"))
+assert(detail and detail.shown and #detail.lines==2)
+assert(detail.lines[1].value:find("Mael") and detail.lines[1].value:find("125%-138"))
+assert(detail.lines[2].value:find("Nyra"))
 ctrl=false;T.events.scripts.OnEvent(nil,"MODIFIER_STATE_CHANGED","LCTRL")
 assert(not detail.shown and #GameTooltip.lines==1)
 ctrl=true;T.events.scripts.OnEvent(nil,"MODIFIER_STATE_CHANGED","LCTRL");assert(detail.shown)
