@@ -173,3 +173,16 @@ fire("GROUP_ROSTER_UPDATE");assert(not next(C.items))
 item.parent=UIParent
 hover(10);local n=#sent;GameTooltip:Hide();hover(10);assert(#sent==n+1)
 print("Party Pawn standard hover PASS: equipment guard, trusted targeted requests, signed values, unchanged Need dice/location, bag scope, per-character invalidation, stale reply rejection, no idle traffic")
+
+-- Run the signed helper extracted from the actual packaged evaluator.
+local file=assert(io.open(root.."/LootPlanner.lua"))
+local planner=file:read("*a");file:close()
+local helper=assert(planner:match("(local function signedHoverNoUp%b().-)\nlocal function evaluate"))
+local signed=assert(loadstring(helper.."\nreturn signedHoverNoUp"))()
+local code,pct=signed(true,80,100);assert(code=="DOWN" and pct==-20)
+code,pct=signed(true,100,100);assert(code=="EQUAL" and pct==0)
+code,pct=signed(true,100,0);assert(code=="NOUP" and pct==0)
+code,pct=signed(false,80,100);assert(code=="NOUP" and pct==0)
+code,pct=signed(true,nil,100);assert(code=="NOUP" and pct==0)
+assert(planner:find("return evaluate(id,exactItemString,true,true)",1,true))
+print("Signed evaluator helper PASS: no fabricated downgrade for unknown reference and dungeon behavior remains opt-out")
