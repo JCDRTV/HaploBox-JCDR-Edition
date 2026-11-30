@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.38",
+  "version": "JB26.3.39",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/47bb81e74850de1655393a35f224a4f6688951fc/distribution/jcdrbox-party-pawn-standard-hover/output/JCDRbox_JB26.3.38_Party_Pawn_Standard_Hover_TEST.zip",
-  "sha256": "865da2d048d2a1ae7d61157ce5f9ea9602ef039a9663b363b2312e15713604f0",
-  "notes": "Team A Party Pawn normal equipment hover; existing priority dice/ownership; signed downgrades only when comparison known. 128-item exact-link memory cache scoped to recognized bag root, otherwise single hover; equipment/bag/scale events targeted invalidation and stale reply rejection. Existing hover timer retries removed. Legacy separate LootAdvisor panel retains ALT. Profession Advisor CTRL unchanged. Lua mocks and regressions PASS; actual Pawn/Baganator API, UI, signed comparisons and all five clients ingame OPEN. Main TEST .26 and STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/02e78362af3146b5ab9b3c9860c07b4d88512e50/distribution/jcdrbox-syndicator-cross-account/output/JCDRbox_JB26.3.39_Syndicator_Cross_Account_TEST.zip",
+  "sha256": "127c24cdbcc6c6d348a81256e662235cce54d9611c47d8a942a755c888bc0282",
+  "notes": "Cross-account bags/bank snapshot for active team characters. Explicit /hbteamstock per viewer; sequential bounded transfers via trusted profession transport; local Syndicator callbacks, cached remote/bank, unknown distinct from zero. Normal-hover preview after sync, native Syndicator tooltip unchanged. No hover network/scans/tickers/polling; no automatic stock broadcasts. .35 scoped guide sync and Party Pawn unchanged. Five isolated client mocks and prior regressions PASS. Live API, UI, transfer pacing OPEN. Main TEST .26 and STABLE untouched."
 }
