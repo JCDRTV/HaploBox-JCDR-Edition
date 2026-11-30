@@ -61,7 +61,87 @@
   },
   "Coal": {
     "kind": "Vendor",
-    "location": "Blacksmithing / trade supplies; specific vendor not verified",
+    "location": "Vendor-Tron 1000, Desolace",
+    "source": "https://www.wow-professions.com/forever/npc/vendor-tron-1000"
+  },
+  "Peacebloom": {
+    "kind": "Herbalism",
+    "location": "Starting zones",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Silverleaf": {
+    "kind": "Herbalism",
+    "location": "Starting zones",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Earthroot": {
+    "kind": "Herbalism",
+    "location": "Starting zones",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Mageroyal": {
+    "kind": "Herbalism",
+    "location": "Darkshore, Loch Modan (check herb skill)",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Briarthorn": {
+    "kind": "Herbalism",
+    "location": "Darkshore, Loch Modan (check herb skill)",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Stranglekelp": {
+    "kind": "Herbalism",
+    "location": "Darkshore, Loch Modan (check herb skill)",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Bruiseweed": {
+    "kind": "Herbalism",
+    "location": "Hillsbrad Foothills, Stonetalon Mountains",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Wild Steelbloom": {
+    "kind": "Herbalism",
+    "location": "Hillsbrad Foothills, Stonetalon Mountains",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Kingsblood": {
+    "kind": "Herbalism",
+    "location": "Hillsbrad Foothills, Stonetalon Mountains",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Liferoot": {
+    "kind": "Herbalism",
+    "location": "Hillsbrad Foothills, Stonetalon Mountains",
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide"
+  },
+  "Strong Flux": {
+    "kind": "Vendor",
+    "location": "Blacksmithing supply vendor in capital city",
     "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide"
+  },
+  "Green Dye": {
+    "kind": "Vendor",
+    "location": "Bombus Finespindle, Ironforge",
+    "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide"
+  },
+  "Coarse Thread": {
+    "kind": "Vendor",
+    "location": "Tailoring supply vendor near trainer",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Fine Thread": {
+    "kind": "Vendor",
+    "location": "Tailoring supply vendor near trainer",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Blue Dye": {
+    "kind": "Vendor",
+    "location": "Tailoring supply vendor near trainer",
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+  },
+  "Light Leather": {
+    "kind": "Skinning",
+    "location": "Sunscale Scytheclaw, Zhevra Charger, Ornery Plainstrider (Barrens route)",
+    "source": "https://www.wow-professions.com/forever/light-leather-farming"
   }
 }
