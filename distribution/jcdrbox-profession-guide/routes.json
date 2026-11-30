@@ -1,0 +1,2650 @@
+{
+  "MIN": {
+    "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+    "training": [
+      "Full Mining trainer: Gelman Stonehand (Stormwind), Geofram Bouldertoe (Ironforge), Kurdram Stonehammer (Auberdine), or faction capital.",
+      "Full Mining trainer; Expert from skill 125.",
+      "Full Mining trainer; Artisan from skill 200."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 65,
+        "name": "Mine Copper Veins",
+        "note": "Elwynn Forest, Dun Morogh, Teldrassil or Zephras Isle. Buy Mining Pick; enable Find Minerals. Smelting Copper is optional.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 65,
+        "to": 125,
+        "name": "Mine Tin, Copper and Silver",
+        "note": "Wetlands (Tin / Incendicite cave), Westfall or Ashenvale. Tin requires 65; Silver 75. Train Journeyman. Optional Bronze smelting to about 105.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 125,
+        "to": 175,
+        "name": "Mine Iron and Gold",
+        "note": "Thousand Needles (around level 30), Arathi Highlands or Desolace. Gold requires 155. Expert Mining from 125. Avoid dangerous caves and guards at low level.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 175,
+        "to": 245,
+        "name": "Mine Mithril and Truesilver",
+        "note": "Hinterlands or Tanaris. Truesilver requires 230. Train Artisan from 200 before cap 225. Avoid elites and difficult caves.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 245,
+        "to": 275,
+        "name": "Mine Small Thorium Veins and Mithril",
+        "note": "Felwood or Un'Goro Crater; Blasted Lands for suitably strong characters. Small Thorium requires 245.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 275,
+        "to": 300,
+        "name": "Mine Thorium and Rich Thorium",
+        "note": "Un'Goro Crater, Eastern Plaguelands, Winterspring or Burning Steppes. Rich Thorium requires 275. Avoid elite areas if underleveled.",
+        "crafts": 0,
+        "materials": []
+      }
+    ]
+  },
+  "HERB": {
+    "source": "https://www.wow-professions.com/forever/herbalism-leveling-guide",
+    "training": [
+      "Tannysa (Stormwind), Reyna Stonebranch (Ironforge), Firodren Mooncaller (Darnassus), or faction capital.",
+      "Full Herbalism trainer; Expert from skill 125.",
+      "Full Herbalism trainer; Artisan from skill 200."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 70,
+        "name": "Gather Peacebloom, Silverleaf and Earthroot",
+        "note": "Teldrassil, Elwynn Forest, Dun Morogh or Zephras Isle. Earthroot requires 15. Enable Find Herbs.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 70,
+        "to": 115,
+        "name": "Gather Mageroyal, Briarthorn and Stranglekelp",
+        "note": "Darkshore or Loch Modan (also Silverpine Forest). Stranglekelp requires 85. Learn Journeyman from 50.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 115,
+        "to": 170,
+        "name": "Gather Bruiseweed, Wild Steelbloom, Stranglekelp, Kingsblood and Liferoot",
+        "note": "Stonetalon Mountains or Hillsbrad Foothills. Kingsblood 125; Liferoot 150. Learn Expert at 125.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 170,
+        "to": 205,
+        "name": "Gather Kingsblood, Liferoot, Fadeleaf, Goldthorn and Khadgar's Whisker",
+        "note": "Arathi Highlands or Stranglethorn Vale. Khadgar's Whisker requires 185.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 205,
+        "to": 230,
+        "name": "Gather Purple Lotus and Firebloom",
+        "note": "Tanaris or Searing Gorge. Train Artisan from 200 before leaving.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 230,
+        "to": 270,
+        "name": "Gather Sungrass, Purple Lotus, Ghost Mushroom and Golden Sansam",
+        "note": "The Hinterlands. Ghost Mushroom requires 245.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 270,
+        "to": 300,
+        "name": "Gather Sungrass, Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage and Plaguebloom",
+        "note": "Felwood. Gather only nodes your actual skill allows.",
+        "crafts": 0,
+        "materials": []
+      }
+    ]
+  },
+  "SKIN": {
+    "source": "https://www.wow-professions.com/forever/skinning-leveling-guide",
+    "training": [
+      "Full Skinning trainer in capital city (ask guard).",
+      "Full Skinning trainer; Expert from skill 125.",
+      "Full Skinning trainer; Artisan from skill 200."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 75,
+        "name": "Skin starting-zone beasts",
+        "note": "Any starter zone; Northshire wolves or Valley of Trials boars. Carry a Skinning Knife.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 75,
+        "to": 130,
+        "name": "Skin Elder Mountain Boar, Black Bear Patriarch and Loch Crocolisk",
+        "note": "Loch Modan. Horde alternative: Barrens raptors. Learn Journeyman from 50.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 130,
+        "to": 150,
+        "name": "Skin Mottled Scytheclaw and Mottled Razormaw",
+        "note": "Wetlands, Whelgar's Excavation Site. Barrens alternative. Expert from 125.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 150,
+        "to": 160,
+        "name": "Skin Vicious Gray Bear and Starving Mountain Lion",
+        "note": "Hillsbrad Foothills outside Foothill Caverns; Duskwood worgen also work.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 160,
+        "to": 225,
+        "name": "Skin Cave Yeti and Ferocious Yeti",
+        "note": "Foothill Caverns, Hillsbrad; or Roland's Doom / Rotting Orchard, Duskwood. Artisan available from 200.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 225,
+        "to": 280,
+        "name": "Skin Feral Scar Yeti, Enraged Feral Scar, Hulking Feral Scar",
+        "note": "Feral Scar Vale, Feralas. Hulking Feral Scar requires 230.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 280,
+        "to": 300,
+        "name": "Skin Diemetradon and Pterrordax",
+        "note": "Western Un'Goro Crater, near Marshal's Refuge. Choose appropriate-level beasts.",
+        "crafts": 0,
+        "materials": []
+      }
+    ]
+  },
+  "FISH": {
+    "source": "https://www.wow-professions.com/forever/fishing-leveling-guide",
+    "training": [
+      "Fishing trainer; skill 50, level 10.",
+      "Expert Fishing - The Bass and You: Old Man Heming, Booty Bay. Skill 125, level 20.",
+      "Nat Pagle, Angler Extreme: Nat Pagle, Tidefury Cove, Dustwallow Marsh. Skill 225, level 35; catch four quest fish."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 75,
+        "name": "Fish in starter-zone water",
+        "note": "Learn Fishing; buy a pole and Shiny Baubles. Teldrassil, Elwynn, Dun Morogh or another starter zone. Fish until 75.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 75,
+        "to": 150,
+        "name": "Fish in a capital city",
+        "note": "Stormwind, Darnassus or Horde capital; alternatives Darkshore, Loch Modan, Westfall. Learn Journeyman at skill 50 / level 10.",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 150,
+        "to": 225,
+        "name": "Fish with Bright Baubles",
+        "note": "Dustwallow Marsh; alternatives Arathi Highlands, Thousand Needles, Desolace. Expert Fishing - The Bass and You from Old Man Heming, Booty Bay (125 skill, level 20).",
+        "crafts": 0,
+        "materials": []
+      },
+      {
+        "from": 225,
+        "to": 300,
+        "name": "Fish in higher-level waters",
+        "note": "Feralas, Felwood, Hinterlands, Tanaris, Un'Goro or Western Plaguelands. First complete Nat Pagle, Angler Extreme (Nat Pagle, Tidefury Cove, Dustwallow; skill 225, level 35). Quest fish: Stranglethorn, Desolace, Swamp of Sorrows, Feralas. Use Bright Baubles.",
+        "crafts": 0,
+        "materials": []
+      }
+    ]
+  },
+  "COOK": {
+    "source": "https://www.wow-professions.com/forever/cooking-leveling-guide",
+    "training": [
+      "Cooking trainer; learn Journeyman.",
+      "Expert Cookbook: Shandrina, Mystral Lake, Ashenvale (Alliance), or Wulan, Shadowprey Village, Desolace (Horde). Skill 125.",
+      "Clamlette Surprise: Dirge Quikcleave, Gadgetzan. Skill 225, level 35; 12 Giant Egg, 10 Zesty Clam Meat, 20 Alterac Swiss."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 50,
+        "name": "Brilliant Smallfish",
+        "note": "Buy recipe from Catherine Leland (Stormwind) or local fishing vendor.",
+        "crafts": 55,
+        "materials": [
+          {
+            "item": "Raw Brilliant Smallfish",
+            "count": 55
+          }
+        ]
+      },
+      {
+        "from": 50,
+        "to": 100,
+        "name": "Longjaw Mud Snapper",
+        "note": "Recipe from Tharynn Bouden (Goldshire), Tansy Puddlefizz (Ironforge), Khara Deepwater (Loch Modan) or Nyoma (Teldrassil). Train Journeyman before 75.",
+        "crafts": 55,
+        "materials": [
+          {
+            "item": "Raw Longjaw Mud Snapper",
+            "count": 55
+          }
+        ]
+      },
+      {
+        "from": 100,
+        "to": 150,
+        "name": "Bristle Whisker Catfish",
+        "note": "Catherine Leland, Stormwind; Lindea Rabonne, Southshore. Expert Cookbook at 125 from Shandrina, Mystral Lake, Ashenvale (Alliance) or Wulan, Desolace (Horde).",
+        "crafts": 53,
+        "materials": [
+          {
+            "item": "Raw Bristle Whisker Catfish",
+            "count": 53
+          }
+        ]
+      },
+      {
+        "from": 150,
+        "to": 175,
+        "name": "Goblin Deviled Clams",
+        "note": "Learn from Cooking trainer; Hot Spices from supply vendor.",
+        "crafts": 28,
+        "materials": [
+          {
+            "item": "Tangy Clam Meat",
+            "count": 28
+          },
+          {
+            "item": "Hot Spices",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "from": 175,
+        "to": 225,
+        "name": "Roast Raptor",
+        "note": "Recipe from Hammon Karwn (Arathi) or Helenia Olden (Theramore); alternative Mithril Headed Trout from Stuart Fleming (Menethil).",
+        "crafts": 55,
+        "materials": [
+          {
+            "item": "Raptor Flesh",
+            "count": 55
+          },
+          {
+            "item": "Hot Spices",
+            "count": 55
+          }
+        ]
+      },
+      {
+        "from": 225,
+        "to": 285,
+        "name": "Spotted Yellowtail",
+        "note": "First complete Clamlette Surprise: Dirge Quikcleave, Gadgetzan, level 35 / skill 225; 12 Giant Egg, 10 Zesty Clam Meat, 20 Alterac Swiss. Recipe from Gikkix, Steamwheedle Port. Alternative Filet of Redgill.",
+        "crafts": 72,
+        "materials": [
+          {
+            "item": "Raw Spotted Yellowtail",
+            "count": 72
+          }
+        ]
+      },
+      {
+        "from": 285,
+        "to": 300,
+        "name": "Nightfin Soup",
+        "note": "Recipe from Gikkix, Steamwheedle Port, Tanaris.",
+        "crafts": 18,
+        "materials": [
+          {
+            "item": "Raw Nightfin Snapper",
+            "count": 18
+          },
+          {
+            "item": "Refreshing Spring Water",
+            "count": 18
+          }
+        ]
+      }
+    ]
+  },
+  "FA": {
+    "source": "https://www.wow-professions.com/forever/first-aid-leveling-guide",
+    "training": [
+      "First Aid trainer; learn Journeyman.",
+      "Expert First Aid - Under Wraps: Deneb Walker, Arathi Highlands or Balai Lok'Wein, Dustwallow Marsh. Skill 125; also buy Heavy Silk and Mageweave manuals.",
+      "Triage: Doctor Gustaf VanHowzen, Theramore or Doctor Gregory Victor, Hammerfall. Skill 225, level 35."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 40,
+        "name": "Linen Bandage",
+        "note": "Learn from First Aid trainer.",
+        "crafts": 50,
+        "materials": [
+          {
+            "item": "Linen Cloth",
+            "count": 50
+          }
+        ]
+      },
+      {
+        "from": 40,
+        "to": 75,
+        "name": "Heavy Linen Bandage",
+        "note": "Train Journeyman before cap 75.",
+        "crafts": 49,
+        "materials": [
+          {
+            "item": "Linen Cloth",
+            "count": 98
+          }
+        ]
+      },
+      {
+        "from": 75,
+        "to": 80,
+        "name": "Heavy Linen Bandage",
+        "note": "Continue until 80.",
+        "crafts": 16,
+        "materials": [
+          {
+            "item": "Linen Cloth",
+            "count": 32
+          }
+        ]
+      },
+      {
+        "from": 80,
+        "to": 90,
+        "name": "Wool Bandage",
+        "note": "Learn from trainer.",
+        "crafts": 12,
+        "materials": [
+          {
+            "item": "Wool Cloth",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "from": 90,
+        "to": 115,
+        "name": "Wool Bandage",
+        "note": "Continue until 115.",
+        "crafts": 43,
+        "materials": [
+          {
+            "item": "Wool Cloth",
+            "count": 43
+          }
+        ]
+      },
+      {
+        "from": 115,
+        "to": 150,
+        "name": "Heavy Wool Bandage",
+        "note": "Expert book and manuals: Deneb Walker, Stromgarde Keep, Arathi (Alliance); Balai Lok'Wein, Brackenwall, Dustwallow (Horde). Expert requires skill 125, no character level requirement.",
+        "crafts": 54,
+        "materials": [
+          {
+            "item": "Wool Cloth",
+            "count": 108
+          }
+        ]
+      },
+      {
+        "from": 150,
+        "to": 180,
+        "name": "Silk Bandage",
+        "note": "Learn Silk Bandage from trainer before leaving; use Expert First Aid - Under Wraps.",
+        "crafts": 47,
+        "materials": [
+          {
+            "item": "Silk Cloth",
+            "count": 47
+          }
+        ]
+      },
+      {
+        "from": 180,
+        "to": 210,
+        "name": "Heavy Silk Bandage",
+        "note": "Use Manual: Heavy Silk Bandage.",
+        "crafts": 47,
+        "materials": [
+          {
+            "item": "Silk Cloth",
+            "count": 94
+          }
+        ]
+      },
+      {
+        "from": 210,
+        "to": 225,
+        "name": "Mageweave Bandage",
+        "note": "Use Manual: Mageweave Bandage.",
+        "crafts": 19,
+        "materials": [
+          {
+            "item": "Mageweave Cloth",
+            "count": 19
+          }
+        ]
+      },
+      {
+        "from": 225,
+        "to": 240,
+        "name": "Mageweave Bandage",
+        "note": "Complete Triage first (skill 225, level 35). Doctor Gustaf VanHowzen, Theramore keep (Alliance) or Doctor Gregory Victor, Hammerfall (Horde). Bring the cloth for later steps too.",
+        "crafts": 29,
+        "materials": [
+          {
+            "item": "Mageweave Cloth",
+            "count": 29
+          }
+        ]
+      },
+      {
+        "from": 240,
+        "to": 260,
+        "name": "Heavy Mageweave Bandage",
+        "note": "Learn from Triage doctor at 240.",
+        "crafts": 30,
+        "materials": [
+          {
+            "item": "Mageweave Cloth",
+            "count": 60
+          }
+        ]
+      },
+      {
+        "from": 260,
+        "to": 290,
+        "name": "Runecloth Bandage",
+        "note": "Learn from Triage doctor at 260.",
+        "crafts": 47,
+        "materials": [
+          {
+            "item": "Runecloth",
+            "count": 47
+          }
+        ]
+      },
+      {
+        "from": 290,
+        "to": 300,
+        "name": "Heavy Runecloth Bandage",
+        "note": "Learn from Triage doctor at 290.",
+        "crafts": 12,
+        "materials": [
+          {
+            "item": "Runecloth",
+            "count": 24
+          }
+        ]
+      }
+    ]
+  },
+  "ALCH": {
+    "source": "https://www.wow-professions.com/forever/alchemy-leveling-guide",
+    "training": [
+      "Lilyssia Nightbreeze (Stormwind), Tally Berryfizz (Ironforge), Sylvanna Forestmoon (Darnassus) or faction capital.",
+      "Ainethil (Darnassus), Doctor Herbert Halsey (Undercity), Master Mycologist Shurome (Felwood). Skill 125, level 20.",
+      "Kylanna Windwhisper (Feathermoon), Rogvar (Stonard), Master Mycologist Shurome (Felwood). Skill 200, level 35."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 11,
+        "name": "Elixir of Minor Force",
+        "note": "Learn at Alchemy trainer; vials from supply vendor.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Silverleaf",
+            "count": 10
+          },
+          {
+            "item": "Empty Vial",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 56,
+        "name": "Elixir of Minor Defense",
+        "note": "Learn at trainer.",
+        "crafts": 45,
+        "materials": [
+          {
+            "item": "Silverleaf",
+            "count": 45
+          },
+          {
+            "item": "Peacebloom",
+            "count": 45
+          },
+          {
+            "item": "Empty Vial",
+            "count": 45
+          }
+        ]
+      },
+      {
+        "from": 56,
+        "to": 70,
+        "name": "Minor Mana Potion",
+        "note": "Learn at trainer.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Mageroyal",
+            "count": 15
+          },
+          {
+            "item": "Peacebloom",
+            "count": 15
+          },
+          {
+            "item": "Empty Vial",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "from": 70,
+        "to": 90,
+        "name": "Elixir of Minor Fortitude",
+        "note": "Learn Journeyman at level 10 / skill 50 from full trainer.",
+        "crafts": 23,
+        "materials": [
+          {
+            "item": "Earthroot",
+            "count": 46
+          },
+          {
+            "item": "Peacebloom",
+            "count": 23
+          },
+          {
+            "item": "Empty Vial",
+            "count": 23
+          }
+        ]
+      },
+      {
+        "from": 90,
+        "to": 120,
+        "name": "Elixir of Wisdom",
+        "note": "Learn at trainer.",
+        "crafts": 30,
+        "materials": [
+          {
+            "item": "Mageroyal",
+            "count": 30
+          },
+          {
+            "item": "Briarthorn",
+            "count": 60
+          },
+          {
+            "item": "Empty Vial",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "from": 120,
+        "to": 130,
+        "name": "Lesser Mana Potion",
+        "note": "Learn at trainer.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Mageroyal",
+            "count": 10
+          },
+          {
+            "item": "Stranglekelp",
+            "count": 10
+          },
+          {
+            "item": "Empty Vial",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 130,
+        "to": 150,
+        "name": "Fire Oil",
+        "note": "Keep at least 32 oil for next step (2 per craft).",
+        "crafts": 20,
+        "materials": [
+          {
+            "item": "Firefin Snapper",
+            "count": 40
+          },
+          {
+            "item": "Empty Vial",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "from": 150,
+        "to": 166,
+        "name": "Elixir of Fire Power",
+        "note": "Expert: Ainethil, Darnassus; Doctor Herbert Halsey, Undercity; or Master Mycologist Shurome, Felwood.",
+        "crafts": 16,
+        "materials": [
+          {
+            "item": "Fire Oil",
+            "count": 32
+          },
+          {
+            "item": "Kingsblood",
+            "count": 16
+          },
+          {
+            "item": "Leaded Vial",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "from": 166,
+        "to": 195,
+        "name": "Mana Potion",
+        "note": "Learn at Expert trainer.",
+        "crafts": 35,
+        "materials": [
+          {
+            "item": "Stranglekelp",
+            "count": 35
+          },
+          {
+            "item": "Kingsblood",
+            "count": 35
+          },
+          {
+            "item": "Leaded Vial",
+            "count": 35
+          }
+        ]
+      },
+      {
+        "from": 195,
+        "to": 225,
+        "name": "Nature Protection Potion",
+        "note": "Recipe: Glyx Brewright, Booty Bay; Alchemist Pestlezugg, Gadgetzan; Logannas, Feathermoon; Bronk, Camp Mojache. Buy on alchemist (binds on pickup).",
+        "crafts": 36,
+        "materials": [
+          {
+            "item": "Liferoot",
+            "count": 36
+          },
+          {
+            "item": "Stranglekelp",
+            "count": 36
+          },
+          {
+            "item": "Leaded Vial",
+            "count": 36
+          }
+        ]
+      },
+      {
+        "from": 225,
+        "to": 235,
+        "name": "Nature Protection Potion",
+        "note": "Artisan: Kylanna Windwhisper, Feathermoon; Rogvar, Stonard; or Master Mycologist Shurome, Felwood. Green near end.",
+        "crafts": 31,
+        "materials": [
+          {
+            "item": "Liferoot",
+            "count": 31
+          },
+          {
+            "item": "Stranglekelp",
+            "count": 31
+          },
+          {
+            "item": "Leaded Vial",
+            "count": 31
+          }
+        ]
+      },
+      {
+        "from": 235,
+        "to": 250,
+        "name": "Elixir of Greater Intellect",
+        "note": "Learn at Artisan trainer.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Blindweed",
+            "count": 15
+          },
+          {
+            "item": "Khadgar's Whisker",
+            "count": 15
+          },
+          {
+            "item": "Crystal Vial",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "from": 250,
+        "to": 260,
+        "name": "Stonescale Oil",
+        "note": "Keep all oil (2 per craft) for 265.",
+        "crafts": 47,
+        "materials": [
+          {
+            "item": "Stonescale Eel",
+            "count": 47
+          },
+          {
+            "item": "Leaded Vial",
+            "count": 47
+          }
+        ]
+      },
+      {
+        "from": 260,
+        "to": 265,
+        "name": "Elixir of Greater Intellect",
+        "note": "Learn at Artisan trainer.",
+        "crafts": 12,
+        "materials": [
+          {
+            "item": "Blindweed",
+            "count": 12
+          },
+          {
+            "item": "Khadgar's Whisker",
+            "count": 12
+          },
+          {
+            "item": "Crystal Vial",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "from": 265,
+        "to": 300,
+        "name": "Elixir of Greater Defense",
+        "note": "Recipe named Elixir of Superior Defense from Soolie Berryfizz, Ironforge or Kor'geld, Orgrimmar. Alternative: Superior Mana Potion from Ulthir, Darnassus or Algernon, Undercity.",
+        "crafts": 44,
+        "materials": [
+          {
+            "item": "Stonescale Oil",
+            "count": 88
+          },
+          {
+            "item": "Sungrass",
+            "count": 44
+          },
+          {
+            "item": "Crystal Vial",
+            "count": 44
+          }
+        ]
+      }
+    ]
+  },
+  "BS": {
+    "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide",
+    "training": [
+      "Full Blacksmithing trainer (ask capital city guard).",
+      "Bengus Deepforge (Ironforge) or Saru Steelfury (Orgrimmar). Skill 125, level 20.",
+      "Brikk Keencraft (Booty Bay). Skill 200, level 35."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 25,
+        "name": "Rough Sharpening Stone",
+        "note": "Carry a Blacksmith Hammer; learn at trainer.",
+        "crafts": 30,
+        "materials": [
+          {
+            "item": "Rough Stone",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "from": 25,
+        "to": 75,
+        "name": "Rough Grinding Stone",
+        "note": "Learn Journeyman before cap 75.",
+        "crafts": 84,
+        "materials": [
+          {
+            "item": "Rough Stone",
+            "count": 168
+          }
+        ]
+      },
+      {
+        "from": 75,
+        "to": 84,
+        "name": "Coarse Grinding Stone",
+        "note": "Retain all 60 for later bronze recipes.",
+        "crafts": 60,
+        "materials": [
+          {
+            "item": "Coarse Stone",
+            "count": 120
+          }
+        ]
+      },
+      {
+        "from": 84,
+        "to": 95,
+        "name": "Rough Bronze Leggings",
+        "note": "Learn at trainer.",
+        "crafts": 11,
+        "materials": [
+          {
+            "item": "Bronze Bar",
+            "count": 66
+          }
+        ]
+      },
+      {
+        "from": 95,
+        "to": 100,
+        "name": "Patterned Bronze Bracers",
+        "note": "Use 10 Coarse Grinding Stone.",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Bronze Bar",
+            "count": 25
+          },
+          {
+            "item": "Coarse Grinding Stone",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 100,
+        "to": 115,
+        "name": "Heavy Grinding Stone",
+        "note": "Save all 30 for Golden Scale Bracers.",
+        "crafts": 30,
+        "materials": [
+          {
+            "item": "Heavy Stone",
+            "count": 90
+          }
+        ]
+      },
+      {
+        "from": 115,
+        "to": 126,
+        "name": "Patterned Bronze Bracers",
+        "note": "Use retained Coarse Grinding Stone.",
+        "crafts": 11,
+        "materials": [
+          {
+            "item": "Bronze Bar",
+            "count": 55
+          },
+          {
+            "item": "Coarse Grinding Stone",
+            "count": 22
+          }
+        ]
+      },
+      {
+        "from": 126,
+        "to": 136,
+        "name": "Silvered Bronze Boots",
+        "note": "Alternative: Bronze Warhammer if silver is costly.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Bronze Bar",
+            "count": 60
+          },
+          {
+            "item": "Silver Bar",
+            "count": 10
+          },
+          {
+            "item": "Coarse Grinding Stone",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "from": 136,
+        "to": 140,
+        "name": "Silvered Bronze Gauntlets",
+        "note": "Use last 8 Coarse Grinding Stone.",
+        "crafts": 4,
+        "materials": [
+          {
+            "item": "Bronze Bar",
+            "count": 32
+          },
+          {
+            "item": "Silver Bar",
+            "count": 4
+          },
+          {
+            "item": "Coarse Grinding Stone",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "from": 140,
+        "to": 175,
+        "name": "Green Iron Bracers",
+        "note": "Expert trainer Bengus Deepforge, Ironforge or Saru Steelfury, Orgrimmar. Train before cap 150.",
+        "crafts": 40,
+        "materials": [
+          {
+            "item": "Iron Bar",
+            "count": 240
+          },
+          {
+            "item": "Green Dye",
+            "count": 40
+          }
+        ]
+      },
+      {
+        "from": 175,
+        "to": 180,
+        "name": "Solid Grinding Stone",
+        "note": "Retain stones for 210.",
+        "crafts": 8,
+        "materials": [
+          {
+            "item": "Solid Stone",
+            "count": 32
+          }
+        ]
+      },
+      {
+        "from": 180,
+        "to": 185,
+        "name": "Solid Sharpening Stone",
+        "note": "Green skill-ups; adjust quantity as needed.",
+        "crafts": 28,
+        "materials": [
+          {
+            "item": "Solid Stone",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "from": 185,
+        "to": 195,
+        "name": "Golden Scale Bracers",
+        "note": "Use Heavy Grinding Stone from 100. Steel can be smelted from Iron Bar + Coal at Mining 165.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Steel Bar",
+            "count": 75
+          },
+          {
+            "item": "Heavy Grinding Stone",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "from": 195,
+        "to": 210,
+        "name": "Mithril Plate Pants",
+        "note": "Learn at Expert trainer.",
+        "crafts": 17,
+        "materials": [
+          {
+            "item": "Mithril Bar",
+            "count": 204
+          }
+        ]
+      },
+      {
+        "from": 210,
+        "to": 215,
+        "name": "Heavy Mithril Axe",
+        "note": "Artisan trainer Brikk Keencraft, Booty Bay. Alternative Mithril Spurs if plans owned.",
+        "crafts": 6,
+        "materials": [
+          {
+            "item": "Mithril Bar",
+            "count": 72
+          },
+          {
+            "item": "Citrine",
+            "count": 12
+          },
+          {
+            "item": "Solid Grinding Stone",
+            "count": 6
+          },
+          {
+            "item": "Heavy Leather",
+            "count": 24
+          }
+        ]
+      },
+      {
+        "from": 215,
+        "to": 225,
+        "name": "Mithril Coif",
+        "note": "Learn from Brikk Keencraft.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Mithril Bar",
+            "count": 100
+          },
+          {
+            "item": "Mageweave Cloth",
+            "count": 60
+          }
+        ]
+      },
+      {
+        "from": 225,
+        "to": 235,
+        "name": "Dense Sharpening Stone",
+        "note": "Learn Artisan at Brikk Keencraft, Booty Bay (level 35).",
+        "crafts": 16,
+        "materials": [
+          {
+            "item": "Dense Stone",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "from": 235,
+        "to": 240,
+        "name": "Big Black Mace",
+        "note": "Alternative Heavy Mithril Boots if cheaper.",
+        "crafts": 9,
+        "materials": [
+          {
+            "item": "Mithril Bar",
+            "count": 144
+          },
+          {
+            "item": "Black Pearl",
+            "count": 9
+          },
+          {
+            "item": "Shadowgem",
+            "count": 36
+          },
+          {
+            "item": "Solid Grinding Stone",
+            "count": 9
+          },
+          {
+            "item": "Thick Leather",
+            "count": 18
+          }
+        ]
+      },
+      {
+        "from": 240,
+        "to": 245,
+        "name": "Imperial Plate Belt",
+        "note": "Derotain Mudsipper, Gadgetzan; A Blue Light Bargain then Imperial Plate Belt quest (level 50, 20 Thorium Bar).",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Thorium Bar",
+            "count": 110
+          },
+          {
+            "item": "Rugged Leather",
+            "count": 30
+          },
+          {
+            "item": "Aquamarine",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "from": 245,
+        "to": 270,
+        "name": "Imperial Plate Bracers",
+        "note": "Derotain Mudsipper: Imperial Plate Bracer quest (level 50, 20 Thorium Bar).",
+        "crafts": 27,
+        "materials": [
+          {
+            "item": "Thorium Bar",
+            "count": 540
+          },
+          {
+            "item": "Star Ruby",
+            "count": 27
+          }
+        ]
+      },
+      {
+        "from": 270,
+        "to": 290,
+        "name": "Radiant Boots",
+        "note": "World-drop plans; obtain on Auction House. Other Thorium/Imperial Plate options depend on plans.",
+        "crafts": 22,
+        "materials": [
+          {
+            "item": "Thorium Bar",
+            "count": 308
+          },
+          {
+            "item": "Heart of Fire",
+            "count": 88
+          }
+        ]
+      },
+      {
+        "from": 290,
+        "to": 300,
+        "name": "Radiant Leggings",
+        "note": "World-drop plans; obtain on Auction House.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Thorium Bar",
+            "count": 200
+          },
+          {
+            "item": "Heart of Fire",
+            "count": 40
+          }
+        ]
+      }
+    ]
+  },
+  "ENCH": {
+    "source": "https://www.wow-professions.com/forever/enchanting-leveling-guide",
+    "training": [
+      "Full Enchanting trainer in capital city.",
+      "Kitta Firewind (Tower of Azora), Hgarth (Stonetalon Mountains), Vanessa Sellers (Dalaran) or Melanie Sable (Riverglades). Skill 125, level 20.",
+      "Annora (Uldaman). Skill 200, level 35; take group, gold and materials to reach 250."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 2,
+        "name": "Runed Copper Rod",
+        "note": "Copper Rod and Mote of Magic from Enchanting Supplies.",
+        "crafts": 1,
+        "materials": [
+          {
+            "item": "Copper Rod",
+            "count": 1
+          },
+          {
+            "item": "Mote of Magic",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "from": 2,
+        "to": 21,
+        "name": "Enchant Bracer - Inferior Stamina",
+        "note": "Disenchant low-level items first if available.",
+        "crafts": 19,
+        "materials": [
+          {
+            "item": "Mote of Magic",
+            "count": 19
+          }
+        ]
+      },
+      {
+        "from": 21,
+        "to": 70,
+        "name": "Enchant Chest - Inferior Stamina",
+        "note": "Alternative Bracer - Minor Deflect with Lesser Magic Essence.",
+        "crafts": 49,
+        "materials": [
+          {
+            "item": "Strange Dust",
+            "count": 49
+          }
+        ]
+      },
+      {
+        "from": 70,
+        "to": 85,
+        "name": "Enchant Chest - Inferior Stamina",
+        "note": "Train Journeyman before cap 75.",
+        "crafts": 21,
+        "materials": [
+          {
+            "item": "Strange Dust",
+            "count": 21
+          }
+        ]
+      },
+      {
+        "from": 85,
+        "to": 100,
+        "name": "Enchant Bracer - Minor Stamina",
+        "note": "Learn at trainer.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Strange Dust",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "from": 100,
+        "to": 109,
+        "name": "Enchant Cloak - Minor Protection",
+        "note": "Learn at trainer.",
+        "crafts": 9,
+        "materials": [
+          {
+            "item": "Strange Dust",
+            "count": 18
+          }
+        ]
+      },
+      {
+        "from": 109,
+        "to": 110,
+        "name": "Runed Silver Rod",
+        "note": "Silver Rod made by Blacksmith.",
+        "crafts": 1,
+        "materials": [
+          {
+            "item": "Silver Rod",
+            "count": 1
+          },
+          {
+            "item": "Strange Dust",
+            "count": 3
+          },
+          {
+            "item": "Lesser Magic Essence",
+            "count": 4
+          },
+          {
+            "item": "Shadowgem",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "from": 110,
+        "to": 130,
+        "name": "Enchant Cloak - Minor Protection",
+        "note": "Yellow recipe; move to boots if close to 130.",
+        "crafts": 29,
+        "materials": [
+          {
+            "item": "Strange Dust",
+            "count": 58
+          }
+        ]
+      },
+      {
+        "from": 130,
+        "to": 150,
+        "name": "Enchant Boots - Minor Stamina",
+        "note": "Buy Minor Mana Oil and Lesser Wizard Oil formulas before Expert trainer.",
+        "crafts": 20,
+        "materials": [
+          {
+            "item": "Strange Dust",
+            "count": 80
+          }
+        ]
+      },
+      {
+        "from": 150,
+        "to": 151,
+        "name": "Runed Golden Rod",
+        "note": "Expert: Kitta Firewind, Tower of Azora (Alliance); Hgarth, Stonetalon (Horde); Dalaran or Riverglades alternatives.",
+        "crafts": 1,
+        "materials": [
+          {
+            "item": "Golden Rod",
+            "count": 1
+          },
+          {
+            "item": "Iridescent Pearl",
+            "count": 1
+          },
+          {
+            "item": "Greater Astral Essence",
+            "count": 1
+          },
+          {
+            "item": "Soul Dust",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "from": 151,
+        "to": 165,
+        "name": "Minor Mana Oil",
+        "note": "Formula from city Enchanting Supplies vendor.",
+        "crafts": 16,
+        "materials": [
+          {
+            "item": "Soul Dust",
+            "count": 16
+          },
+          {
+            "item": "Maple Seed",
+            "count": 32
+          },
+          {
+            "item": "Leaded Vial",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "from": 165,
+        "to": 200,
+        "name": "Enchant Boots - Lesser Agility",
+        "note": "Learn at Expert trainer.",
+        "crafts": 44,
+        "materials": [
+          {
+            "item": "Soul Dust",
+            "count": 44
+          }
+        ]
+      },
+      {
+        "from": 200,
+        "to": 201,
+        "name": "Runed Truesilver Rod",
+        "note": "Learn at trainer.",
+        "crafts": 1,
+        "materials": [
+          {
+            "item": "Truesilver Rod",
+            "count": 1
+          },
+          {
+            "item": "Black Pearl",
+            "count": 1
+          },
+          {
+            "item": "Greater Mystic Essence",
+            "count": 1
+          },
+          {
+            "item": "Vision Dust",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "from": 201,
+        "to": 220,
+        "name": "Lesser Wizard Oil",
+        "note": "Formula from city Enchanting Supplies vendor.",
+        "crafts": 25,
+        "materials": [
+          {
+            "item": "Vision Dust",
+            "count": 25
+          },
+          {
+            "item": "Stranglethorn Seed",
+            "count": 50
+          },
+          {
+            "item": "Leaded Vial",
+            "count": 25
+          }
+        ]
+      },
+      {
+        "from": 220,
+        "to": 225,
+        "name": "Enchant Cloak - Greater Defense",
+        "note": "Learn at Expert trainer.",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Vision Dust",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "from": 225,
+        "to": 250,
+        "name": "Enchant Gloves - Agility",
+        "note": "Artisan trainer Annora, Uldaman (level 35); group recommended. Learn all needed recipes and bring Vision Dust.",
+        "crafts": 37,
+        "materials": [
+          {
+            "item": "Vision Dust",
+            "count": 37
+          }
+        ]
+      },
+      {
+        "from": 250,
+        "to": 270,
+        "name": "Lesser Mana Oil",
+        "note": "Formula from Kania, Silithus; buy Wizard Oil formula too.",
+        "crafts": 26,
+        "materials": [
+          {
+            "item": "Dream Dust",
+            "count": 26
+          },
+          {
+            "item": "Purple Lotus",
+            "count": 26
+          },
+          {
+            "item": "Crystal Vial",
+            "count": 26
+          }
+        ]
+      },
+      {
+        "from": 270,
+        "to": 275,
+        "name": "Enchant Shield - Greater Stamina",
+        "note": "Formula: Mythrin'dir, Darnassus or Daniel Bartlett, Undercity; binds on pickup.",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Dream Dust",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "from": 275,
+        "to": 295,
+        "name": "Wizard Oil",
+        "note": "Formula from Kania, Silithus.",
+        "crafts": 26,
+        "materials": [
+          {
+            "item": "Illusion Dust",
+            "count": 78
+          },
+          {
+            "item": "Firebloom",
+            "count": 52
+          },
+          {
+            "item": "Crystal Vial",
+            "count": 26
+          }
+        ]
+      },
+      {
+        "from": 295,
+        "to": 299,
+        "name": "Enchant Shield - Greater Stamina",
+        "note": "Use learned formula.",
+        "crafts": 8,
+        "materials": [
+          {
+            "item": "Dream Dust",
+            "count": 48
+          }
+        ]
+      },
+      {
+        "from": 299,
+        "to": 300,
+        "name": "Runed Arcanite Rod",
+        "note": "Formula from Lorelae Wintersong, Nighthaven, Moonglade; binds on pickup.",
+        "crafts": 1,
+        "materials": [
+          {
+            "item": "Arcanite Rod",
+            "count": 1
+          },
+          {
+            "item": "Golden Pearl",
+            "count": 1
+          },
+          {
+            "item": "Illusion Dust",
+            "count": 10
+          },
+          {
+            "item": "Greater Eternal Essence",
+            "count": 4
+          },
+          {
+            "item": "Small Brilliant Shard",
+            "count": 4
+          },
+          {
+            "item": "Large Brilliant Shard",
+            "count": 2
+          }
+        ]
+      }
+    ]
+  },
+  "ENG": {
+    "source": "https://www.wow-professions.com/forever/engineering-leveling-guide",
+    "training": [
+      "Full Engineering trainer; Ironforge or Orgrimmar recommended.",
+      "Springspindle Fizzlegear (Ironforge) or Roxxik (Orgrimmar). Skill 125, level 20.",
+      "Buzzek Bracketswing (Gadgetzan) or Kaylaena Springwhisper (Mount Hyjal). Skill 200, level 35."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 35,
+        "name": "Rough Blasting Powder",
+        "note": "Carry Blacksmith Hammer. Keep powder for bombs.",
+        "crafts": 56,
+        "materials": [
+          {
+            "item": "Rough Stone",
+            "count": 56
+          }
+        ]
+      },
+      {
+        "from": 35,
+        "to": 55,
+        "name": "Handful of Copper Bolts",
+        "note": "Keep all bolts for bombs.",
+        "crafts": 28,
+        "materials": [
+          {
+            "item": "Copper Bar",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "from": 55,
+        "to": 56,
+        "name": "Arclight Spanner",
+        "note": "Keep tool.",
+        "crafts": 1,
+        "materials": [
+          {
+            "item": "Copper Bar",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "from": 56,
+        "to": 75,
+        "name": "Rough Copper Bomb",
+        "note": "Train Journeyman before cap 75.",
+        "crafts": 28,
+        "materials": [
+          {
+            "item": "Copper Bar",
+            "count": 28
+          },
+          {
+            "item": "Handful of Copper Bolts",
+            "count": 28
+          },
+          {
+            "item": "Rough Blasting Powder",
+            "count": 56
+          },
+          {
+            "item": "Linen Cloth",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "from": 75,
+        "to": 95,
+        "name": "Coarse Blasting Powder",
+        "note": "Keep powder for dynamite.",
+        "crafts": 51,
+        "materials": [
+          {
+            "item": "Coarse Stone",
+            "count": 51
+          }
+        ]
+      },
+      {
+        "from": 95,
+        "to": 100,
+        "name": "Coarse Dynamite",
+        "note": "Use retained powder.",
+        "crafts": 17,
+        "materials": [
+          {
+            "item": "Coarse Blasting Powder",
+            "count": 51
+          },
+          {
+            "item": "Linen Cloth",
+            "count": 17
+          }
+        ]
+      },
+      {
+        "from": 100,
+        "to": 105,
+        "name": "Silver Contact",
+        "note": "Alternative Flying Tiger Goggles if silver costly.",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Silver Bar",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "from": 105,
+        "to": 125,
+        "name": "Bronze Tube",
+        "note": "Keep 10 tubes.",
+        "crafts": 25,
+        "materials": [
+          {
+            "item": "Bronze Bar",
+            "count": 50
+          },
+          {
+            "item": "Weak Flux",
+            "count": 25
+          }
+        ]
+      },
+      {
+        "from": 125,
+        "to": 135,
+        "name": "Standard Scope",
+        "note": "Use retained tubes.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Bronze Tube",
+            "count": 10
+          },
+          {
+            "item": "Moss Agate",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 135,
+        "to": 150,
+        "name": "Heavy Blasting Powder then Whirring Bronze Gizmo",
+        "note": "Make 40 powder first, then 15 gizmos. Save both for Explosive Sheep.",
+        "crafts": 55,
+        "materials": [
+          {
+            "item": "Heavy Stone",
+            "count": 40
+          },
+          {
+            "item": "Bronze Bar",
+            "count": 30
+          },
+          {
+            "item": "Wool Cloth",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "from": 150,
+        "to": 160,
+        "name": "Bronze Framework",
+        "note": "Expert: Springspindle Fizzlegear, Ironforge or Roxxik, Orgrimmar. Keep all frameworks.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Bronze Bar",
+            "count": 30
+          },
+          {
+            "item": "Medium Leather",
+            "count": 15
+          },
+          {
+            "item": "Wool Cloth",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "from": 160,
+        "to": 175,
+        "name": "Explosive Sheep",
+        "note": "Use retained parts; retain 5 if planning Goblin specialization.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Heavy Blasting Powder",
+            "count": 30
+          },
+          {
+            "item": "Whirring Bronze Gizmo",
+            "count": 15
+          },
+          {
+            "item": "Bronze Framework",
+            "count": 15
+          },
+          {
+            "item": "Wool Cloth",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "from": 175,
+        "to": 193,
+        "name": "Solid Blasting Powder",
+        "note": "Keep for triggers and bombs.",
+        "crafts": 61,
+        "materials": [
+          {
+            "item": "Solid Stone",
+            "count": 122
+          }
+        ]
+      },
+      {
+        "from": 193,
+        "to": 195,
+        "name": "Gyromatic Micro-Adjustor then Iron Grenade",
+        "note": "Make 1 tool, then up to 3 grenades until 195. Keep tool.",
+        "crafts": 4,
+        "materials": [
+          {
+            "item": "Steel Bar",
+            "count": 4
+          },
+          {
+            "item": "Iron Bar",
+            "count": 3
+          },
+          {
+            "item": "Heavy Blasting Powder",
+            "count": 3
+          },
+          {
+            "item": "Silk Cloth",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "from": 195,
+        "to": 200,
+        "name": "Mithril Tube",
+        "note": "Keep 6 if planning Gnomish specialization.",
+        "crafts": 6,
+        "materials": [
+          {
+            "item": "Mithril Bar",
+            "count": 18
+          }
+        ]
+      },
+      {
+        "from": 200,
+        "to": 215,
+        "name": "Unstable Trigger",
+        "note": "Artisan trainer Buzzek Bracketswing, Gadgetzan or Kaylaena Springwhisper, Mount Hyjal. Keep triggers.",
+        "crafts": 21,
+        "materials": [
+          {
+            "item": "Mithril Bar",
+            "count": 21
+          },
+          {
+            "item": "Mageweave Cloth",
+            "count": 21
+          },
+          {
+            "item": "Solid Blasting Powder",
+            "count": 21
+          }
+        ]
+      },
+      {
+        "from": 215,
+        "to": 238,
+        "name": "Mithril Casing",
+        "note": "Learn Artisan before cap 225; retain casings.",
+        "crafts": 40,
+        "materials": [
+          {
+            "item": "Mithril Bar",
+            "count": 120
+          }
+        ]
+      },
+      {
+        "from": 238,
+        "to": 250,
+        "name": "Hi-Explosive Bomb",
+        "note": "Use retained casings, triggers and powder.",
+        "crafts": 20,
+        "materials": [
+          {
+            "item": "Mithril Casing",
+            "count": 40
+          },
+          {
+            "item": "Unstable Trigger",
+            "count": 20
+          },
+          {
+            "item": "Solid Blasting Powder",
+            "count": 40
+          }
+        ]
+      },
+      {
+        "from": 250,
+        "to": 260,
+        "name": "Dense Blasting Powder",
+        "note": "Keep if needed for later recipes.",
+        "crafts": 44,
+        "materials": [
+          {
+            "item": "Dense Stone",
+            "count": 88
+          }
+        ]
+      },
+      {
+        "from": 260,
+        "to": 280,
+        "name": "Thorium Widget",
+        "note": "Schematic from Gearcutter Cogspinner, Ironforge or Sovik, Orgrimmar.",
+        "crafts": 20,
+        "materials": [
+          {
+            "item": "Thorium Bar",
+            "count": 60
+          },
+          {
+            "item": "Runecloth",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "from": 280,
+        "to": 286,
+        "name": "Thorium Widget",
+        "note": "Continue learned schematic.",
+        "crafts": 8,
+        "materials": [
+          {
+            "item": "Thorium Bar",
+            "count": 24
+          },
+          {
+            "item": "Runecloth",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "from": 286,
+        "to": 300,
+        "name": "Thorium Tube",
+        "note": "Schematic: Xizzer Fizzbolt, Everlook or Kor'gar, Riverglades; binds on pickup.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Thorium Bar",
+            "count": 90
+          }
+        ]
+      }
+    ]
+  },
+  "LW": {
+    "source": "https://www.wow-professions.com/forever/leatherworking-leveling-guide",
+    "training": [
+      "Simon Tanner (Stormwind), Fimble Finespindle (Ironforge), Faldron (Darnassus) or faction capital.",
+      "Telonis (Darnassus) or Una (Thunder Bluff). Skill 125, level 20.",
+      "Drakk Stonehand (Aerie Peak, Hinterlands) or Hahrana Ironhide (Camp Mojache, Feralas). Skill 200, level 35."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 30,
+        "name": "Light Leather",
+        "note": "Convert ruined scraps.",
+        "crafts": 35,
+        "materials": [
+          {
+            "item": "Ruined Leather Scraps",
+            "count": 105
+          }
+        ]
+      },
+      {
+        "from": 30,
+        "to": 40,
+        "name": "Cured Light Hide",
+        "note": "Keep for pants. Alternative Light Armor Kit if hides unavailable.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Light Hide",
+            "count": 10
+          },
+          {
+            "item": "Salt",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 40,
+        "to": 70,
+        "name": "Embossed Leather Gloves",
+        "note": "Learn at trainer.",
+        "crafts": 30,
+        "materials": [
+          {
+            "item": "Light Leather",
+            "count": 90
+          },
+          {
+            "item": "Coarse Thread",
+            "count": 60
+          }
+        ]
+      },
+      {
+        "from": 70,
+        "to": 80,
+        "name": "Embossed Leather Pants",
+        "note": "Train Journeyman before 75; use saved hides.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Cured Light Hide",
+            "count": 10
+          },
+          {
+            "item": "Light Leather",
+            "count": 60
+          },
+          {
+            "item": "Coarse Thread",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "from": 80,
+        "to": 95,
+        "name": "Cured Medium Hide",
+        "note": "Keep 20 for Dark Leather Belt.",
+        "crafts": 20,
+        "materials": [
+          {
+            "item": "Medium Hide",
+            "count": 20
+          },
+          {
+            "item": "Salt",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "from": 95,
+        "to": 105,
+        "name": "Fine Leather Belt",
+        "note": "Keep 20 belts for next step.",
+        "crafts": 22,
+        "materials": [
+          {
+            "item": "Light Leather",
+            "count": 132
+          },
+          {
+            "item": "Coarse Thread",
+            "count": 44
+          }
+        ]
+      },
+      {
+        "from": 105,
+        "to": 125,
+        "name": "Dark Leather Belt",
+        "note": "Use saved belts and hides.",
+        "crafts": 20,
+        "materials": [
+          {
+            "item": "Fine Leather Belt",
+            "count": 20
+          },
+          {
+            "item": "Cured Medium Hide",
+            "count": 20
+          },
+          {
+            "item": "Fine Thread",
+            "count": 40
+          },
+          {
+            "item": "Gray Dye",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "from": 125,
+        "to": 130,
+        "name": "Heavy Leather",
+        "note": "Convert Medium Leather; retain result.",
+        "crafts": 8,
+        "materials": [
+          {
+            "item": "Medium Leather",
+            "count": 40
+          }
+        ]
+      },
+      {
+        "from": 130,
+        "to": 143,
+        "name": "Cured Heavy Hide",
+        "note": "Keep all 25 for shoulders and gloves. Alternative Hillman's Leather Gloves until 150.",
+        "crafts": 25,
+        "materials": [
+          {
+            "item": "Heavy Hide",
+            "count": 25
+          },
+          {
+            "item": "Salt",
+            "count": 75
+          }
+        ]
+      },
+      {
+        "from": 143,
+        "to": 150,
+        "name": "Hillman's Leather Gloves",
+        "note": "Learn at trainer.",
+        "crafts": 8,
+        "materials": [
+          {
+            "item": "Medium Leather",
+            "count": 112
+          },
+          {
+            "item": "Fine Thread",
+            "count": 32
+          }
+        ]
+      },
+      {
+        "from": 150,
+        "to": 165,
+        "name": "Barbaric Shoulders",
+        "note": "Expert: Telonis, Darnassus or Una, Thunder Bluff.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Heavy Leather",
+            "count": 120
+          },
+          {
+            "item": "Cured Heavy Hide",
+            "count": 15
+          },
+          {
+            "item": "Fine Thread",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "from": 165,
+        "to": 175,
+        "name": "Guardian Gloves",
+        "note": "Use saved Cured Heavy Hides.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Heavy Leather",
+            "count": 40
+          },
+          {
+            "item": "Cured Heavy Hide",
+            "count": 10
+          },
+          {
+            "item": "Silken Thread",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 175,
+        "to": 185,
+        "name": "Barbaric Harness",
+        "note": "Iron Buckles from Blacksmiths.",
+        "crafts": 10,
+        "materials": [
+          {
+            "item": "Heavy Leather",
+            "count": 140
+          },
+          {
+            "item": "Fine Thread",
+            "count": 20
+          },
+          {
+            "item": "Iron Buckle",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 185,
+        "to": 205,
+        "name": "Nightscape Headband",
+        "note": "Learn at Expert trainer.",
+        "crafts": 22,
+        "materials": [
+          {
+            "item": "Thick Leather",
+            "count": 110
+          },
+          {
+            "item": "Silken Thread",
+            "count": 44
+          }
+        ]
+      },
+      {
+        "from": 205,
+        "to": 235,
+        "name": "Nightscape Pants",
+        "note": "Artisan: Drakk Stonehand, Aerie Peak or Hahrana Ironhide, Camp Mojache. Train before cap 225.",
+        "crafts": 36,
+        "materials": [
+          {
+            "item": "Thick Leather",
+            "count": 504
+          },
+          {
+            "item": "Silken Thread",
+            "count": 144
+          }
+        ]
+      },
+      {
+        "from": 235,
+        "to": 265,
+        "name": "Wicked Leather Gauntlets",
+        "note": "Pattern from Leonard Porter, Western Plaguelands or Werg Thickblade, Tirisfal.",
+        "crafts": 36,
+        "materials": [
+          {
+            "item": "Rugged Leather",
+            "count": 288
+          },
+          {
+            "item": "Black Dye",
+            "count": 36
+          },
+          {
+            "item": "Rune Thread",
+            "count": 36
+          }
+        ]
+      },
+      {
+        "from": 265,
+        "to": 300,
+        "name": "Runic Leather Headband",
+        "note": "Pattern from Jase Farlane, Light's Hope Chapel, Eastern Plaguelands.",
+        "crafts": 49,
+        "materials": [
+          {
+            "item": "Rugged Leather",
+            "count": 686
+          },
+          {
+            "item": "Runecloth",
+            "count": 490
+          },
+          {
+            "item": "Rune Thread",
+            "count": 49
+          }
+        ]
+      }
+    ]
+  },
+  "TAIL": {
+    "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide",
+    "training": [
+      "Sellandus (Stormwind), Jormund Stonebrow (Ironforge), Me'lynn (Darnassus) or faction capital.",
+      "Georgio Bolero (Stormwind) or Josef Gregorian (Undercity). Skill 125, level 20.",
+      "Timothy Worthington (Theramore) or Daryl Stack (Tarren Mill). Skill 200, level 35."
+    ],
+    "rows": [
+      {
+        "from": 1,
+        "to": 30,
+        "name": "Bolt of Linen Cloth",
+        "note": "Retain bolts.",
+        "crafts": 30,
+        "materials": [
+          {
+            "item": "Linen Cloth",
+            "count": 60
+          }
+        ]
+      },
+      {
+        "from": 30,
+        "to": 55,
+        "name": "Linen Belt",
+        "note": "Use retained bolts.",
+        "crafts": 28,
+        "materials": [
+          {
+            "item": "Bolt of Linen Cloth",
+            "count": 28
+          },
+          {
+            "item": "Coarse Thread",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "from": 55,
+        "to": 80,
+        "name": "Bolt of Woolen Cloth",
+        "note": "Train Journeyman; retain bolts.",
+        "crafts": 37,
+        "materials": [
+          {
+            "item": "Wool Cloth",
+            "count": 111
+          }
+        ]
+      },
+      {
+        "from": 80,
+        "to": 95,
+        "name": "Woolen Cape",
+        "note": "Use retained bolts.",
+        "crafts": 22,
+        "materials": [
+          {
+            "item": "Bolt of Woolen Cloth",
+            "count": 22
+          },
+          {
+            "item": "Fine Thread",
+            "count": 22
+          }
+        ]
+      },
+      {
+        "from": 95,
+        "to": 100,
+        "name": "Double-stitched Woolen Shoulders",
+        "note": "Use retained bolts.",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Bolt of Woolen Cloth",
+            "count": 15
+          },
+          {
+            "item": "Fine Thread",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 100,
+        "to": 120,
+        "name": "Bolt of Silk Cloth",
+        "note": "Retain bolts for later crafting.",
+        "crafts": 55,
+        "materials": [
+          {
+            "item": "Silk Cloth",
+            "count": 220
+          }
+        ]
+      },
+      {
+        "from": 120,
+        "to": 125,
+        "name": "Azure Silk Hood",
+        "note": "Learn from trainer.",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Bolt of Silk Cloth",
+            "count": 10
+          },
+          {
+            "item": "Blue Dye",
+            "count": 10
+          },
+          {
+            "item": "Fine Thread",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "from": 125,
+        "to": 140,
+        "name": "Small Silk Pack",
+        "note": "Learn from trainer.",
+        "crafts": 15,
+        "materials": [
+          {
+            "item": "Bolt of Silk Cloth",
+            "count": 45
+          },
+          {
+            "item": "Heavy Leather",
+            "count": 30
+          },
+          {
+            "item": "Fine Thread",
+            "count": 45
+          }
+        ]
+      },
+      {
+        "from": 140,
+        "to": 150,
+        "name": "Bolt of Mageweave",
+        "note": "Expert trainer Georgio Bolero, Stormwind or Josef Gregorian, Undercity. Retain bolts.",
+        "crafts": 23,
+        "materials": [
+          {
+            "item": "Mageweave Cloth",
+            "count": 115
+          }
+        ]
+      },
+      {
+        "from": 150,
+        "to": 171,
+        "name": "Crimson Silk Vest",
+        "note": "Train Expert before cap 150.",
+        "crafts": 21,
+        "materials": [
+          {
+            "item": "Bolt of Silk Cloth",
+            "count": 84
+          },
+          {
+            "item": "Red Dye",
+            "count": 42
+          },
+          {
+            "item": "Fine Thread",
+            "count": 42
+          }
+        ]
+      },
+      {
+        "from": 171,
+        "to": 185,
+        "name": "Crimson Silk Pantaloons",
+        "note": "Learn from Expert trainer.",
+        "crafts": 16,
+        "materials": [
+          {
+            "item": "Bolt of Silk Cloth",
+            "count": 64
+          },
+          {
+            "item": "Red Dye",
+            "count": 32
+          },
+          {
+            "item": "Silken Thread",
+            "count": 32
+          }
+        ]
+      },
+      {
+        "from": 185,
+        "to": 200,
+        "name": "Black Mageweave Leggings",
+        "note": "Learn from Expert trainer.",
+        "crafts": 22,
+        "materials": [
+          {
+            "item": "Bolt of Mageweave",
+            "count": 44
+          },
+          {
+            "item": "Silken Thread",
+            "count": 66
+          }
+        ]
+      },
+      {
+        "from": 200,
+        "to": 205,
+        "name": "Black Mageweave Shoulders",
+        "note": "Artisan trainer Timothy Worthington, Theramore or Daryl Stack, Tarren Mill.",
+        "crafts": 5,
+        "materials": [
+          {
+            "item": "Bolt of Mageweave",
+            "count": 15
+          },
+          {
+            "item": "Heavy Silken Thread",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "from": 205,
+        "to": 215,
+        "name": "Bolt of Runecloth",
+        "note": "Retain bolts.",
+        "crafts": 23,
+        "materials": [
+          {
+            "item": "Runecloth",
+            "count": 115
+          }
+        ]
+      },
+      {
+        "from": 215,
+        "to": 225,
+        "name": "Red Mageweave Bag",
+        "note": "Learn at Artisan trainer.",
+        "crafts": 17,
+        "materials": [
+          {
+            "item": "Bolt of Mageweave",
+            "count": 85
+          },
+          {
+            "item": "Red Dye",
+            "count": 34
+          },
+          {
+            "item": "Heavy Silken Thread",
+            "count": 34
+          }
+        ]
+      },
+      {
+        "from": 225,
+        "to": 240,
+        "name": "Runecloth Belt",
+        "note": "Learn Artisan before cap 225.",
+        "crafts": 24,
+        "materials": [
+          {
+            "item": "Bolt of Runecloth",
+            "count": 72
+          },
+          {
+            "item": "Rune Thread",
+            "count": 24
+          }
+        ]
+      },
+      {
+        "from": 240,
+        "to": 250,
+        "name": "Runecloth Gloves",
+        "note": "Pattern Qia, Everlook, Winterspring (binds on pickup).",
+        "crafts": 11,
+        "materials": [
+          {
+            "item": "Bolt of Runecloth",
+            "count": 44
+          },
+          {
+            "item": "Rugged Leather",
+            "count": 44
+          },
+          {
+            "item": "Rune Thread",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "from": 250,
+        "to": 280,
+        "name": "Runecloth Cuffs",
+        "note": "Pattern from Pexmit, Mount Hyjal; if unavailable use Runecloth Gloves to 260 and Runecloth Shoulders to 280 (world drop).",
+        "crafts": 39,
+        "materials": [
+          {
+            "item": "Bolt of Runecloth",
+            "count": 195
+          },
+          {
+            "item": "Ironweb Spider Silk",
+            "count": 39
+          },
+          {
+            "item": "Rune Thread",
+            "count": 39
+          }
+        ]
+      },
+      {
+        "from": 280,
+        "to": 300,
+        "name": "Runecloth Shoulders",
+        "note": "World-drop pattern, Auction House. Alternative Wizardweave Turban if pattern available.",
+        "crafts": 58,
+        "materials": [
+          {
+            "item": "Bolt of Runecloth",
+            "count": 406
+          },
+          {
+            "item": "Ironweb Spider Silk",
+            "count": 116
+          },
+          {
+            "item": "Rugged Leather",
+            "count": 232
+          },
+          {
+            "item": "Rune Thread",
+            "count": 58
+          }
+        ]
+      }
+    ]
+  }
+}
