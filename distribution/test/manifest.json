@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.35",
+  "version": "JB26.3.36",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/3c0f323d2a2ca689146d2b7061f4c671d328caf7/distribution/jcdrbox-syndicator-integration/output/JCDRbox_JB26.3.35_Syndicator_Integration_TEST.zip",
-  "sha256": "b020f318ca46e048e33addfebdc3a4c8aa4bb28f1f64a9b631cea239dac44043",
-  "notes": "Optional Syndicator API, explicit guide-open/manual Sync Stock only, scoped materials via trusted team protocol, same-round bag snapshots deducted provisionally; bank cached separately, unknown never zero. No new tickers/polling/bag-change broadcasts. Lua 5.1/CI regression PASS, in-game OPEN. Main TEST .26 and STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/66518f1b50e43479c67c19a8bc698389a00c5f91/distribution/jcdrbox-farming-guide/output/JCDRbox_JB26.3.36_Farming_Guide_TEST.zip",
+  "sha256": "f43f9aac786cd20e3182952b69da7a505db7e00f93efbaae226b23c511f3efa8",
+  "notes": "Integrated Leveling/Farming Guide, clickable material allocations, shared Sync Stock, independent windows, 18 intermediate recipes and 29 source entries (partial coverage). No new polling/tickers/bag broadcasts. Cached bank separate, unknown not zero. Lua 5.1 and actual UI mocks PASS; ingame OPEN. Party Pawn unchanged. Main TEST .26 and STABLE unchanged."
 }
