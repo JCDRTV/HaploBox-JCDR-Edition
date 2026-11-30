@@ -51,6 +51,7 @@ local function readContainers(containers)
     return totals,complete
 end
 function I.ReadLocal()
+    if TradeFrame and call(TradeFrame.IsShown,TradeFrame) then return {bagStatus="unknown",bankStatus="unknown"} end
     local api=Syndicator and Syndicator.API
     if not api or call(api.IsReady)~=true then return {bagStatus="unknown",bankStatus="unknown"} end
     local key=call(api.GetCurrentCharacter)
@@ -146,10 +147,10 @@ function I.Open(step)
     return I.Sync(step)
 end
 local function parts(payload)
-    local names={}
+    local names,seen={},{}
     for name in (payload..";"):gmatch("(.-);") do
-        if not knownName(name) or #names>=8 then return nil end
-        names[#names+1]=name
+        if not knownName(name) or seen[name] or #names>=8 then return nil end
+        seen[name]=true;names[#names+1]=name
     end
     return #names>0 and names or nil
 end
@@ -171,10 +172,11 @@ function I.Receive(g,msg)
     if not index or index<1 or index>64 or #id>90 then return end
     if kind=="Q" then
         local names=parts(payload)
-        if not names or #payload>140 then return end
+        local key=teamKey()
+        if not names or #payload>140 or id:sub(1,#g+1)~=g.."-" then return end
         -- Only one Syndicator read per requester and round, no background events.
         local old=served[g]
-        if not old or old.id~=id then old={id=id,snapshot=I.ReadLocal(),done={}};served[g]=old end
+        if not old or old.id~=id or old.key~=key then old={id=id,key=key,snapshot=I.ReadLocal(),done={}};served[g]=old end
         if old.done[index] then return end
         old.done[index]=true
         local s=old.snapshot
@@ -262,6 +264,6 @@ function I.Label(step)
     local names=I.Names(step)
     if #names==0 then return "Inventory: no crafting materials" end
     local stock,status=I.Stock(step)
-    if not stock then return "Inventory: Unknown / incomplete | Sync Stock" end
-    return "Inventory: sampled bags | bank cached | Sync Stock after trades"
+    if not stock then return "Stock: Unknown / incomplete | Sync Stock" end
+    return "Stock: sampled bags | bank cached | resync after trades"
 end
