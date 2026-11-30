@@ -46,6 +46,13 @@ assert len(matches)==1
 old=matches[0].group(0)
 save("HaploBox.toc",replace(toc,old,old+"\n"+old.replace("Inventory.lua","Farming.lua")))
 engine=read("ProfessionGuide/Materials.lua")
+extra=json.loads((HERE/"recipes.json").read_text())
+for item,recipe in extra["recipes"].items():
+    assert recipe["output"]==1 and recipe["source"].startswith("https://www.wow-professions.com/forever/")
+    assert all(isinstance(m["count"],int) and m["count"]>0 for m in recipe["ingredients"])
+engine=replace(engine,'M.VERSION = "JB26.3.34"', 'M.VERSION = "JB26.3.36"\n'
+    +'for name,recipe in pairs('+lua(extra["recipes"])+') do assert(not M.RECIPES[name]);M.RECIPES[name]=recipe end\n'
+    +'for name in pairs('+lua({name:True for name in set(extra["raw"])|set(sources)})+') do if not M.RECIPES[name] then M.RAW[name]=true end end')
 engine=replace(engine,"stockUsed = {}, stockRemaining = stock, raw = {},",
     "stockUsed = {}, carryUsed = {}, byTarget = {}, stockRemaining = stock, raw = {},")
 engine=replace(engine,"            carry[item] = carry[item] - extra",
@@ -159,7 +166,7 @@ with tempfile.TemporaryDirectory() as d,zipfile.ZipFile(target) as z:
     # Existing visibility assertion must include the newly independent farming window.
     old=previous_test.read_text()
     old=replace(old,"PG.SetViewOpen(main:IsShown() or run:IsShown())","PG.SetViewOpen(main:IsShown() or run:IsShown() or farm:IsShown())")
-    previous_test.write_text(old)
+    previous_test.write_text(old+"\n"+(HERE/"test_ui_append.lua").read_text())
     subprocess.run(["lua5.1",str(previous_test),str(addon)],check=True)
     previous_material_test=Path(d)/"test_materials.lua"
     previous_material_test.write_bytes(subprocess.check_output(
@@ -195,7 +202,7 @@ with tempfile.TemporaryDirectory() as d,zipfile.ZipFile(target) as z:
                 assert new.count(token)==old.count(token),(n,token)
 report={"version":VERSION,"base":BASE_COMMIT,"base_zip":BASE_PATH,
 "base_sha256":BASE_SHA,"sha256":hashlib.sha256(target.read_bytes()).hexdigest(),
-"recipe_database":"unchanged .34 (11 seed recipes)",
+"recipe_database":"11 prior + "+str(len(extra["recipes"]))+" source-supported intermediate recipes",
 "farming_source_count":len(sources),"farming_model_mock":"PASS",
 "inventory_policy":"explicit open/manual sync; no automatic bag events; cached bank separate",
 "syndicator_mock":"PASS",
