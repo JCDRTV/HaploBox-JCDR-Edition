@@ -57,7 +57,9 @@ local function equipment(id)
     return loc:match("^INVTYPE_") and loc~="INVTYPE_NON_EQUIP_IGNORE" and loc~="INVTYPE_BAG"
         and loc~="INVTYPE_QUIVER" and loc~="INVTYPE_TABARD" and loc~="INVTYPE_BODY"
 end''')
-    r('    if IsInRaid and IsInRaid() then return "RAID" end','    if IsInRaid and IsInRaid() then return nil end')
+    r('    if type(LE_PARTY_CATEGORY_INSTANCE)=="number" and IsInGroup(LE_PARTY_CATEGORY_INSTANCE) then return "INSTANCE_CHAT" end\n    if IsInRaid and IsInRaid() then return "RAID" end',
+'''    if IsInRaid and IsInRaid() then return nil end
+    if type(LE_PARTY_CATEGORY_INSTANCE)=="number" and IsInGroup(LE_PARTY_CATEGORY_INSTANCE) then return "INSTANCE_CHAT" end''')
     r('value=GREEN.."+"..tostring(round(pct)).."%"..RESET','value=GREEN..string.format("+%.1f%%",pct)..RESET')
     r('    elseif code=="NOUP" then value=GREY.."NO UPGRADE"..RESET','''    elseif code=="DOWN" and type(pct)=="number" and pct<0 and pct>=-100 then
         value=RED..string.format("%.1f%%",pct)..RESET
@@ -247,7 +249,7 @@ local function installInvalidationHooks()
     if type(hooksecurefunc)~="function" then return end
     for _,name in ipairs({"CloseAllBags","CloseBackpack","CloseBag",
         "PawnSetStatValue","PawnSetScaleVisible","PawnSetShowUpgradesForWeapons",
-        "PawnSetScaleNormalizationFactor","PawnDeleteScale","PawnAddScale","PawnResetProviderScales","PawnOnInventoryChanged"}) do
+        "PawnSetScaleNormalizationFactor","PawnDeleteScale","PawnAddScale","PawnResetProviderScales"}) do
         if not hooks[name] and type(_G[name])=="function" then
             local cb=name:sub(1,5)=="Close" and reset or invalidateLocal
             local ok=pcall(hooksecurefunc,name,cb)
@@ -341,5 +343,21 @@ end
         local code,pct=signedHoverNoUp(signedHover,n,base)
         return code,pct,group,required,lvl,n,equippedWeaponSet,"NONE",base
     end''')
+    # For fully resolved carried weapon pairs, retain the actual complete-set comparison.
+    s=replace(s,"local function bagSetResult(candidate,baseline,s,partnerKind,group,required,lvl)",
+        "local function bagSetResult(candidate,baseline,s,partnerKind,group,required,lvl,signedHover)")
+    s=replace(s,'    if complete<=baseline then return "NOUP",0,group,required,lvl,candidate,baseline,"BAG_PAIR",baseline end',
+'''    if complete<=baseline then
+        local code,pct="NOUP",0
+        if signedHover and not unresolved and baseline>0 and complete>=0 then
+            pct=(complete-baseline)/baseline*100
+            code=pct<-.01 and "DOWN" or "EQUAL"
+            if code=="EQUAL" then pct=0 end
+        end
+        return code,pct,group,required,lvl,candidate,baseline,"BAG_PAIR",baseline
+    end''')
+    for args in ["n,compare.base,s,partnerKind,group,required,lvl","n,equippedWeaponSet,s,\\"OFF\\",group,required,lvl","n,equippedWeaponSet,s,\\"MAIN\\",group,required,lvl"]:
+        args=args.replace('\\\\"','"')
+        s=replace(s,"return bagSetResult("+args+")","return bagSetResult("+args+",signedHover)")
     s=replace(s,"return evaluate(id,exactItemString,true)","return evaluate(id,exactItemString,true,true)")
     return s
