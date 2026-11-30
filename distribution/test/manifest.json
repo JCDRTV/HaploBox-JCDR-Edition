@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.37",
+  "version": "JB26.3.38",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/045123ebab1ea831575d05c5248ced85cdedfa55/distribution/jcdrbox-profession-tooltip/output/JCDRbox_JB26.3.37_Profession_Tooltip_TEST.zip",
-  "sha256": "3ff2787e37bcd2e177cde6354fa4fef9c224cbe6c644fa4fb0eebe7d97011f50",
-  "notes": "Normal KEEP for known present/future material needs; CTRL modifier opens local adjacent profession details, SHIFT optional via /hbprofkey SHIFT; ALT reserved. Active-team cached skills, local skill event refresh, no hover network, no new polling/tickers. Pawn files byte-identical .36; existing profession sync unchanged. Partial recipe coverage, English-name match, live client acceptance OPEN. Lua/tooltip mocks and full prior regression PASS. Main TEST .26 and STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/47bb81e74850de1655393a35f224a4f6688951fc/distribution/jcdrbox-party-pawn-standard-hover/output/JCDRbox_JB26.3.38_Party_Pawn_Standard_Hover_TEST.zip",
+  "sha256": "865da2d048d2a1ae7d61157ce5f9ea9602ef039a9663b363b2312e15713604f0",
+  "notes": "Team A Party Pawn normal equipment hover; existing priority dice/ownership; signed downgrades only when comparison known. 128-item exact-link memory cache scoped to recognized bag root, otherwise single hover; equipment/bag/scale events targeted invalidation and stale reply rejection. Existing hover timer retries removed. Legacy separate LootAdvisor panel retains ALT. Profession Advisor CTRL unchanged. Lua mocks and regressions PASS; actual Pawn/Baganator API, UI, signed comparisons and all five clients ingame OPEN. Main TEST .26 and STABLE untouched."
 }
