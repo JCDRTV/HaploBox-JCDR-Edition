@@ -1,0 +1,80 @@
+{
+  "recipes": {
+    "Rough Grinding Stone": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Rough Stone",
+          "count": 2
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide"
+    },
+    "Coarse Grinding Stone": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Coarse Stone",
+          "count": 2
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide"
+    },
+    "Heavy Grinding Stone": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Heavy Stone",
+          "count": 3
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide"
+    },
+    "Solid Grinding Stone": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Solid Stone",
+          "count": 4
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide"
+    },
+    "Bolt of Linen Cloth": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Linen Cloth",
+          "count": 2
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+    },
+    "Bolt of Woolen Cloth": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Wool Cloth",
+          "count": 3
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+    },
+    "Bolt of Silk Cloth": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Silk Cloth",
+          "count": 4
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/tailoring-leveling-guide"
+    }
+  },
+  "raw": [
+    "Rough Stone",
+    "Coarse Stone",
+    "Heavy Stone",
+    "Solid Stone"
+  ]
+}
