@@ -1,0 +1,28 @@
+name: JB26.3.32 Window Management candidate
+on:
+  push:
+    branches: [test/jb26.3.32-window-management]
+    paths:
+      - 'distribution/jcdrbox-window-management/**'
+      - '.github/workflows/jb26-3-32-window-management.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: sudo apt-get update -qq && sudo apt-get install -y lua5.1
+      - run: python3 distribution/jcdrbox-window-management/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JB26.3.32-Window-Management-TEST
+          path: distribution/jcdrbox-window-management/output/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f distribution/jcdrbox-window-management/output/
+          git commit -m "Build verified JB26.3.32 candidate [skip ci]"
+          git push origin HEAD:refs/heads/test/jb26.3.32-window-management
