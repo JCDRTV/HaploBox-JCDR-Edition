@@ -55,19 +55,19 @@ data=replace(read("ProfessionGuide/Data.lua"),
              'PG.VERSION = "JB26.3.33-TEST"','PG.VERSION = "JB26.3.34-TEST"')
 save("ProfessionGuide/Data.lua",data)
 toc=changes["HaploBox/HaploBox.toc"].decode()
-matches=list(re.finditer(r"(?m)^([^\\r\\n]*ProfessionGuide[\\\\/]Data\\.lua)\\r?$",toc))
+matches=list(re.finditer(r"(?m)^([^\r\n]*ProfessionGuide[\\/]Data\.lua)\r?$",toc))
 assert len(matches)==1,"could not identify unique TOC guide module entry"
 old=matches[0].group(0)
-new=old+"\\n"+old.replace("Data.lua","Materials.lua")
+new=old+"\n"+old.replace("Data.lua","Materials.lua")
 toc=replace(toc,old,new)
 save("HaploBox.toc",toc)
 ui=read("ProfessionGuide/UI.lua")
-anchor='    else run.nextStep:SetText("") end\\nend'
+anchor='    else run.nextStep:SetText("") end\nend'
 assert ui.count(anchor)==1,"guide refresh anchor changed"
-ui=replace(ui,anchor,'    else run.nextStep:SetText("") end\\n'
-    '    if PG.Materials and PG.Materials.Recalculate then\\n'
-    '        PG.Materials.Recalculate(code,row,s,objective,manualIndex)\\n'
-    '    end\\nend')
+ui=replace(ui,anchor,'    else run.nextStep:SetText("") end\n'
+    '    if PG.Materials and PG.Materials.Recalculate then\n'
+    '        PG.Materials.Recalculate(code,row,s,objective,manualIndex)\n'
+    '    end\nend')
 save("ProfessionGuide/UI.lua",ui)
 out=HERE/"output";out.mkdir(exist_ok=True)
 target=out/("JCDRbox_"+VERSION+"_Material_Engine_TEST.zip")
@@ -122,5 +122,5 @@ report={"version":VERSION,"base":BASE_COMMIT,"base_zip":BASE_PATH,
 "macro_recovery_mock":"PASS","profession_sync_mock":"PASS",
 "existing_box_regression":"PASS","zip_crc":"PASS",
 "ingame":"OPEN","manifest":"NOT UPDATED"}
-(out/"build-report.json").write_text(json.dumps(report,indent=2)+"\\n")
+(out/"build-report.json").write_text(json.dumps(report,indent=2)+"\n")
 print(json.dumps(report,indent=2))
