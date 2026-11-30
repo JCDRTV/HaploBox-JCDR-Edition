@@ -1,0 +1,151 @@
+{
+  "version": "JB26.3.34",
+  "context": "WoW Forever only; verified seed recipes; do not infer missing recipes from estimated guide rows",
+  "recipes": {
+    "Copper Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Copper Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Tin Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Tin Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Bronze Bar": {
+      "output": 2,
+      "ingredients": [
+        {
+          "item": "Copper Bar",
+          "count": 1
+        },
+        {
+          "item": "Tin Bar",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "Smelt Bronze gives two bars per craft"
+    },
+    "Silver Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Silver Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Iron Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Iron Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Gold Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Gold Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Steel Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Iron Bar",
+          "count": 1
+        },
+        {
+          "item": "Coal",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Mithril Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Mithril Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Thorium Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Thorium Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "note": "WoW Forever source; validate in game"
+    },
+    "Azerothium Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Pitchblende",
+          "count": 2
+        },
+        {
+          "item": "Coal",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-changes",
+      "note": "New WoW Forever bar: smelt at forge"
+    },
+    "Heavy Thorium Bar": {
+      "output": 1,
+      "ingredients": [
+        {
+          "item": "Heavy Thorium Ore",
+          "count": 1
+        }
+      ],
+      "source": "https://www.wow-professions.com/forever/mining-changes",
+      "note": "New WoW Forever bar: Molten Foundry required"
+    }
+  },
+  "raw": [
+    "Copper Ore",
+    "Tin Ore",
+    "Silver Ore",
+    "Iron Ore",
+    "Gold Ore",
+    "Coal",
+    "Mithril Ore",
+    "Thorium Ore",
+    "Pitchblende",
+    "Heavy Thorium Ore"
+  ]
+}
