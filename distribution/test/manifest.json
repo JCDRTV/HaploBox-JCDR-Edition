@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.26",
+  "version": "JB26.3.27",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/e4c5f5d8ee750fbbc7499f24ea4778fceadf8624/distribution/jcdrbox-quality-performance/output/JCDRbox_JB26.3.26_Quality_Performance_TEST.zip",
-  "sha256": "6b318c434294aa46561b6e655fda6048c31dc60f7e1673d31775354dbb127ff9",
-  "notes": "Repair Macros button; conservative character-only macro registry recovery on BOX ON; profession sync while a team member has a window open; icons, red training cap, green 300/300. Lua syntax, mocked macro/sync tests, BOX regression and ZIP CRC pass. Ingame acceptance open. STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/f4241451c9bfc5f2de26389f3f3da506784fff35/distribution/jcdrbox-macro-startup/output/JCDRbox_JB26.3.27_Macro_Startup_TEST.zip",
+  "sha256": "c00f68fe9ec1d6e34c929c94fd586e8ae9ee33e592801fdd7b892d43a2058714",
+  "notes": "Startup macro registry retention and event-only readiness retry. Lua syntax, startup/macro/profession sync/BOX regression mocks, ZIP CRC and SHA pass. Ingame acceptance open. Candidate only; main TEST stays .26, STABLE unchanged."
 }
