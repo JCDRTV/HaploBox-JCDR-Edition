@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.34",
+  "version": "JB26.3.35",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/eceb1ae0275b52278c8a77c2361b51f5592d9d63/distribution/jcdrbox-material-engine/output/JCDRbox_JB26.3.34_Material_Engine_TEST.zip",
-  "sha256": "8f814c4abc14fc4ca42ef160c9a3f76a74846e60beb124383e8189a65f3d036c",
-  "notes": "WoW Forever Material Engine .34: 11 explicit sourced recipes, recursive exact craft rounding/aggregation, surplus, stock-ready balancing, estimated remaining crafts on skill refresh and unknown-recipe safeguards; offline regressions PASS, ingame OPEN. This manifest is pinned only on the .34 candidate branch. Active main TEST .26 and STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/3c0f323d2a2ca689146d2b7061f4c671d328caf7/distribution/jcdrbox-syndicator-integration/output/JCDRbox_JB26.3.35_Syndicator_Integration_TEST.zip",
+  "sha256": "b020f318ca46e048e33addfebdc3a4c8aa4bb28f1f64a9b631cea239dac44043",
+  "notes": "Optional Syndicator API, explicit guide-open/manual Sync Stock only, scoped materials via trusted team protocol, same-round bag snapshots deducted provisionally; bank cached separately, unknown never zero. No new tickers/polling/bag-change broadcasts. Lua 5.1/CI regression PASS, in-game OPEN. Main TEST .26 and STABLE unchanged."
 }
