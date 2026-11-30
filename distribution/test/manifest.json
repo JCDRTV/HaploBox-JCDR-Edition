@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.32",
+  "version": "JB26.3.34",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/60599434de2bea42857eddc53fae1ad193ec6136/distribution/jcdrbox-window-management/output/JCDRbox_JB26.3.32_Window_Management_TEST.zip",
-  "sha256": "6c5a45c0bf0b9d21415f809a0b04ed9aedf72f59b8867de465b192fbfe190ed3",
-  "notes": "Independent window opening chain, optional Shift-click docking, saved position/scale/lock, fixed layout scale grip and native Management/Loot resize. Party position and secure handlers unchanged. Specialized HUD/run overlays retain existing controls. Offline CI PASS; ingame OPEN. Main TEST and STABLE not changed."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/eceb1ae0275b52278c8a77c2361b51f5592d9d63/distribution/jcdrbox-material-engine/output/JCDRbox_JB26.3.34_Material_Engine_TEST.zip",
+  "sha256": "8f814c4abc14fc4ca42ef160c9a3f76a74846e60beb124383e8189a65f3d036c",
+  "notes": "WoW Forever Material Engine .34: 11 explicit sourced recipes, recursive exact craft rounding/aggregation, surplus, stock-ready balancing, estimated remaining crafts on skill refresh and unknown-recipe safeguards; offline regressions PASS, ingame OPEN. This manifest is pinned only on the .34 candidate branch. Active main TEST .26 and STABLE unchanged."
 }
