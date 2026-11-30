@@ -1,0 +1,21 @@
+{
+  "version": "JB26.3.29",
+  "base": "e3457ff9bc1e5a1774e6a46146edfd27506e8c08",
+  "base_sha256": "de091f5acf4107bbdd6a5d94058e1572149945c36ef9cf83b0b27eeb06443782",
+  "sha256": "eadef63ef5cf605f88ff82320a445984606a87594af75452e6248fc30a273fca",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/Party.lua"
+  ],
+  "unchanged_files": 180,
+  "lua_5_1_syntax": "PASS",
+  "party_bars_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "startup_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "profession_sync_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
