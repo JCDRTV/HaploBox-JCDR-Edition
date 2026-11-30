@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.39",
+  "version": "JB26.3.40",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/02e78362af3146b5ab9b3c9860c07b4d88512e50/distribution/jcdrbox-syndicator-cross-account/output/JCDRbox_JB26.3.39_Syndicator_Cross_Account_TEST.zip",
-  "sha256": "127c24cdbcc6c6d348a81256e662235cce54d9611c47d8a942a755c888bc0282",
-  "notes": "Cross-account bags/bank snapshot for active team characters. Explicit /hbteamstock per viewer; sequential bounded transfers via trusted profession transport; local Syndicator callbacks, cached remote/bank, unknown distinct from zero. Normal-hover preview after sync, native Syndicator tooltip unchanged. No hover network/scans/tickers/polling; no automatic stock broadcasts. .35 scoped guide sync and Party Pawn unchanged. Five isolated client mocks and prior regressions PASS. Live API, UI, transfer pacing OPEN. Main TEST .26 and STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/af7ea25850b19024fa1db699d24e1ff730115287/distribution/jcdrbox-central-tooltip-management/output/JCDRbox_JB26.3.40_Central_Tooltip_Management_TEST.zip",
+  "sha256": "d213f7696a9e429ec7b777e00a560d550f62900e95b693395233dff359e3ecf2",
+  "notes": "Central native GameTooltip dispatcher for Party Pawn, Team Inventory and KEEP; CTRL/SHIFT modifier-only adjacent details, local saved settings via /hbtooltip. Existing Pawn and Syndicator providers/own tooltip settings untouched; team stock manual snapshot per viewer, cached remote/bank. Existing scoped guide sync and evaluators unchanged. Integrated tooltip adapter mocks and all preceding regression suites PASS; ingame acceptance OPEN. Main TEST .26 and STABLE untouched."
 }
