@@ -356,8 +356,7 @@ end
         end
         return code,pct,group,required,lvl,candidate,baseline,"BAG_PAIR",baseline
     end''')
-    for args in ["n,compare.base,s,partnerKind,group,required,lvl","n,equippedWeaponSet,s,\\"OFF\\",group,required,lvl","n,equippedWeaponSet,s,\\"MAIN\\",group,required,lvl"]:
-        args=args.replace('\\\\"','"')
+    for args in ['n,compare.base,s,partnerKind,group,required,lvl','n,equippedWeaponSet,s,"OFF",group,required,lvl','n,equippedWeaponSet,s,"MAIN",group,required,lvl']:
         s=replace(s,"return bagSetResult("+args+")","return bagSetResult("+args+",signedHover)")
     s=replace(s,"return evaluate(id,exactItemString,true)","return evaluate(id,exactItemString,true,true)")
     return s
