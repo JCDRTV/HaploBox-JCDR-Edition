@@ -1,0 +1,33 @@
+{
+  "version": "JB26.3.34",
+  "base": "aa0ecae2749b0ecdca56e356bd400499245ba1a7",
+  "base_zip": "distribution/jcdrbox-profession-guide/output/JCDRbox_JB26.3.33_Profession_Guide_TEST.zip",
+  "base_sha256": "559883c199643654a42d2e2efd2d33daf0d7eade4d8e1c2d346d80f5335dd4b9",
+  "sha256": "8f814c4abc14fc4ca42ef160c9a3f76a74846e60beb124383e8189a65f3d036c",
+  "verified_recipe_count": 11,
+  "missing_recipe_policy": "unresolved, not raw",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/UI.lua"
+  ],
+  "new_files": [
+    "HaploBox/ProfessionGuide/Materials.lua"
+  ],
+  "unchanged_files": 192,
+  "lua_5_1_syntax": "PASS",
+  "material_engine_mock": "PASS",
+  "leveling_guide_mock": "PASS",
+  "window_management_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "style_mock": "PASS",
+  "party_bars_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "startup_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "profession_sync_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
