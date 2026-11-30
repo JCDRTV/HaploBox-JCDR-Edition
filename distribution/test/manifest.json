@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.31",
+  "version": "JB26.3.32",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/8def63b34a837395077ef80f84da7644200be1ca/distribution/jcdrbox-quick-menu/output/JCDRbox_JB26.3.31_Quick_Menu_TEST.zip",
-  "sha256": "195693c5a191efb2655fb73667c8995378485e53b9f44c2b3644b306f3a9ea92",
-  "notes": "Quick Menu: seven collapsible categories, direct Pawn, existing whisper forwarding, UI Config links, Dungeon tab and three planned tabs. Auto Sell locked; Team Taxi and new Advisors planned. All offline CI tests pass; ingame open. No main TEST or STABLE changes."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/60599434de2bea42857eddc53fae1ad193ec6136/distribution/jcdrbox-window-management/output/JCDRbox_JB26.3.32_Window_Management_TEST.zip",
+  "sha256": "6c5a45c0bf0b9d21415f809a0b04ed9aedf72f59b8867de465b192fbfe190ed3",
+  "notes": "Independent window opening chain, optional Shift-click docking, saved position/scale/lock, fixed layout scale grip and native Management/Loot resize. Party position and secure handlers unchanged. Specialized HUD/run overlays retain existing controls. Offline CI PASS; ingame OPEN. Main TEST and STABLE not changed."
 }
