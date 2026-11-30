@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.28",
+  "version": "JB26.3.29",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/e3457ff9bc1e5a1774e6a46146edfd27506e8c08/distribution/jcdrbox-party-header/output/JCDRbox_JB26.3.28_Party_Header_TEST.zip",
-  "sha256": "de091f5acf4107bbdd6a5d94058e1572149945c36ef9cf83b0b27eeb06443782",
-  "notes": "Party header: full first name, native role, crown, shared resource columns and dynamic width. Lua syntax, geometry and previous macro/sync/BOX regression mocks, ZIP CRC and SHA pass. Ingame acceptance open. Candidate only; main TEST stays .26, STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/7e575f758ef9f90f14f7622d7e97731b9996db83/distribution/jcdrbox-party-bars/output/JCDRbox_JB26.3.29_Party_Bars_TEST.zip",
+  "sha256": "eadef63ef5cf605f88ff82320a445984606a87594af75452e6248fc30a273fca",
+  "notes": "Party bars: HP +7px, full readable HP orange, white HP and XP text, turquoise 5SR marker in mana; unchanged row height and castbar. Lua syntax, geometry and previous regression mocks, ZIP CRC and SHA pass. Ingame acceptance open. Candidate only; main TEST stays .26, STABLE unchanged."
 }
