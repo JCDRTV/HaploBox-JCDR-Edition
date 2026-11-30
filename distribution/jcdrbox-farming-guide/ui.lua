@@ -55,7 +55,9 @@ local function refreshFarming(plan,step,member)
     local requirements=F.Requirements(plan,selectedMaterial)
     local selected
     for _,r in ipairs(list) do if r.name==selectedMaterial then selected=r end end
-    farm.selection:SetText(selected and (selected.name.." | Missing: "..tostring(selected.missing or "?")) or (step and step.name or "Select a guide objective"))
+    local target=plan and plan.byTarget and plan.byTarget[selectedMaterial]
+    local crafts=target and target.crafts[selectedMaterial]
+    farm.selection:SetText(selected and (selected.name.." | Missing: "..tostring(selected.missing or "?")..(crafts and (" | "..crafts.." crafts") or "")) or (step and step.name or "Select a guide objective"))
     farm.maxPage=math.max(1,math.floor((#requirements-1)/3)*3+1)
     farm.page=math.max(1,math.min(farm.page or 1,farm.maxPage))
     farm.pageLabel:SetText(#requirements>0 and (farm.page.."-"..math.min(#requirements,farm.page+2).." / "..#requirements) or "")
@@ -67,7 +69,8 @@ local function refreshFarming(plan,step,member)
     end
     if #requirements==0 then
         if not selected and step then lines[1]=step.note
-        elseif selected and selected.missing==0 then lines[1]="Covered by sampled bags."
+        elseif selected and selected.missing==0 then lines[1]="Covered by allocated bags or crafting surplus."
+        elseif selected and crafts then lines[1]="Craft using available intermediate materials."
         elseif selected then lines[1]=F.SourceText(selected.name)
         else lines[1]="No current material objective." end
     end
