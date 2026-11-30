@@ -1,0 +1,42 @@
+{
+  "version": "JB26.3.38",
+  "base": "045123ebab1ea831575d05c5248ced85cdedfa55",
+  "base_zip": "distribution/jcdrbox-profession-tooltip/output/JCDRbox_JB26.3.37_Profession_Tooltip_TEST.zip",
+  "base_sha256": "3ff2787e37bcd2e177cde6354fa4fef9c224cbe6c644fa4fb0eebe7d97011f50",
+  "sha256": "865da2d048d2a1ae7d61157ce5f9ea9602ef039a9663b363b2312e15713604f0",
+  "recipe_database": "unchanged .36 (18 intermediate recipes)",
+  "tooltip_advisor_mock": "PASS",
+  "party_pawn_hover_mock": "PASS",
+  "party_pawn": "standard equipment hover; scoped cache; targeted invalidation; existing Need rule and ownership",
+  "modifier_default": "CTRL; SHIFT optional; ALT reserved",
+  "farming_source_count": 29,
+  "farming_model_mock": "PASS",
+  "inventory_policy": "explicit open/manual sync; no automatic bag events; cached bank separate",
+  "syndicator_mock": "PASS",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/LootAdvisor.lua",
+    "HaploBox/LootHover.lua",
+    "HaploBox/LootPlanner.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "new_files": [
+    "HaploBox/PartyPawnCache.lua"
+  ],
+  "unchanged_files": 195,
+  "lua_5_1_syntax": "PASS",
+  "material_engine_mock": "PASS",
+  "leveling_guide_mock": "PASS",
+  "window_management_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "style_mock": "PASS",
+  "party_bars_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "startup_mock": "PASS",
+  "macro_recovery_mock": "PASS",
+  "profession_sync_mock": "PASS",
+  "existing_box_regression": "PASS",
+  "zip_crc": "PASS",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
