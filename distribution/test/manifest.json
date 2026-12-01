@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.43",
+  "version": "JB26.3.44",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/8616ee49f6161fc619418647567f6febfe488885/distribution/jcdrbox-party-polish/output/JCDRbox_JB26.3.43_Party_Polish_TEST.zip",
-  "sha256": "7b07c01affd5fdcad791206e1778a46941a17314da9d4d48c7bef1f7b79fb640",
-  "notes": "Cumulative .42 polish: numeric HP without HP prefix, same FontString style as percentage; six UI-unit spacing between Party Frame, Quick Menu and module; fixed Party Frame gold edges replaced with Management blue, one-unit border, functional colors unchanged. Existing 5SR unchanged. CI Lua 5.1 and geometry/HP/5SR/docking mocks and prior regressions PASS. Ingame acceptance OPEN; STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/cc65d74dd6be41c3d034018339e5338d48147999/distribution/jcdrbox-ice-blue-borders/output/JCDRbox_JB26.3.44_Ice_Blue_Borders_TEST.zip",
+  "sha256": "87d408046f464d7c263c40d8bfde893f8c9cb28f6fb8fa64aea186023a8a302f",
+  "notes": "Cumulative .43 visual trial: 2 UI-unit ice blue outer perimeters (#65D9FF) through one shared MenuStyle helper; party rows/header, Quick Menu and shared-style windows. Inner trims, status colors, 6-unit docking gap and 5SR unchanged. CI syntax, ice border mock, previous regressions and ZIP CRC PASS; independent SHA256 PASS. Ingame visual acceptance OPEN; STABLE untouched."
 }
