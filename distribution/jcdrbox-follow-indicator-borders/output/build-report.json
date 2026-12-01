@@ -1,0 +1,30 @@
+{
+  "version": "JB26.3.46",
+  "base": "33b2facea5357af9448d20131c67e7ae6851798f",
+  "base_zip": "distribution/jcdrbox-quick-menu-stacks/output/JCDRbox_JB26.3.45_Quick_Menu_Stacks_TEST.zip",
+  "base_sha256": "99f09b7d22df3d1f5cdad85a93a86e78f18fa13c285ec27e7129b4cbe0147c85",
+  "sha256": "6fb714d1eee3e13b435ed7e6db15e88dcdfccad03cb912d269fc8ad2e2275b58",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/Party.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "unchanged_files": 202,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "stacked_action_geometry_mock": "PASS",
+  "ice_border_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "party_bars_5sr_mock": "PASS",
+  "native_hp_formatter_mock": "PASS",
+  "window_management_mock": "PASS",
+  "style_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "legacy_advisor_mock": "PASS",
+  "profession_models_mock": "PASS",
+  "tooltip_models_mock": "PASS",
+  "startup_macro_sync_box_regressions": "PASS",
+  "scope": "Party follow and combat tile edges and divider use shared Ice Blue 2px style; exact status backgrounds, glyphs, click handlers, geometry and other modules preserved",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
