@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.45",
+  "version": "JB26.3.46",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/33b2facea5357af9448d20131c67e7ae6851798f/distribution/jcdrbox-quick-menu-stacks/output/JCDRbox_JB26.3.45_Quick_Menu_Stacks_TEST.zip",
-  "sha256": "99f09b7d22df3d1f5cdad85a93a86e78f18fa13c285ec27e7129b4cbe0147c85",
-  "notes": "Cumulative .44 Quick Menu visual hotfix: Follow Mode DIRECT/DUNGEON and Party INVITE/LEAVE now stacked full width. Existing actions, colors, enable rules, sections and remaining geometry preserved. Party.lua, MenuStyle.lua and WindowManager.lua byte-identical. CI geometry mocks, Lua syntax, CRC and previous regressions PASS; independent SHA256 PASS. .44 Party Frame accepted by user; .45 ingame acceptance OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/c4cef8ce010833f930621762f52448dca1ff9234/distribution/jcdrbox-follow-indicator-borders/output/JCDRbox_JB26.3.46_Follow_Indicator_Borders_TEST.zip",
+  "sha256": "6fb714d1eee3e13b435ed7e6db15e88dcdfccad03cb912d269fc8ad2e2275b58",
+  "notes": "Visual Party Frame hotfix on exact .45 ZIP: follow and combat tile edges and divider now shared Ice Blue 2px; existing status backgrounds, glyphs, handlers and geometry retained. 202 unchanged files; CI Lua syntax, CRC, border checks and earlier regressions PASS; independent SHA256 PASS. Ingame .46 visual acceptance OPEN. STABLE untouched."
 }
