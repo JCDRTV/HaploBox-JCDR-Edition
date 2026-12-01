@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.44",
+  "version": "JB26.3.45",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/cc65d74dd6be41c3d034018339e5338d48147999/distribution/jcdrbox-ice-blue-borders/output/JCDRbox_JB26.3.44_Ice_Blue_Borders_TEST.zip",
-  "sha256": "87d408046f464d7c263c40d8bfde893f8c9cb28f6fb8fa64aea186023a8a302f",
-  "notes": "Cumulative .43 visual trial: 2 UI-unit ice blue outer perimeters (#65D9FF) through one shared MenuStyle helper; party rows/header, Quick Menu and shared-style windows. Inner trims, status colors, 6-unit docking gap and 5SR unchanged. CI syntax, ice border mock, previous regressions and ZIP CRC PASS; independent SHA256 PASS. Ingame visual acceptance OPEN; STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/33b2facea5357af9448d20131c67e7ae6851798f/distribution/jcdrbox-quick-menu-stacks/output/JCDRbox_JB26.3.45_Quick_Menu_Stacks_TEST.zip",
+  "sha256": "99f09b7d22df3d1f5cdad85a93a86e78f18fa13c285ec27e7129b4cbe0147c85",
+  "notes": "Cumulative .44 Quick Menu visual hotfix: Follow Mode DIRECT/DUNGEON and Party INVITE/LEAVE now stacked full width. Existing actions, colors, enable rules, sections and remaining geometry preserved. Party.lua, MenuStyle.lua and WindowManager.lua byte-identical. CI geometry mocks, Lua syntax, CRC and previous regressions PASS; independent SHA256 PASS. .44 Party Frame accepted by user; .45 ingame acceptance OPEN. STABLE untouched."
 }
