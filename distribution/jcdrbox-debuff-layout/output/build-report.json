@@ -1,0 +1,33 @@
+{
+  "version": "JB26.3.47",
+  "base": "c4cef8ce010833f930621762f52448dca1ff9234",
+  "base_zip": "distribution/jcdrbox-follow-indicator-borders/output/JCDRbox_JB26.3.46_Follow_Indicator_Borders_TEST.zip",
+  "base_sha256": "6fb714d1eee3e13b435ed7e6db15e88dcdfccad03cb912d269fc8ad2e2275b58",
+  "sha256": "f114f51063439f4c47cfdd0ce85ae21744b2fa0193ba175cd050c68ef5651d72",
+  "modified_files": [
+    "HaploBox/Auras.lua",
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/Core.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "unchanged_files": 200,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "stacked_action_geometry_mock": "PASS",
+  "ice_border_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "party_bars_5sr_mock": "PASS",
+  "native_hp_formatter_mock": "PASS",
+  "window_management_mock": "PASS",
+  "style_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "legacy_advisor_mock": "PASS",
+  "profession_models_mock": "PASS",
+  "tooltip_models_mock": "PASS",
+  "startup_macro_sync_box_regressions": "PASS",
+  "debuff_layout_mock": "PASS",
+  "scope": "Debuffs: first-row bottom aligned to Follow; red border, timer inside, native tooltip and legacy hover, independent local UI Layout toggle; no dispel actions, no extra tickers; Party.lua unchanged",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
