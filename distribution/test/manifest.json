@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.26",
+  "version": "JB26.3.41",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/e4c5f5d8ee750fbbc7499f24ea4778fceadf8624/distribution/jcdrbox-quality-performance/output/JCDRbox_JB26.3.26_Quality_Performance_TEST.zip",
-  "sha256": "6b318c434294aa46561b6e655fda6048c31dc60f7e1673d31775354dbb127ff9",
-  "notes": "Repair Macros button; conservative character-only macro registry recovery on BOX ON; profession sync while a team member has a window open; icons, red training cap, green 300/300. Lua syntax, mocked macro/sync tests, BOX regression and ZIP CRC pass. Ingame acceptance open. STABLE unchanged."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/eba6945250dfe4c825e5017c0de4fec587f08512/distribution/jcdrbox-legacy-points-advisor/output/JCDRbox_JB26.3.41_Legacy_Points_Advisor_TEST.zip",
+  "sha256": "ce774e9af37a878cc78b17b07ee49a74b10591e9a8b5c2547bfd80973e5b7f84",
+  "notes": "Read-only Legacy Points Advisor /hblegacy; current-ruleset native earned/available/cap and committed perk ranks, 48 class/craft/dungeon challenge titles, active-team cached milestone candidates and native dungeon criteria. Well Rested -> Working Overtime -> Thrill of Adventure. No automatic purchases, no new addon messages/polling/timers. Other 17 challenges, per-character offline rested XP and Quick Menu integration not included. Native API and visual acceptance OPEN; all mocks and earlier regressions PASS. Published on main TEST at user request; STABLE untouched. Earlier candidates remain available for individual acceptance."
 }
