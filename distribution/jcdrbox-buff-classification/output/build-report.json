@@ -1,0 +1,32 @@
+{
+  "version": "JB26.3.48",
+  "base": "c55a36a38dafabec39f1acf1076c302c868c4b37",
+  "base_zip": "distribution/jcdrbox-debuff-layout/output/JCDRbox_JB26.3.47_Debuff_Layout_TEST.zip",
+  "base_sha256": "f114f51063439f4c47cfdd0ce85ae21744b2fa0193ba175cd050c68ef5651d72",
+  "sha256": "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41",
+  "modified_files": [
+    "HaploBox/Auras.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "unchanged_files": 202,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "stacked_action_geometry_mock": "PASS",
+  "ice_border_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "party_bars_5sr_mock": "PASS",
+  "native_hp_formatter_mock": "PASS",
+  "window_management_mock": "PASS",
+  "style_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "legacy_advisor_mock": "PASS",
+  "profession_models_mock": "PASS",
+  "tooltip_models_mock": "PASS",
+  "startup_macro_sync_box_regressions": "PASS",
+  "debuff_layout_mock": "PASS",
+  "buff_classification_mock": "PASS",
+  "scope": "BUF-12 classification only: nine class self/party catalog, actual source and local learned evidence for new party buffs, existing required family and Missing Buffs unchanged; no polling, geometry or tooltip changes",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
