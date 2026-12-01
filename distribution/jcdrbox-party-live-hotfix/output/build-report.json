@@ -1,0 +1,30 @@
+{
+  "version": "JB26.3.42",
+  "base": "eba6945250dfe4c825e5017c0de4fec587f08512",
+  "base_zip": "distribution/jcdrbox-legacy-points-advisor/output/JCDRbox_JB26.3.41_Legacy_Points_Advisor_TEST.zip",
+  "base_sha256": "ce774e9af37a878cc78b17b07ee49a74b10591e9a8b5c2547bfd80973e5b7f84",
+  "sha256": "9212df58557f6984298aeeb98eb1773679a296cd793adbc746ca682391690f98",
+  "modified_files": [
+    "HaploBox/ControlBar.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/Party.lua",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/WindowManager.lua"
+  ],
+  "unchanged_files": 200,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "party_bars_5sr_mock": "PASS",
+  "native_hp_formatter_mock": "PASS",
+  "window_management_mock": "PASS",
+  "style_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "legacy_advisor_mock": "PASS",
+  "profession_models_mock": "PASS",
+  "tooltip_models_mock": "PASS",
+  "startup_macro_sync_box_regressions": "PASS",
+  "scope": "Party header only Quick Menu; exact width; shared wider currency columns; no XP UI; flush docking on open; native HP rendering; 5SR unchanged",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
