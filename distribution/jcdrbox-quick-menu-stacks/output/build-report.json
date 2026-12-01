@@ -1,0 +1,30 @@
+{
+  "version": "JB26.3.45",
+  "base": "cc65d74dd6be41c3d034018339e5338d48147999",
+  "base_zip": "distribution/jcdrbox-ice-blue-borders/output/JCDRbox_JB26.3.44_Ice_Blue_Borders_TEST.zip",
+  "base_sha256": "87d408046f464d7c263c40d8bfde893f8c9cb28f6fb8fa64aea186023a8a302f",
+  "sha256": "99f09b7d22df3d1f5cdad85a93a86e78f18fa13c285ec27e7129b4cbe0147c85",
+  "modified_files": [
+    "HaploBox/ControlBar.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "unchanged_files": 202,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "stacked_action_geometry_mock": "PASS",
+  "ice_border_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "party_bars_5sr_mock": "PASS",
+  "native_hp_formatter_mock": "PASS",
+  "window_management_mock": "PASS",
+  "style_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "legacy_advisor_mock": "PASS",
+  "profession_models_mock": "PASS",
+  "tooltip_models_mock": "PASS",
+  "startup_macro_sync_box_regressions": "PASS",
+  "scope": "Follow Mode DIRECT/DUNGEON and Party INVITE/LEAVE stacked full width; exact existing colors, click handlers, enable rules, section order and other geometry preserved; Party.lua/MenuStyle.lua/WindowManager.lua byte-identical",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
