@@ -1,0 +1,29 @@
+{
+  "version": "JB26.3.43",
+  "base": "10af3271083a93720833f78f1b50f9f43144605e",
+  "base_zip": "distribution/jcdrbox-party-live-hotfix/output/JCDRbox_JB26.3.42_Party_Live_Hotfix_TEST.zip",
+  "base_sha256": "9212df58557f6984298aeeb98eb1773679a296cd793adbc746ca682391690f98",
+  "sha256": "7b07c01affd5fdcad791206e1778a46941a17314da9d4d48c7bef1f7b79fb640",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/Party.lua",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/WindowManager.lua"
+  ],
+  "unchanged_files": 201,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "party_bars_5sr_mock": "PASS",
+  "native_hp_formatter_mock": "PASS",
+  "window_management_mock": "PASS",
+  "style_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "legacy_advisor_mock": "PASS",
+  "profession_models_mock": "PASS",
+  "tooltip_models_mock": "PASS",
+  "startup_macro_sync_box_regressions": "PASS",
+  "scope": "HP numbers only, same text template as percentage; 6 UI-unit docking gap; fixed Party Frame borders Management blue 1 unit; 5SR unchanged",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
