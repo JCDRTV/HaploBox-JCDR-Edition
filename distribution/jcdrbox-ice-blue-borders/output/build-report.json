@@ -1,0 +1,31 @@
+{
+  "version": "JB26.3.44",
+  "base": "8616ee49f6161fc619418647567f6febfe488885",
+  "base_zip": "distribution/jcdrbox-party-polish/output/JCDRbox_JB26.3.43_Party_Polish_TEST.zip",
+  "base_sha256": "7b07c01affd5fdcad791206e1778a46941a17314da9d4d48c7bef1f7b79fb640",
+  "sha256": "87d408046f464d7c263c40d8bfde893f8c9cb28f6fb8fa64aea186023a8a302f",
+  "modified_files": [
+    "HaploBox/ControlBar.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/MenuStyle.lua",
+    "HaploBox/Party.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "unchanged_files": 200,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "ice_border_mock": "PASS",
+  "party_header_geometry_mock": "PASS",
+  "party_bars_5sr_mock": "PASS",
+  "native_hp_formatter_mock": "PASS",
+  "window_management_mock": "PASS",
+  "style_mock": "PASS",
+  "quick_menu_model_mock": "PASS",
+  "legacy_advisor_mock": "PASS",
+  "profession_models_mock": "PASS",
+  "tooltip_models_mock": "PASS",
+  "startup_macro_sync_box_regressions": "PASS",
+  "scope": "2 UI-unit ice blue outer perimeters through shared MenuStyle helper; party rows, party header, Quick Menu and shared-style windows; internal trims/status colors and docking unchanged",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
