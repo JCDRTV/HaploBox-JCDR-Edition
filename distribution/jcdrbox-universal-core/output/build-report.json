@@ -1,0 +1,32 @@
+{
+  "version": "JB26.3.50",
+  "base": "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db",
+  "base_zip": "distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip",
+  "base_sha256": "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41",
+  "sha256": "a3ded1bd067646fc68dcec3250de0324e85c258e4fca7cf69b297cce9ab427dc",
+  "modified_files": [
+    "HaploBox/Alpha4/Core.lua",
+    "HaploBox/Alpha4/Information.lua",
+    "HaploBox/Alpha4/TotalSync.lua",
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/ControlBar.lua",
+    "HaploBox/Core.lua",
+    "HaploBox/GatheringMap.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/HotMonitor.lua",
+    "HaploBox/MiniHeal.lua",
+    "HaploBox/ProfessionGuide/Core.lua",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/TeamManagement.lua",
+    "HaploBox/UniversalTeam.lua"
+  ],
+  "unchanged_files": 192,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "universal_roster_class_colors_mock": "PASS",
+  "profession_inventory_buff_regressions": "PASS",
+  "scope": "Core phase only: dynamic Mini UI class colors, live approved GUID roster profession and inventory sync, account catalog trust, generic leader UI labels, per-character opt-in gathering map, active leader HoT monitor.",
+  "remaining": "LootPlanner, LootAdvisor, LootHover and other legacy name/role-specific workflows require separate mixed-class refactor and validation.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
