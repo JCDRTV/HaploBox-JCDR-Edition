@@ -1,0 +1,20 @@
+{
+  "version": "JB26.3.52",
+  "base": "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db",
+  "base_zip": "distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip",
+  "base_sha256": "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41",
+  "sha256": "ccb26482a53e53166f082091e7eb308daf06b5ede63767d49f0cd2b6d1b4f729",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/MiniHeal.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "unchanged_files": 202,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "mini_colors_mock": "PASS",
+  "existing_regressions": "PASS",
+  "scope": "MINI self/party class colors using existing teamClassColors setting; target red, layout, states, secure actions, timers unchanged; no leveling guide",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
