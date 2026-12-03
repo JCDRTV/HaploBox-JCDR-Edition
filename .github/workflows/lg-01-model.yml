@@ -16,3 +16,5 @@ jobs:
       - run: |
           luac5.1 -p distribution/jcdrbox-leveling-guide/StepEngine.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_step_engine.lua distribution/jcdrbox-leveling-guide/StepEngine.lua
+          luac5.1 -p distribution/jcdrbox-leveling-guide/SyncProtocol.lua
+          lua5.1 distribution/jcdrbox-leveling-guide/test_sync_protocol.lua distribution/jcdrbox-leveling-guide/StepEngine.lua distribution/jcdrbox-leveling-guide/SyncProtocol.lua
