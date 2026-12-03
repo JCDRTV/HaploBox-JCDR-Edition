@@ -191,16 +191,43 @@ function R.resync(r)
     -- Explicit recovery only; follower starts a fresh challenge, no timer.
     return r.M.SessionHandshake.start(r.handshake)
 end
+function R.summary(r)
+    local p=r.session and r.session.transport and r.session.transport.p
+    local e=p and p.engine
+    if not e or not e.route[e.index] then return nil end
+    local done,total,offline,unknown=0,0,0,0
+    for id,m in pairs(e.members) do
+        local required=r.M.StepEngine.required(e,id)
+        if required~=false then
+            total=total+1
+            if required==nil then unknown=unknown+1
+            elseif not m.online then offline=offline+1
+            elseif e.progress[id] and e.progress[id].done then done=done+1 end
+        end
+    end
+    return done,total,offline,unknown
+end
 function R.attach(HB,M,api)
     if HB.LevelingGuide or HB.LevelingGuideReceive then return false end
     local r=R.new(HB,M,api,function(state,index)
         local cb=HB.LevelingGuide and HB.LevelingGuide.OnChanged
         if type(cb)=="function" then cb(state,index) end
     end)
+    local function display()
+        local cb=HB.LevelingGuide and HB.LevelingGuide.OnDisplayChanged
+        if type(cb)=="function" then pcall(cb) end
+    end
+    local function action(fn,...)
+        local ok=fn(r,...)
+        display()
+        return ok
+    end
     HB.LevelingGuide={
         RegisterRoute=function(revision,route)return R.register(r,revision,route)end,
-        SelectRoute=function(revision,newRoute)return R.selectLeader(r,revision,newRoute)end,
-        Discover=function()return R.discover(r)end,
+        SelectRoute=function(revision,newRoute)return action(R.selectLeader,revision,newRoute)end,
+        Discover=function()return action(R.discover)end,
+        IsLeader=function()local c=M.TeamContext.capture(HB,api);return c~=nil and c.localID==c.leader end,
+        Summary=function()return R.summary(r)end,
         Current=function()return R.current(r)end,
         CurrentStep=function()
             local state,index=R.current(r)
@@ -209,10 +236,10 @@ function R.attach(HB,M,api)
             local copy={};for k,v in pairs(step) do copy[k]=v end
             return copy
         end,
-        Report=function(stepID,done)return R.report(r,stepID,done)end,
-        Resync=function()return R.resync(r)end,
-        Refresh=function()return R.refresh(r)end}
-    HB.LevelingGuideReceive=function(sender,wire)return R.receive(r,sender,wire)end
+        Report=function(stepID,done)return action(R.report,stepID,done)end,
+        Resync=function()return action(R.resync)end,
+        Refresh=function()return action(R.refresh)end}
+    HB.LevelingGuideReceive=function(sender,wire)return action(R.receive,sender,wire)end
     return true
 end
 return R

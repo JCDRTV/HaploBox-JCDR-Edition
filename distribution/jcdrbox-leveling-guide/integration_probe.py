@@ -7,7 +7,7 @@ ROOT = HERE.parents[1]
 BASE = "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db"
 ZIP = "distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip"
 SHA = "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41"
-MODULES = ("StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController","TeamContext","SessionHandshake","RouteControl","LiveRuntime","QuestState","LiveEvents")
+MODULES = ("StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController","TeamContext","SessionHandshake","RouteControl","LiveRuntime","QuestState","LiveEvents","PilotRoute","PilotUI")
 ANCHOR = '''function handlers.CHAT_MSG_ADDON(prefix, msg, _, sender)
 \tif prefix ~= PREFIX or secret(msg) or secret(sender) then return end
 \tif HB.Norm(sender) == HB.Norm(HB.UnitIdent("player")) then return end
@@ -47,13 +47,14 @@ with tempfile.TemporaryDirectory() as d:
     folder.mkdir()
     for name in MODULES:
         src=(HERE/(name+".lua")).read_text()
-        wrapped=('local _, HB = ...\n'
+        wrapped=('local HB = HaploBox\n'
                  'HB.LevelingGuideModules = HB.LevelingGuideModules or {}\n'
                  'local function module()\n'+src+'\nend\n'
                  'HB.LevelingGuideModules.'+name+' = module()\n')
         (folder/(name+".lua")).write_text(wrapped)
+    (folder/"Bootstrap.lua").write_bytes((HERE/"Bootstrap.lua").read_bytes())
     toc.write_bytes(old.rstrip(b"\n")+b"\n\n"+b"".join(
-        ("LevelingGuide/"+n+".lua\n").encode() for n in MODULES))
+        ("LevelingGuide/"+n+".lua\n").encode() for n in MODULES)+b"LevelingGuide/Bootstrap.lua\n")
     for f in addon.rglob("*.lua"):
         subprocess.run(["luac5.1","-p",str(f)],check=True)
     for name,data in original.items():
