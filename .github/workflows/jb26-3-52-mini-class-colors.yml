@@ -1,0 +1,28 @@
+name: JB26.3.52 MINI class colors TEST
+on:
+  push:
+    branches: ['test/jb26.3.52-mini-class-colors']
+    paths:
+      - 'distribution/jcdrbox-mini-class-colors/**'
+      - '.github/workflows/jb26-3-52-mini-class-colors.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: sudo apt-get update -qq && sudo apt-get install -y lua5.1
+      - run: python3 distribution/jcdrbox-mini-class-colors/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JB26.3.52-Mini-Class-Colors-TEST
+          path: distribution/jcdrbox-mini-class-colors/output/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f distribution/jcdrbox-mini-class-colors/output/
+          git commit -m "Build verified MINI class colors candidate [skip ci]"
+          git push origin HEAD:refs/heads/test/jb26.3.52-mini-class-colors
