@@ -1,5 +1,5 @@
 local HB={}
-local names={"StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController","TeamContext"}
+local names={"StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController","TeamContext","SessionHandshake"}
 for _,name in ipairs(names) do
     local f=assert(loadfile(arg[1].."/LevelingGuide/"..name..".lua"))
     f("HaploBox",HB)
