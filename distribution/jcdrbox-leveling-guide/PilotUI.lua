@@ -23,7 +23,7 @@ function U.attach(HB,M,api,createFrame,parent,slash,globals)
             body:SetText(state=="COMPLETE" and "All required characters completed the route." or "Status: "..tostring(state))
             status:SetText("Manual quest accept / turn-in in this pilot.")
         end
-        start:SetEnabled(guide.IsLeader() and state~="ACTIVE")
+        start:SetEnabled(guide.IsLeader() and state~="ACTIVE" and state~="COMPLETE")
         local style=HB.MenuStyle
         if style and style.Button then style.Button(start,"green");style.Button(resync,"neutral") end
     end

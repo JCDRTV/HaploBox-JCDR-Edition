@@ -6,7 +6,7 @@ on:
       - 'distribution/jcdrbox-leveling-guide/**'
       - '.github/workflows/lg-01-model.yml'
 permissions:
-  contents: read
+  contents: write
 jobs:
   model:
     runs-on: ubuntu-latest
@@ -40,4 +40,15 @@ jobs:
           luac5.1 -p distribution/jcdrbox-leveling-guide/QuestState.lua distribution/jcdrbox-leveling-guide/LiveEvents.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_quest_state.lua distribution/jcdrbox-leveling-guide/QuestState.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_live_events.lua distribution/jcdrbox-leveling-guide
-          python3 distribution/jcdrbox-leveling-guide/integration_probe.py
+          python3 distribution/jcdrbox-leveling-guide/integration_probe.py --candidate
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JB26.3.49-Leveling-Guide-PILOT-TEST
+          path: distribution/jcdrbox-leveling-guide/output/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f distribution/jcdrbox-leveling-guide/output/
+          git commit -m "Build verified JB26.3.49 guide pilot candidate [skip ci]"
+          git push origin HEAD:refs/heads/test/jb26.3.49-leveling-guide
