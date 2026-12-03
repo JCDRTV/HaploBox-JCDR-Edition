@@ -1,0 +1,38 @@
+{
+  "version": "JB26.3.49",
+  "base_commit": "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db",
+  "base_sha256": "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41",
+  "sha256": "8846fd0e750a0e40a052ebbf9fc1019fb5b177245d91f18b72c7c28a5a3cf671",
+  "modified": [
+    "HaploBox/Core.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "added": [
+    "HaploBox/LevelingGuide/Bootstrap.lua",
+    "HaploBox/LevelingGuide/GameBridge.lua",
+    "HaploBox/LevelingGuide/LiveEvents.lua",
+    "HaploBox/LevelingGuide/LiveRuntime.lua",
+    "HaploBox/LevelingGuide/PilotRoute.lua",
+    "HaploBox/LevelingGuide/PilotUI.lua",
+    "HaploBox/LevelingGuide/QuestState.lua",
+    "HaploBox/LevelingGuide/Recovery.lua",
+    "HaploBox/LevelingGuide/RouteControl.lua",
+    "HaploBox/LevelingGuide/SessionController.lua",
+    "HaploBox/LevelingGuide/SessionHandshake.lua",
+    "HaploBox/LevelingGuide/StepEngine.lua",
+    "HaploBox/LevelingGuide/SyncProtocol.lua",
+    "HaploBox/LevelingGuide/TeamContext.lua",
+    "HaploBox/LevelingGuide/Transport.lua",
+    "HaploBox/LevelingGuide/WireCodec.lua"
+  ],
+  "unchanged": 202,
+  "syntax": "PASS",
+  "zip_crc": "PASS",
+  "model_and_pilot_e2e": "PASS",
+  "existing_regressions": "PASS",
+  "ingame": "OPEN",
+  "scope": "Two-quest read-only pilot; leader selection, event-driven sync/advance; manual quest accept/turn-in; no TomTom or full route",
+  "active_test_manifest": "NOT UPDATED",
+  "stable": "UNTOUCHED"
+}
