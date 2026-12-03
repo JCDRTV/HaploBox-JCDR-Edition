@@ -23,7 +23,7 @@ def block(s,start,end,new):
 def read(n):return original["HaploBox/"+n].decode()
 def save(n,s):changes["HaploBox/"+n]=s.encode()
 save("HaploBox.toc",replace(read("HaploBox.toc"),"## Version: JB26.3.48","## Version: "+VERSION))
-save("ProfessionGuide/Data.lua",replace(read("ProfessionGuide/Data.lua"),'PG.VERSION = "JB26.3.48-TEST"','PG.VERSION = "JB26.3.48-TEST"'))
+save("ProfessionGuide/Data.lua",replace(read("ProfessionGuide/Data.lua"),'PG.VERSION = "JB26.3.48-TEST"','PG.VERSION = "'+VERSION+'-TEST"'))
 # MINI health color only. Keep the target red and existing states/layout intact.
 m=read("MiniHeal.lua")
 m=block(m,"local function teamColor(unit)","local function knownTrue(api,unit)",'''local function teamColor(unit)
