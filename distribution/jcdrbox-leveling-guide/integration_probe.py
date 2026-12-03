@@ -7,7 +7,7 @@ ROOT = HERE.parents[1]
 BASE = "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db"
 ZIP = "distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip"
 SHA = "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41"
-MODULES = ("StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController","TeamContext","SessionHandshake")
+MODULES = ("StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController","TeamContext","SessionHandshake","LiveRuntime")
 ANCHOR = '''function handlers.CHAT_MSG_ADDON(prefix, msg, _, sender)
 \tif prefix ~= PREFIX or secret(msg) or secret(sender) then return end
 \tif HB.Norm(sender) == HB.Norm(HB.UnitIdent("player")) then return end
