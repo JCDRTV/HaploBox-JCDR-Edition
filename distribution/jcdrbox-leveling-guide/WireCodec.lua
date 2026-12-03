@@ -13,6 +13,14 @@ local function parseInt(s)
     if int(n) then return n end
 end
 function C.encode(m)
+    if type(m)=="table" and m.kind=="CLAIM" then
+        if m.schema~=1 or not token(m.team,48) or not token(m.revision,40)
+            or not token(m.term,48) or not token(m.server,48) or not int(m.index)
+            or (m.step~=false and not token(m.step,48)) then return nil end
+        local out=table.concat({"LG1","K",m.team,m.revision,m.term,m.server,tostring(m.index),m.step or "~"},"|")
+        if #out<=240 then return out end
+        return nil
+    end
     if type(m)~="table" or not token(m.team,48) or not token(m.route,40)
         or not token(m.term,48) or not int(m.epoch) then return nil end
     local fields={"LG1",m.kind=="STEP" and "S" or "R",m.team,m.route,m.term,tostring(m.epoch)}
@@ -38,6 +46,13 @@ function C.decode(s)
         if #f>9 then return nil end
     end
     if not token(f[3],48) or not token(f[4],40) or not token(f[5],48) then return nil end
+    if f[2]=="K" and #f==8 then
+        local n=parseInt(f[7])
+        if not n or not token(f[6],48) or (f[8]~="~" and not token(f[8],48)) then return nil end
+        local step=false
+        if f[8]~="~" then step=f[8] end
+        return {kind="CLAIM",schema=1,team=f[3],revision=f[4],term=f[5],server=f[6],index=n,step=step}
+    end
     local epoch=parseInt(f[6])
     if not epoch then return nil end
     local m={team=f[3],route=f[4],term=f[5],epoch=epoch}
