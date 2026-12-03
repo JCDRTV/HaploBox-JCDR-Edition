@@ -77,4 +77,29 @@ function E.advance(s,actor)
     s.progress={}
     return true
 end
+-- Event boundary: actor is the local client identity supplied by the adapter.
+-- Return ordered transitions for the adapter to synchronize, never send here.
+local function autoAdvance(s,actor)
+    local transitions={}
+    if actor~=s.leader then return transitions end
+    while E.status(s)=="READY" or E.status(s)=="NOT_APPLICABLE" do
+        local from=s.route[s.index].id
+        local reason=E.status(s)
+        if not E.advance(s,actor) then break end
+        local nextStep=s.route[s.index]
+        transitions[#transitions+1]={from=from,to=nextStep and nextStep.id or nil,
+            index=s.index,epoch=s.epoch,reason=reason}
+        -- Newly active objectives must be independently evaluated; only
+        -- explicitly inapplicable class steps can be skipped in this event.
+    end
+    return transitions
+end
+function E.onRoster(s,actor,leader,members)
+    if not E.roster(s,leader,members) then return false,{} end
+    return true,autoAdvance(s,actor)
+end
+function E.onReport(s,actor,sender,epoch,stepID,sequence,done)
+    if not E.report(s,sender,epoch,stepID,sequence,done) then return false,{} end
+    return true,autoAdvance(s,actor)
+end
 return E

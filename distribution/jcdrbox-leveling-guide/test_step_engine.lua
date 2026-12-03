@@ -57,3 +57,36 @@ assert(not E.report(q,"c",q.epoch,"last",1,true))
 assert(not E.roster(q,"outsider",m))
 assert(q.leader=="a")
 print("LG-01 model PASS")
+
+-- Auto advance: the last eligible completion triggers exactly one real step.
+local a=E.new({{id="kill"},{id="skip",class="PRIEST"},{id="turnin"}})
+local m={l={class="WARRIOR",online=true},f={class="MAGE",online=true}}
+local ok,events=E.onRoster(a,"l","l",m)
+assert(ok and #events==0)
+ok,events=E.onReport(a,"l","l",a.epoch,"kill",1,true)
+assert(ok and #events==0 and a.index==1)
+local epoch=a.epoch
+ok,events=E.onReport(a,"l","f",epoch,"kill",1,true)
+assert(ok and #events==2 and a.index==3)
+assert(events[1].from=="kill" and events[1].to=="skip" and events[1].reason=="READY")
+assert(events[2].from=="skip" and events[2].to=="turnin" and events[2].reason=="NOT_APPLICABLE")
+ok,events=E.onReport(a,"l","f",epoch,"kill",2,true)
+assert(not ok and #events==0 and a.index==3)
+assert(E.status(a)=="WAITING")
+ok,events=E.onReport(a,"l","f",a.epoch,"turnin",1,true)
+assert(ok and #events==0)
+ok,events=E.onReport(a,"l","l",a.epoch,"turnin",1,true)
+assert(ok and #events==1 and E.status(a)=="COMPLETE" and events[1].to==nil)
+-- Follower may observe readiness but cannot advance.
+local b=E.new({{id="one"}})
+E.onRoster(b,"f","l",m)
+E.onReport(b,"f","l",b.epoch,"one",1,true)
+ok,events=E.onReport(b,"f","f",b.epoch,"one",1,true)
+assert(ok and #events==0 and b.index==1)
+-- Offline required member blocks auto advance.
+local c=E.new({{id="one"}})
+m.f.online=false
+E.onRoster(c,"l","l",m)
+ok,events=E.onReport(c,"l","l",c.epoch,"one",1,true)
+assert(ok and #events==0 and c.index==1)
+print("LG-01 auto advance model PASS")
