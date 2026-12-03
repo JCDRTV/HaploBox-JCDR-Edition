@@ -1,6 +1,6 @@
 local path=arg[1]
 local M={}
-for _,n in ipairs({"StepEngine","SyncProtocol","WireCodec","Transport","Recovery","SessionController","TeamContext","SessionHandshake","LiveRuntime"}) do M[n]=dofile(path.."/"..n..".lua") end
+for _,n in ipairs({"StepEngine","SyncProtocol","WireCodec","Transport","Recovery","SessionController","TeamContext","SessionHandshake","RouteControl","LiveRuntime"}) do M[n]=dofile(path.."/"..n..".lua") end
 local R=M.LiveRuntime
 local route={{id="one"},{id="two"}}
 local queue,clients,stores,online,ids={},{},{},{},{"g1","g2","g3","g4","g5"}
@@ -39,7 +39,9 @@ local function all(state,index)
         local s,i=R.current(c);assert(s==state and i==index,id..":"..tostring(s)..":"..tostring(i))
     end end
 end
-for _,id in ipairs(ids) do clients[id]=client(id);assert(R.select(clients[id],"route1",true)) end
+for _,id in ipairs(ids) do clients[id]=client(id) end
+assert(not R.selectLeader(clients.g2,"route1",true))
+assert(R.selectLeader(clients.g1,"route1",true))
 flush();all("ACTIVE",1)
 assert(not R.report(clients.g1,"wrong",true))
 for i=1,4 do assert(R.report(clients[ids[i]],"one",true)) end

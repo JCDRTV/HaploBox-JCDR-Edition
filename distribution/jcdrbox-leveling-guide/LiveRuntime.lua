@@ -89,10 +89,15 @@ local function setup(r,ctx,owner,revision,sig)
     r.handshake=h;r.reason="SYNCHRONIZING"
     return M.SessionHandshake.start(h)
 end
+local function controlKey(ctx)
+    return part(ctx.exactScope)..part(ctx.leader)..part(ctx.localID)
+end
 function R.refresh(r)
     if not next(r.routes) then clear(r);r.reason="NO_ROUTE";return false end
     local ctx,why=r.M.TeamContext.capture(r.HB,r.api)
     if not ctx then clear(r);r.reason=why;return false end
+    if r.selectionPending==controlKey(ctx) then clear(r);r.reason="ROUTE_SYNC";return false end
+    if r.selectionPending then r.selectionPending=nil end
     local owner=r.M.TeamContext.storage(r.HB,ctx)
     if not owner then clear(r);r.reason="STORAGE_BLOCKED";return false end
     local revision=owner.selected
@@ -115,7 +120,49 @@ function R.select(r,revision,newRoute)
     clear(r)
     return R.refresh(r)
 end
+local function controlFor(r)
+    if not next(r.routes) then return nil end
+    local ctx=r.M.TeamContext.capture(r.HB,r.api)
+    if not ctx then return nil end
+    local owner=r.M.TeamContext.storage(r.HB,ctx)
+    if not owner then return nil end
+    local key=controlKey(ctx)
+    if r.control and r.controlKey==key then return r.control end
+    r.selectionPending=nil
+    local M=r.M
+    local ok,c=pcall(M.RouteControl.new,{team=ctx.team,localID=ctx.localID,leader=ctx.leader,
+        expected=ctx.expected,resolve=function(sender)return M.TeamContext.resolve(r.HB,ctx,sender)end,
+        send=function(wire)return send(r,wire)end,nonce=function()return nonce(r,ctx,owner)end,
+        selected=function()if r.routes[owner.selected] then return owner.selected,owner.newRoute end end,
+        needs=function(revision)return revision~=(owner.selected or "~") or not r.handshake end,
+        pause=function()clear(r);r.selectionPending=key;r.reason="ROUTE_SYNC";notify(r,r.reason,nil)end,
+        adopt=function(revision,newRoute)
+            r.selectionPending=nil
+            if not revision then owner.selected=nil;owner.newRoute=nil;clear(r);r.reason="NO_ROUTE";notify(r,r.reason,nil);return true end
+            if R.select(r,revision,newRoute) then return true end
+            clear(r);r.selectionPending=key;r.reason="ROUTE_BLOCKED";notify(r,r.reason,nil);return false
+        end})
+    if not ok then return nil end
+    r.control,r.controlKey=c,key
+    return c
+end
+function R.selectLeader(r,revision,newRoute)
+    local c=controlFor(r)
+    if not c or c.cfg.localID~=c.cfg.leader then return false end
+    if not R.select(r,revision,newRoute) then return false end
+    return r.M.RouteControl.announce(c)
+end
+function R.discover(r)
+    local c=controlFor(r)
+    if not c then return false end
+    if c.cfg.localID==c.cfg.leader then return r.M.RouteControl.announce(c) end
+    return r.M.RouteControl.request(c)
+end
 function R.receive(r,sender,wire)
+    if r.M.RouteControl.decode(wire) then
+        local c=controlFor(r)
+        return c~=nil and r.M.RouteControl.receive(c,sender,wire)
+    end
     if not R.refresh(r) or not r.handshake then return false end
     if r.M.SessionHandshake.decode(wire) then return r.M.SessionHandshake.receive(r.handshake,sender,wire) end
     if not r.session then return false end
@@ -152,7 +199,8 @@ function R.attach(HB,M,api)
     end)
     HB.LevelingGuide={
         RegisterRoute=function(revision,route)return R.register(r,revision,route)end,
-        SelectRoute=function(revision,newRoute)return R.select(r,revision,newRoute)end,
+        SelectRoute=function(revision,newRoute)return R.selectLeader(r,revision,newRoute)end,
+        Discover=function()return R.discover(r)end,
         Current=function()return R.current(r)end,
         CurrentStep=function()
             local state,index=R.current(r)

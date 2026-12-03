@@ -33,6 +33,8 @@ jobs:
           lua5.1 distribution/jcdrbox-leveling-guide/test_team_context.lua distribution/jcdrbox-leveling-guide/TeamContext.lua
           luac5.1 -p distribution/jcdrbox-leveling-guide/SessionHandshake.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_session_handshake.lua distribution/jcdrbox-leveling-guide/SessionHandshake.lua
+          luac5.1 -p distribution/jcdrbox-leveling-guide/RouteControl.lua
+          lua5.1 distribution/jcdrbox-leveling-guide/test_route_control.lua distribution/jcdrbox-leveling-guide/RouteControl.lua
           luac5.1 -p distribution/jcdrbox-leveling-guide/LiveRuntime.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_live_runtime.lua distribution/jcdrbox-leveling-guide
           luac5.1 -p distribution/jcdrbox-leveling-guide/QuestState.lua distribution/jcdrbox-leveling-guide/LiveEvents.lua

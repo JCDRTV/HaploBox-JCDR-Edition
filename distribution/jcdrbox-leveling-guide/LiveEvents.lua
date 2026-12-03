@@ -49,6 +49,9 @@ function V.attach(HB,M,api,createFrame)
     local frame=createFrame("Frame")
     for _,event in ipairs(EVENTS) do pcall(frame.RegisterEvent,frame,event) end
     frame:SetScript("OnEvent",function(_,event)
+        if event=="PLAYER_LOGIN" or event=="PARTY_LEADER_CHANGED" then
+            if guide.Discover then guide.Discover() end
+        end
         guide.Refresh()
         evaluate()
     end)
