@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: sudo apt-get update -qq && sudo apt-get install -y lua5.1
       - run: |
           luac5.1 -p distribution/jcdrbox-leveling-guide/StepEngine.lua
@@ -23,3 +25,4 @@ jobs:
           luac5.1 -p distribution/jcdrbox-leveling-guide/Transport.lua
           luac5.1 -p distribution/jcdrbox-leveling-guide/GameBridge.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_game_bridge.lua distribution/jcdrbox-leveling-guide/StepEngine.lua distribution/jcdrbox-leveling-guide/SyncProtocol.lua distribution/jcdrbox-leveling-guide/WireCodec.lua distribution/jcdrbox-leveling-guide/Transport.lua distribution/jcdrbox-leveling-guide/GameBridge.lua
+          python3 distribution/jcdrbox-leveling-guide/integration_probe.py

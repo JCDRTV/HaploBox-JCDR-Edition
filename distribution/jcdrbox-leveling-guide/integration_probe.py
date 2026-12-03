@@ -1,0 +1,78 @@
+"""LG-01 staged integration probe, not a release builder."""
+from pathlib import Path
+import hashlib, io, subprocess, tempfile, zipfile
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+BASE = "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db"
+ZIP = "distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip"
+SHA = "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41"
+MODULES = ("StepEngine","SyncProtocol","WireCodec","Transport","GameBridge")
+ANCHOR = '''function handlers.CHAT_MSG_ADDON(prefix, msg, _, sender)
+\tif prefix ~= PREFIX or secret(msg) or secret(sender) then return end
+\tif HB.Norm(sender) == HB.Norm(HB.UnitIdent("player")) then return end
+\tlocal kind, code, arg = strsplit("|", msg)'''
+DISPATCH = '''    if type(msg)=="string" and msg:sub(1,4)=="LG1|" then
+        local tm=HB.TeamManagement
+        if type(HB.LevelingGuideReceive)=="function" and tm
+            and type(tm.IsTrustedPartyMember)=="function" and tm.IsTrustedPartyMember(sender) then
+            HB.LevelingGuideReceive(sender,msg)
+        end
+        return
+    end
+'''
+base = subprocess.check_output(["git","show",BASE+":"+ZIP],cwd=ROOT)
+assert hashlib.sha256(base).hexdigest()==SHA, "base ZIP SHA mismatch"
+with zipfile.ZipFile(io.BytesIO(base)) as z:
+    assert z.testzip() is None
+    original={n:z.read(n) for n in z.namelist()}
+
+with tempfile.TemporaryDirectory() as d:
+    p=Path(d)
+    with zipfile.ZipFile(io.BytesIO(base)) as z:
+        z.extractall(p)
+    addon=p/"HaploBox"
+    core=addon/"Core.lua"
+    source=core.read_bytes().decode("utf-8")
+    assert source.count(ANCHOR)==1, "Core dispatch anchor drift"
+    updated=ANCHOR.replace('\tlocal kind, code, arg',DISPATCH+'\tlocal kind, code, arg')
+    core.write_bytes(source.replace(ANCHOR,updated,1).encode("utf-8"))
+    toc=addon/"HaploBox.toc"
+    old=toc.read_bytes()
+    assert b"## Version: JB26.3.48" in old
+    folder=addon/"LevelingGuide"
+    folder.mkdir()
+    for name in MODULES:
+        src=(HERE/(name+".lua")).read_text()
+        wrapped=('local _, HB = ...\n'
+                 'HB.LevelingGuideModules = HB.LevelingGuideModules or {}\n'
+                 'local function module()\n'+src+'\nend\n'
+                 'HB.LevelingGuideModules.'+name+' = module()\n')
+        (folder/(name+".lua")).write_text(wrapped)
+    toc.write_bytes(old.rstrip(b"\n")+b"\n\n"+b"".join(
+        ("LevelingGuide/"+n+".lua\n").encode() for n in MODULES))
+    for f in addon.rglob("*.lua"):
+        subprocess.run(["luac5.1","-p",str(f)],check=True)
+    for name,data in original.items():
+        if name.endswith("/") or name in {"HaploBox/Core.lua","HaploBox/HaploBox.toc"}:
+            continue
+        assert (p/name).read_bytes()==data, name
+    # Existing sync regression from the same commit used in the .48 build script.
+    sync=p/"test_sync.lua"
+    sync.write_bytes(subprocess.check_output(["git","show",
+        "e4c5f5d8ee750fbbc7499f24ea4778fceadf8624:distribution/jcdrbox-quality-performance/test_sync.lua"],cwd=ROOT))
+    subprocess.run(["lua5.1",str(sync),str(addon)],check=True)
+    subprocess.run(["lua5.1",str(HERE/"test_staged_modules.lua"),str(addon)],check=True)
+    # Execute only the exact newly injected dispatch with mock trust and routing.
+    dispatch_test=p/"test_dispatch.lua"
+    dispatch_test.write_text('local HB={}\nlocal calls=0\nlocal function receive(msg,sender)\n'+DISPATCH+
+        'return "legacy"\nend\n'
+        'assert(receive("LG1|probe","trusted")==nil)\n'
+        'HB.TeamManagement={IsTrustedPartyMember=function(s)return s=="trusted" end}\n'
+        'HB.LevelingGuideReceive=function(s,m) assert(s=="trusted" and m=="LG1|probe");calls=calls+1 end\n'
+        'assert(receive("LG1|probe","outsider")==nil and calls==0)\n'
+        'assert(receive("LG1|probe","trusted")==nil and calls==1)\n'
+        'assert(receive("TM|legacy","trusted")=="legacy" and calls==1)\n'
+        'print("LG-01 staged dispatch PASS")\n')
+    subprocess.run(["lua5.1",str(dispatch_test)],check=True)
+print("LG-01 staged .48 integration probe PASS (no release ZIP or manifest changes)")
