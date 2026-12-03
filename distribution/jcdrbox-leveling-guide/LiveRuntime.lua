@@ -90,6 +90,7 @@ local function setup(r,ctx,owner,revision,sig)
     return M.SessionHandshake.start(h)
 end
 function R.refresh(r)
+    if not next(r.routes) then clear(r);r.reason="NO_ROUTE";return false end
     local ctx,why=r.M.TeamContext.capture(r.HB,r.api)
     if not ctx then clear(r);r.reason=why;return false end
     local owner=r.M.TeamContext.storage(r.HB,ctx)
@@ -153,6 +154,13 @@ function R.attach(HB,M,api)
         RegisterRoute=function(revision,route)return R.register(r,revision,route)end,
         SelectRoute=function(revision,newRoute)return R.select(r,revision,newRoute)end,
         Current=function()return R.current(r)end,
+        CurrentStep=function()
+            local state,index=R.current(r)
+            if state~="ACTIVE" or not index or not r.revision then return nil end
+            local step=r.routes[r.revision][index]
+            local copy={};for k,v in pairs(step) do copy[k]=v end
+            return copy
+        end,
         Report=function(stepID,done)return R.report(r,stepID,done)end,
         Resync=function()return R.resync(r)end,
         Refresh=function()return R.refresh(r)end}

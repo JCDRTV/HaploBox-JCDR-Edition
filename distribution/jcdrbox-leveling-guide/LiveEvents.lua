@@ -1,0 +1,58 @@
+-- LG-01/04: attach runtime and read-only objective events. No timers/actions.
+local V={}
+local EVENTS={"PLAYER_LOGIN","PLAYER_ENTERING_WORLD","GROUP_ROSTER_UPDATE","PARTY_LEADER_CHANGED",
+    "UNIT_CONNECTION","QUEST_ACCEPTED","QUEST_LOG_UPDATE","QUEST_TURNED_IN","PLAYER_LEVEL_UP"}
+local function pick(a,b) if type(a)=="function" then return a end return b end
+function V.native()
+    local q=C_QuestLog or {}
+    return {
+        guid=UnitGUID,realm=pick(GetNormalizedRealmName,GetRealmName),class=UnitClass,
+        time=pick(GetServerTime,time),inGroup=IsInGroup,inRaid=IsInRaid,
+        level=UnitLevel,completed=pick(q.IsQuestFlaggedCompleted,IsQuestFlaggedCompleted),
+        active=q.IsOnQuest,logIndex=pick(q.GetLogIndexForQuestID,GetQuestLogIndexByID),
+        ready=q.ReadyForTurnIn
+    }
+end
+function V.attach(HB,M,api,createFrame)
+    if type(createFrame)~="function" or HB.LevelingGuideEvents then return false end
+    if not M.LiveRuntime.attach(HB,M,api) then return false end
+    local guide=HB.LevelingGuide
+    local busy,pending=false,false
+    local function evaluate()
+        if busy then pending=true;return end
+        busy=true
+        -- A completion can synchronously produce a new step. Re-evaluate only
+        -- on a real change, with bounded work and no polling or delayed retry.
+        for _=1,64 do
+            pending=false
+            local step=guide.CurrentStep()
+            if step then
+                local done=M.QuestState.evaluate(step,api)
+                -- If a previously positive reading becomes unknown, withdraw it.
+                guide.Report(step.id,done==true)
+            end
+            if not pending then break end
+        end
+        busy=false
+    end
+    local previous=guide.OnChanged
+    guide.OnChanged=function(state,index)
+        if previous then pcall(previous,state,index) end
+        evaluate()
+    end
+    local select=guide.SelectRoute
+    guide.SelectRoute=function(...)
+        local ok=select(...)
+        if ok then evaluate() end
+        return ok
+    end
+    local frame=createFrame("Frame")
+    for _,event in ipairs(EVENTS) do pcall(frame.RegisterEvent,frame,event) end
+    frame:SetScript("OnEvent",function(_,event)
+        guide.Refresh()
+        evaluate()
+    end)
+    HB.LevelingGuideEvents=frame
+    return true
+end
+return V

@@ -35,4 +35,7 @@ jobs:
           lua5.1 distribution/jcdrbox-leveling-guide/test_session_handshake.lua distribution/jcdrbox-leveling-guide/SessionHandshake.lua
           luac5.1 -p distribution/jcdrbox-leveling-guide/LiveRuntime.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_live_runtime.lua distribution/jcdrbox-leveling-guide
+          luac5.1 -p distribution/jcdrbox-leveling-guide/QuestState.lua distribution/jcdrbox-leveling-guide/LiveEvents.lua
+          lua5.1 distribution/jcdrbox-leveling-guide/test_quest_state.lua distribution/jcdrbox-leveling-guide/QuestState.lua
+          lua5.1 distribution/jcdrbox-leveling-guide/test_live_events.lua distribution/jcdrbox-leveling-guide
           python3 distribution/jcdrbox-leveling-guide/integration_probe.py
