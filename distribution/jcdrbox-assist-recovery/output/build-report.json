@@ -1,0 +1,22 @@
+{
+  "version": "JB26.3.51",
+  "base": "19c65c43ed19a9f15e9dcb8f004a5c82d70e65c1",
+  "base_zip": "distribution/jcdrbox-universal-core/output/JCDRbox_JB26.3.50_Universal_Core_TEST.zip",
+  "base_sha256": "84d11d6823110cf012c81e92bd98df7bc05304f0c71c320bf9d28ab50603d778",
+  "sha256": "4843c6e4f4beebe039c305806a05fb443058337226f7f4dc484ff5f641b0f669",
+  "modified_files": [
+    "HaploBox/BoxMode.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/MacroLibrary.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "unchanged_files": 202,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "assist_missing_blank_custom_combat_mock": "PASS",
+  "startup_and_macro_regressions": "PASS",
+  "universal_core_mock": "PASS",
+  "scope": "Recover missing/blank HB Assist only with explicit F3 binding; no binding changes; preserve custom macros, retry unavailable macro, report read-back status. Existing party1 assist policy preserved.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
