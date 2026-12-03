@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.48",
+  "version": "JB26.3.50",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/0f8fa7e9626444b5e6721e4ccc0e1e38874a39db/distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip",
-  "sha256": "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41",
-  "notes": "BUF-12 classification only on exact .47 ZIP: nine-class catalog, recognized self auras and new party buffs with actual team source or learned local spell evidence; existing required families preserved except more precise blessing classification. Missing Buffs, geometry, tooltips, HoTs, debuffs unchanged. 202 files unchanged; CI and independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/19c65c43ed19a9f15e9dcb8f004a5c82d70e65c1/distribution/jcdrbox-universal-core/output/JCDRbox_JB26.3.50_Universal_Core_TEST.zip",
+  "sha256": "84d11d6823110cf012c81e92bd98df7bc05304f0c71c320bf9d28ab50603d778",
+  "notes": "Universal CORE phase on exact .48 ZIP: class-colored Mini UI, approved live GUID party profession/inventory sync independent of local selected team, generic Team Management and Total UI Sync, per-character opt-in Gathering Map, leader HoT Monitor. Lua syntax, regression mocks and independent SHA256 PASS; ingame OPEN. Loot Planner/Advisor/Hover still need mixed-class refactor; Leveling Guide .49 not included. STABLE untouched."
 }
