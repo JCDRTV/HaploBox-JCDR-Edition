@@ -21,8 +21,13 @@ assert(A.storage(HB,c).checkpoint==2 and HB.db.unrelated.keep)
 local another={exactScope=c.exactScope,localID="g2"}
 assert(not A.storage(HB,another).checkpoint)
 api.realm=function()return "Other server" end
-local other=assert(A.capture(HB,api));assert(other.team~=c.team and other.exactScope~=c.exactScope)
-assert(not A.storage(HB,other).checkpoint)
+local other=assert(A.capture(HB,api));assert(other.team==c.team and other.server==c.server and other.exactScope==c.exactScope)
+assert(A.storage(HB,other).checkpoint==2)
+-- A distinct GUID roster never reuses this scope.
+team.slots[3].guid="g4";records.g4={class="DRUID"}
+local different=assert(A.capture(HB,api))
+assert(different.team~=c.team and different.exactScope~=c.exactScope and not A.storage(HB,different).checkpoint)
+team.slots[3].guid="g3"
 api.realm=function()return "Forever EU" end
 live.leader={guid="x"};assert(not A.capture(HB,api))
 live.leader={guid="g1"};live.members[2].trusted=false;assert(not A.capture(HB,api))
@@ -31,15 +36,29 @@ local saved=HB.db.levelingGuide;HB.db.levelingGuide="invalid";assert(not A.stora
 assert(A.storage(HB,c).checkpoint==2)
 print("LG actual team context and SavedVariables adapter mock PASS")
 
--- Forever may expose the normalized realm API but return no name.
+-- Actual ingame failure: cached names were surnames, not realm names.
+api.realm=function()return "Ironclaw" end
+records.g1.realm="Ironclaw";records.g2.realm="Lightforge"
+local a=assert(A.capture(HB,api))
+api.realm=function()return "Lightforge" end
+api.guid=function()return "g2" end
+local b=assert(A.capture(HB,api))
+assert(a.team==b.team and a.server==b.server and a.exactScope==b.exactScope)
 api.realm=function()return nil end
-records.g1.realm="Forever EU"
 local fallback=assert(A.capture(HB,api))
-assert(fallback.serverName=="ForeverEU")
-records.g1.realm=nil
-local no,why=A.capture(HB,api)
-assert(no==nil and why=="SERVER_NAME_PENDING")
+assert(fallback.team==b.team and fallback.server==b.server)
 api.guid=function()return nil end
-no,why=A.capture(HB,api)
+local no,why=A.capture(HB,api)
 assert(no==nil and why=="PLAYER_GUID_PENDING")
-print("LG separated identity failure diagnostics PASS")
+-- Realm-bearing GUIDs isolate identical team names across server IDs.
+local function modern(realm)
+    local x,y="Player-"..realm.."-00000001","Player-"..realm.."-00000002"
+    team.slots={{guid=x},{guid=y}}
+    records[x]={class="MAGE"};records[y]={class="PRIEST"}
+    live.leader={guid=x};live.members={{guid=x,unit="player",online=true,trusted=true},{guid=y,unit="party1",online=true,trusted=true}}
+    api.guid=function()return x end
+    return assert(A.capture(HB,api))
+end
+local p=modern("10");local q=modern("11")
+assert(p.server~=q.server and p.team~=q.team and p.exactScope~=q.exactScope)
+print("LG surname regression, absent realm and GUID scope isolation PASS")

@@ -30,11 +30,9 @@ assert(V.native().realm()=="ForeverEU")
 GetNormalizedRealmName=function()error("unsupported")end
 assert(V.realm()=="ForeverEU")
 GetRealmName=function()return nil end
-UnitFullName=function()return "Player","Forever RP" end
-assert(V.realm()=="ForeverRP")
-UnitFullName=function()return "Player","" end
-UnitName=function()return "Player","Forever PvP" end
-assert(V.realm()=="ForeverPvP")
+UnitFullName=function()return "Jhaera","Ironclaw" end
+UnitName=function()return "Caldra","Lightforge" end
+assert(V.realm()==nil)
 GetNormalizedRealmName=function()return "ActualRealm" end
 assert(V.realm()=="ActualRealm")
 print("LG native realm API fallback PASS")

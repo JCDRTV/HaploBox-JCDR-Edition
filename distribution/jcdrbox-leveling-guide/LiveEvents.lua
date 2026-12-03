@@ -7,18 +7,14 @@ local function validRealm(v)
     if issecretvalue and issecretvalue(v) then return nil end
     if type(v)=="string" and v:find("%S") and #v<=128 then return v end
 end
-local function readRealm(fn,unit,second)
+local function readRealm(fn)
     if type(fn)~="function" then return nil end
-    local ok,a,b=pcall(fn,unit)
-    if ok then
-        if second then return validRealm(b) end
-        return validRealm(a)
-    end
+    local ok,a=pcall(fn)
+    if ok then return validRealm(a) end
 end
+-- Optional display information only, never used for shared guide identity.
 function V.realm()
-    local n=readRealm(GetNormalizedRealmName)
-    if n then return n end
-    local raw=readRealm(GetRealmName) or readRealm(UnitFullName,"player",true) or readRealm(UnitName,"player",true)
+    local raw=readRealm(GetNormalizedRealmName) or readRealm(GetRealmName)
     if raw then return (raw:gsub("%s","")) end
 end
 function V.native()

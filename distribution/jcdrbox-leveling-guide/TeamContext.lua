@@ -29,12 +29,6 @@ function A.capture(HB,api)
     local live=call(tm.GetActiveTeam)
     local localID=call(api.guid,"player")
     if not str(localID) then return nil,"PLAYER_GUID_PENDING" end
-    local server=call(api.realm)
-    if not str(server) then
-        local record=call(cm.GetCharacter,localID)
-        if type(record)=="table" and str(record.realm) then server=record.realm:gsub("%s","") end
-    end
-    if not str(server) then return nil,"SERVER_NAME_PENDING" end
     if type(team)~="table" or not str(team.id) or type(team.slots)~="table" then return nil,"NO_TEAM" end
     if type(live)~="table" or live.state~="party" or type(live.members)~="table"
         or type(live.leader)~="table" then return nil,"PARTY_PENDING" end
@@ -65,8 +59,26 @@ function A.capture(HB,api)
     end
     if not seen[localID] or not members[localID].online or not members[live.leader.guid].online then return nil,"LEADER_PENDING" end
     table.sort(ids)
-    local scope=part(server)..part(team.id)
-    for _,id in ipairs(ids) do scope=scope..part(id) end
+    -- Forever's UnitName/UnitFullName second return is a surname on some
+    -- clients; neither it nor cached character.realm is a realm identity.
+    -- Use the shared, complete configured GUID roster, never a local name.
+    local roster,realmSet,allModern="",{},true
+    for _,id in ipairs(ids) do
+        roster=roster..part(id)
+        local realm=id:match("^Player%-(%d+)%-[%x]+$")
+        if realm then realmSet[realm]=true else allModern=false end
+    end
+    local server
+    if allModern then
+        local realms={}
+        for realm in pairs(realmSet) do realms[#realms+1]=realm end
+        table.sort(realms)
+        server="guid-realms:"..table.concat(realms,",")
+    else
+        -- Opaque legacy GUIDs: roster-bound scope, not a guessed server name.
+        server="guid-roster:"..fingerprint(roster)
+    end
+    local scope=part("guid-v2")..part(server)..part(team.id)..roster
     return {expected=expected,members=members,leader=live.leader.guid,localID=localID,
         exactScope=scope,serverName=server,teamName=team.id,
         team="t"..fingerprint(scope),server="s"..fingerprint(server)}

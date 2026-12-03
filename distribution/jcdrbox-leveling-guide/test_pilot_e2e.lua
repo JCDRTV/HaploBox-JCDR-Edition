@@ -5,6 +5,7 @@ local ids={"g1","g2","g3","g4","g5"}
 local clients,stores,quests,queue={},{},{},{}
 local team={id="alpha",slots={}}
 local leader="g1"
+local surnames={g1="Ironclaw",g2="Lightforge",g3="Blackthorn",g4="Frostwhisper",g5="Starwind"}
 for i,id in ipairs(ids) do
     stores[id]={keep=true};quests[id]={};team.slots[i]={guid=id}
 end
@@ -28,14 +29,15 @@ local function create(id)
         return a
     end
     local hb={db=stores[id],TeamPlanner={Active=function()return team end},
-        CharacterManagement={GetCharacter=function()return {class="MAGE"} end},
+        CharacterManagement={GetCharacter=function(g)return {class="MAGE",realm=surnames[g]} end},
         TeamManagement={GetActiveTeam=function()return {state="party",leader={guid=leader},members=members()} end,
             IsTrustedPartyMember=function(g)return stores[g]~=nil end,
             ResolvePartyMember=function(g)if stores[g] then return {guid=g,online=true,trusted=true} end end},
         SendTeamMessage=function(w)queue[#queue+1]={id,w}end}
     local env=setmetatable({HaploBox=hb,SlashCmdList={},UIParent={},
         CreateFrame=function()return frame()end,UnitGUID=function()return id end,
-        GetNormalizedRealmName=function()return "" end,GetRealmName=function()return "Forever" end,
+        GetNormalizedRealmName=function()return "" end,GetRealmName=function()return nil end,
+        UnitFullName=function()return id,surnames[id] end,UnitName=function()return id,surnames[id] end,
         UnitClass=function()return "Mage","MAGE" end,GetServerTime=function()return 1000 end,
         IsInGroup=function()return true end,IsInRaid=function()return false end,
         C_QuestLog={IsQuestFlaggedCompleted=function(q)return quests[id][q]=="turned" end,
