@@ -3,7 +3,7 @@
   "base": "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db",
   "base_zip": "distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip",
   "base_sha256": "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41",
-  "sha256": "a3ded1bd067646fc68dcec3250de0324e85c258e4fca7cf69b297cce9ab427dc",
+  "sha256": "84d11d6823110cf012c81e92bd98df7bc05304f0c71c320bf9d28ab50603d778",
   "modified_files": [
     "HaploBox/Alpha4/Core.lua",
     "HaploBox/Alpha4/Information.lua",
