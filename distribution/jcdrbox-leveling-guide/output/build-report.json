@@ -1,8 +1,8 @@
 {
-  "version": "JB26.3.50",
+  "version": "JB26.3.51",
   "base_commit": "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db",
   "base_sha256": "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41",
-  "sha256": "87accf716607f741c00e2b7bbe559237b4fe3cfe37e0af0790ccfd3a4eb8e783",
+  "sha256": "e4b283ca61ec9ddcd5af23ab1303adc8f47353c89db4c857470e4e062c184956",
   "modified": [
     "HaploBox/Core.lua",
     "HaploBox/HaploBox.toc",
