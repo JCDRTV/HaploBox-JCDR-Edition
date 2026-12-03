@@ -158,6 +158,7 @@ save("ConfigUI.lua",cfg)
 cb=read("ControlBar.lua")
 cb=replace(cb,'local gather=HB.IsLyraGatheringMapClient and HB.IsLyraGatheringMapClient()\n    stateButton(29,gather and (HB.db.gatheringMapEnabled==false and "OFF" or "ON") or "LYRA",\n        gather and (HB.db.gatheringMapEnabled==false and RED or GREEN) or OFF)','local gather=HB.GatheringMapEnabled and HB.GatheringMapEnabled()\n    stateButton(29,gather and "ON" or "OFF",gather and GREEN or RED)')
 cb=cb.replace('Lyra-only Blizzard gathering minimap inside her own Mini UI.','Optional Blizzard gathering minimap in the local Mini UI.')
+cb=replace(cb,'local on=HB.db and HB.db.gatheringMapEnabled~=false','local on=HB.GatheringMapEnabled and HB.GatheringMapEnabled()')
 save("ControlBar.lua",cb)
 # Loot functionality is not promoted by this core-only stage. Druid-specific
 # equipment/scale/role logic requires its own mixed-class validation.
@@ -173,6 +174,8 @@ with tempfile.TemporaryDirectory() as d,zipfile.ZipFile(target) as z:
     z.extractall(d);addon=Path(d)/"HaploBox"
     for p in addon.rglob("*.lua"):subprocess.run(["luac5.1","-p",str(p)],check=True)
     subprocess.run(["lua5.1",str(HERE/"test_universal.lua"),str(addon)],check=True)
+    assert "HB.db.gatheringMapEnabled" not in (addon/"ControlBar.lua").read_text()
+    assert "HB.SetGatheringMapEnabled(not on)" in (addon/"ControlBar.lua").read_text()
     for folder,test in [
         ("jcdrbox-material-engine","test_materials.lua"),("jcdrbox-syndicator-integration","test_inventory.lua"),
         ("jcdrbox-farming-guide","test_farming.lua"),("jcdrbox-profession-tooltip","test_advisor.lua"),
