@@ -7,7 +7,7 @@ ROOT = HERE.parents[1]
 BASE = "0f8fa7e9626444b5e6721e4ccc0e1e38874a39db"
 ZIP = "distribution/jcdrbox-buff-classification/output/JCDRbox_JB26.3.48_Buff_Classification_TEST.zip"
 SHA = "bfb7c73c8baa91d17b4a261353e0611763072ba713abcfe02ce00da8eb32fc41"
-MODULES = ("StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController")
+MODULES = ("StepEngine","SyncProtocol","WireCodec","Transport","GameBridge","Recovery","SessionController","TeamContext")
 ANCHOR = '''function handlers.CHAT_MSG_ADDON(prefix, msg, _, sender)
 \tif prefix ~= PREFIX or secret(msg) or secret(sender) then return end
 \tif HB.Norm(sender) == HB.Norm(HB.UnitIdent("player")) then return end
@@ -32,6 +32,9 @@ with tempfile.TemporaryDirectory() as d:
     with zipfile.ZipFile(io.BytesIO(base)) as z:
         z.extractall(p)
     addon=p/"HaploBox"
+    for file,tokens in {"TeamPlanner.lua":["function T.Active()","id=t.id","r.slots[i]"],"TeamManagement.lua":["function T.GetActiveTeam()","function T.ResolvePartyMember(name)","function T.IsTrustedPartyMember("],"CharacterManagement.lua":["function CM.GetCharacter(guid)"],"Core.lua":["HB.db = HaploBoxDB"]}.items():
+        data=(addon/file).read_text()
+        for token in tokens: assert token in data,(file,token)
     core=addon/"Core.lua"
     source=core.read_bytes().decode("utf-8")
     assert source.count(ANCHOR)==1, "Core dispatch anchor drift"

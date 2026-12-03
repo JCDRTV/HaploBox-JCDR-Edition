@@ -29,4 +29,6 @@ jobs:
           lua5.1 distribution/jcdrbox-leveling-guide/test_recovery.lua distribution/jcdrbox-leveling-guide/Recovery.lua
           luac5.1 -p distribution/jcdrbox-leveling-guide/SessionController.lua
           lua5.1 distribution/jcdrbox-leveling-guide/test_session_controller.lua distribution/jcdrbox-leveling-guide
+          luac5.1 -p distribution/jcdrbox-leveling-guide/TeamContext.lua
+          lua5.1 distribution/jcdrbox-leveling-guide/test_team_context.lua distribution/jcdrbox-leveling-guide/TeamContext.lua
           python3 distribution/jcdrbox-leveling-guide/integration_probe.py
