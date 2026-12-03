@@ -29,4 +29,31 @@ assert(E.roster(s,"a",roster))
 assert(E.report(s,"b",s.epoch,"class",1,true))
 assert(E.advance(s,"a"))
 assert(not E.ready(s))
+assert(E.status(s)=="COMPLETE")
+-- Duplicate roster events preserve progress; changed membership invalidates it.
+local q=E.new({{id="first"},{id="other-class",class="PRIEST"},{id="last"}})
+local m={a={class="WARRIOR",online=true},b={class="MAGE",online=true}}
+assert(E.roster(q,"a",m))
+local epoch=q.epoch
+assert(E.report(q,"a",epoch,"first",1,true))
+assert(E.roster(q,"a",m))
+assert(q.epoch==epoch and q.progress.a.done)
+assert(E.report(q,"b",epoch,"first",1,true))
+assert(E.advance(q,"a"))
+assert(E.status(q)=="NOT_APPLICABLE" and not E.ready(q))
+assert(not E.advance(q,"b"))
+m.b.class=nil
+assert(E.roster(q,"a",m))
+assert(E.status(q)=="WAITING" and not E.advance(q,"a"))
+m.b.class="MAGE"
+assert(E.roster(q,"a",m))
+assert(E.advance(q,"a"))
+assert(q.index==3)
+assert(E.report(q,"a",q.epoch,"last",1,true))
+m.c={class="DRUID",online=false}
+assert(E.roster(q,"a",m))
+assert(not q.progress.a and not E.ready(q))
+assert(not E.report(q,"c",q.epoch,"last",1,true))
+assert(not E.roster(q,"outsider",m))
+assert(q.leader=="a")
 print("LG-01 model PASS")

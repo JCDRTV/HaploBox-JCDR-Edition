@@ -17,6 +17,16 @@ function E.roster(s,leader,members)
         nextMembers[id]={class=m.class,online=m.online==true}
     end
     if leader and not nextMembers[leader] then return false end
+    -- Duplicate roster events must not discard fresh objective reports.
+    local changed=s.leader~=leader
+    for id,m in pairs(nextMembers) do
+        local old=s.members[id]
+        if not old or old.class~=m.class or old.online~=m.online then changed=true end
+    end
+    for id in pairs(s.members) do
+        if not nextMembers[id] then changed=true end
+    end
+    if not changed then return true end
     s.members=nextMembers
     s.leader=leader
     s.epoch=s.epoch+1
@@ -41,21 +51,27 @@ function E.report(s,sender,epoch,stepID,sequence,done)
     s.progress[sender]={sequence=sequence,done=done}
     return true
 end
-function E.ready(s)
-    if not s.leader or not s.members[s.leader] or not s.members[s.leader].online or not s.route[s.index] then return false end
+function E.status(s)
+    if not s.route[s.index] then return "COMPLETE" end
+    if not s.leader or not s.members[s.leader] or not s.members[s.leader].online then return "WAITING" end
     local count=0
     for id,m in pairs(s.members) do
         local required=E.required(s,id)
-        if required==nil then return false end
+        if required==nil then return "WAITING" end
         if required then
             count=count+1
-            if not m.online or not s.progress[id] or not s.progress[id].done then return false end
+            if not m.online or not s.progress[id] or not s.progress[id].done then return "WAITING" end
         end
     end
-    return count>0
+    if count==0 then return "NOT_APPLICABLE" end
+    return "READY"
+end
+function E.ready(s)
+    return E.status(s)=="READY"
 end
 function E.advance(s,actor)
-    if actor~=s.leader or not E.ready(s) then return false end
+    local status=E.status(s)
+    if actor~=s.leader or (status~="READY" and status~="NOT_APPLICABLE") then return false end
     s.index=s.index+1
     s.epoch=s.epoch+1
     s.progress={}
