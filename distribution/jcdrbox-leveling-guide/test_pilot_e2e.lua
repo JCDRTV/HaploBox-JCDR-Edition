@@ -35,7 +35,7 @@ local function create(id)
         SendTeamMessage=function(w)queue[#queue+1]={id,w}end}
     local env=setmetatable({HaploBox=hb,SlashCmdList={},UIParent={},
         CreateFrame=function()return frame()end,UnitGUID=function()return id end,
-        GetNormalizedRealmName=function()return "Forever" end,
+        GetNormalizedRealmName=function()return "" end,GetRealmName=function()return "Forever" end,
         UnitClass=function()return "Mage","MAGE" end,GetServerTime=function()return 1000 end,
         IsInGroup=function()return true end,IsInRaid=function()return false end,
         C_QuestLog={IsQuestFlaggedCompleted=function(q)return quests[id][q]=="turned" end,

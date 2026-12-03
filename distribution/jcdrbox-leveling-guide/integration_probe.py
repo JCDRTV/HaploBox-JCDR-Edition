@@ -82,15 +82,15 @@ with tempfile.TemporaryDirectory() as d:
         'print("LG-01 staged dispatch PASS")\n')
     subprocess.run(["lua5.1",str(dispatch_test)],check=True)
     if "--candidate" in sys.argv:
-        version="JB26.3.49"
+        version="JB26.3.50"
         # Bump only version metadata; preserve the .48 implementation.
         tocData=toc.read_bytes()
         assert tocData.count(b"## Version: JB26.3.48")==1
-        toc.write_bytes(tocData.replace(b"## Version: JB26.3.48",b"## Version: JB26.3.49",1))
+        toc.write_bytes(tocData.replace(b"## Version: JB26.3.48",b"## Version: JB26.3.50",1))
         data=addon/"ProfessionGuide/Data.lua"
         oldData=data.read_bytes()
         assert oldData.count(b'PG.VERSION = "JB26.3.48-TEST"')==1
-        data.write_bytes(oldData.replace(b'PG.VERSION = "JB26.3.48-TEST"',b'PG.VERSION = "JB26.3.49-TEST"',1))
+        data.write_bytes(oldData.replace(b'PG.VERSION = "JB26.3.48-TEST"',b'PG.VERSION = "JB26.3.50-TEST"',1))
         full_regression(addon,d,original)
         for f in addon.rglob("*.lua"):
             subprocess.run(["luac5.1","-p",str(f)],check=True)
@@ -99,7 +99,7 @@ with tempfile.TemporaryDirectory() as d:
             if not n.endswith("/") and n not in changed:
                 assert (p/n).read_bytes()==b,n
         out=HERE/"output";out.mkdir(exist_ok=True)
-        target=out/"JCDRbox_JB26.3.49_Leveling_Guide_PILOT_TEST.zip"
+        target=out/"JCDRbox_JB26.3.50_Leveling_Guide_PILOT_TEST.zip"
         extra={str(f.relative_to(p)).replace("\\\\","/"):f.read_bytes() for f in (addon/"LevelingGuide").glob("*.lua")}
         with zipfile.ZipFile(target,"w",compression=zipfile.ZIP_DEFLATED) as z:
             for n,b in original.items():

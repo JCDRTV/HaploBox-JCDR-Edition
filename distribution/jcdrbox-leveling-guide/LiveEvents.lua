@@ -3,10 +3,28 @@ local V={}
 local EVENTS={"PLAYER_LOGIN","PLAYER_ENTERING_WORLD","GROUP_ROSTER_UPDATE","PARTY_LEADER_CHANGED",
     "UNIT_CONNECTION","QUEST_ACCEPTED","QUEST_LOG_UPDATE","QUEST_TURNED_IN","PLAYER_LEVEL_UP"}
 local function pick(a,b) if type(a)=="function" then return a end return b end
+local function validRealm(v)
+    if issecretvalue and issecretvalue(v) then return nil end
+    if type(v)=="string" and v:find("%S") and #v<=128 then return v end
+end
+local function readRealm(fn,unit,second)
+    if type(fn)~="function" then return nil end
+    local ok,a,b=pcall(fn,unit)
+    if ok then
+        if second then return validRealm(b) end
+        return validRealm(a)
+    end
+end
+function V.realm()
+    local n=readRealm(GetNormalizedRealmName)
+    if n then return n end
+    local raw=readRealm(GetRealmName) or readRealm(UnitFullName,"player",true) or readRealm(UnitName,"player",true)
+    if raw then return (raw:gsub("%s","")) end
+end
 function V.native()
     local q=C_QuestLog or {}
     return {
-        guid=UnitGUID,realm=pick(GetNormalizedRealmName,GetRealmName),class=UnitClass,
+        guid=function(unit)if type(UnitGUID)=="function" then return UnitGUID(unit) end end,realm=V.realm,class=UnitClass,
         time=pick(GetServerTime,time),inGroup=IsInGroup,inRaid=IsInRaid,
         level=UnitLevel,completed=pick(q.IsQuestFlaggedCompleted,IsQuestFlaggedCompleted),
         active=q.IsOnQuest,logIndex=pick(q.GetLogIndexForQuestID,GetQuestLogIndexByID),

@@ -20,7 +20,15 @@ function U.attach(HB,M,api,createFrame,parent,slash,globals)
             status:SetText(label)
         else
             stepText:SetText(state=="COMPLETE" and "Pilot complete" or "Coldridge Valley pilot")
-            body:SetText(state=="COMPLETE" and "All required characters completed the route." or "Status: "..tostring(state))
+            local hints={PLAYER_GUID_PENDING="Player GUID unavailable. Try /reload.",
+                SERVER_NAME_PENDING="Realm name unavailable. Check Character Management.",
+                NO_TEAM="Select the active team in Team Planner.",
+                PARTY_PENDING="Join the planned party and wait for roster data.",
+                OUTSIDE_TEAM="Player or leader is not in the planned team.",
+                UNTRUSTED_OR_DUPLICATE="Check trusted members in Team Management.",
+                CHARACTER_PENDING="Character registry data is missing.",
+                NO_ROUTE="Leader: start the pilot."}
+            body:SetText(state=="COMPLETE" and "All required characters completed the route." or "Status: "..tostring(state).."\n"..(hints[state] or ""))
             status:SetText("Manual quest accept / turn-in in this pilot.")
         end
         start:SetEnabled(guide.IsLeader() and state~="ACTIVE" and state~="COMPLETE")
@@ -60,7 +68,7 @@ function U.attach(HB,M,api,createFrame,parent,slash,globals)
         frame:Hide()
     end
     local function open()
-        ensure();opened=true;update();frame:Show()
+        ensure();opened=true;guide.Refresh();update();frame:Show()
     end
     globals.SLASH_JCDRLEVELINGGUIDE1="/jcdrguide"
     slash.JCDRLEVELINGGUIDE=open

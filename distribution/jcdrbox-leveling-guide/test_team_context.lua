@@ -30,3 +30,16 @@ live.members[2].trusted=true
 local saved=HB.db.levelingGuide;HB.db.levelingGuide="invalid";assert(not A.storage(HB,c));HB.db.levelingGuide=saved
 assert(A.storage(HB,c).checkpoint==2)
 print("LG actual team context and SavedVariables adapter mock PASS")
+
+-- Forever may expose the normalized realm API but return no name.
+api.realm=function()return nil end
+records.g1.realm="Forever EU"
+local fallback=assert(A.capture(HB,api))
+assert(fallback.serverName=="ForeverEU")
+records.g1.realm=nil
+local no,why=A.capture(HB,api)
+assert(no==nil and why=="SERVER_NAME_PENDING")
+api.guid=function()return nil end
+no,why=A.capture(HB,api)
+assert(no==nil and why=="PLAYER_GUID_PENDING")
+print("LG separated identity failure diagnostics PASS")

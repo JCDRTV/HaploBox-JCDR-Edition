@@ -10,7 +10,7 @@ local function call(fn,...)
     local ok,a,b=pcall(fn,...)
     if ok then return safe(a),safe(b) end
 end
-local function str(v) return type(v)=="string" and v~="" and #v<=128 end
+local function str(v) return type(v)=="string" and v:find("%S")~=nil and #v<=128 end
 local function part(v) return tostring(#v)..":"..v end
 -- Routing fingerprint only; exact storage scope and trust remain separate.
 local function fingerprint(v)
@@ -28,8 +28,13 @@ function A.capture(HB,api)
     local team=call(planner.Active)
     local live=call(tm.GetActiveTeam)
     local localID=call(api.guid,"player")
+    if not str(localID) then return nil,"PLAYER_GUID_PENDING" end
     local server=call(api.realm)
-    if not str(localID) or not str(server) then return nil,"IDENTITY_PENDING" end
+    if not str(server) then
+        local record=call(cm.GetCharacter,localID)
+        if type(record)=="table" and str(record.realm) then server=record.realm:gsub("%s","") end
+    end
+    if not str(server) then return nil,"SERVER_NAME_PENDING" end
     if type(team)~="table" or not str(team.id) or type(team.slots)~="table" then return nil,"NO_TEAM" end
     if type(live)~="table" or live.state~="party" or type(live.members)~="table"
         or type(live.leader)~="table" then return nil,"PARTY_PENDING" end

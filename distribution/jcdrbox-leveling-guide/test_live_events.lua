@@ -23,3 +23,18 @@ assert(#reports==2 and reports[2][1]=="b" and reports[2][2]==false)
 active=nil;script(frame,"PLAYER_LOGIN");assert(#reports==2)
 assert(not V.attach(HB,M,{},function()return frame end))
 print("LG event-triggered objective evaluation PASS")
+
+GetNormalizedRealmName=function()return "" end
+GetRealmName=function()return "Forever EU" end
+assert(V.native().realm()=="ForeverEU")
+GetNormalizedRealmName=function()error("unsupported")end
+assert(V.realm()=="ForeverEU")
+GetRealmName=function()return nil end
+UnitFullName=function()return "Player","Forever RP" end
+assert(V.realm()=="ForeverRP")
+UnitFullName=function()return "Player","" end
+UnitName=function()return "Player","Forever PvP" end
+assert(V.realm()=="ForeverPvP")
+GetNormalizedRealmName=function()return "ActualRealm" end
+assert(V.realm()=="ActualRealm")
+print("LG native realm API fallback PASS")

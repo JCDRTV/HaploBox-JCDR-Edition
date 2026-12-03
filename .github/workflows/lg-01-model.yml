@@ -44,11 +44,11 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: JB26.3.49-Leveling-Guide-PILOT-TEST
+          name: JB26.3.50-Leveling-Guide-PILOT-TEST
           path: distribution/jcdrbox-leveling-guide/output/
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f distribution/jcdrbox-leveling-guide/output/
-          git commit -m "Build verified JB26.3.49 guide pilot candidate [skip ci]"
+          git commit -m "Build verified JB26.3.50 guide pilot candidate [skip ci]"
           git push origin HEAD:refs/heads/test/jb26.3.49-leveling-guide
