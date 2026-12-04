@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.54",
+  "version": "JB26.3.55",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/f4db55590037bde63bf9c4dadc46214ff696a715/distribution/jcdrbox-gathering-map/output/JCDRbox_JB26.3.54_Gathering_Map_TEST.zip",
-  "sha256": "d079668493f5e6b781c58a6096597eb8bb91819d4ab52f5fe9246ffd650d686a",
-  "notes": "Gathering Map: native minimap scaling with fixed footprint; AUTO or 100-300% scale; dynamic Mining/Herbalism active tracking and learned Skinning indicators, per-character settings under UI Config. No scanner role. Lua syntax, scaling/restoration/tracking mocks and prior regression tests, independent SHA256 PASS; actual rendered blips and icons require ingame testing. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/5a7aa86c57e13d0890305192e1cf892c5c523607/distribution/jcdrbox-native-xp-style/output/JCDRbox_JB26.3.55_Native_XP_Style_TEST.zip",
+  "sha256": "a489e06cc6e96c1671411e7cdec293e94a5c07919af824471285ac50eac082dd",
+  "notes": "Native XP Style: retain Blizzard's original border, segmented dividers and rested/XP colors when resizing native XP container. Restore when other tracked bar appears. Legacy standalone frame uses proportional scaling, unsupported layout retained. Lua syntax, native geometry/divider/restore mocks and prior regressions, independent SHA256 PASS; ingame visual verification OPEN. STABLE untouched."
 }
