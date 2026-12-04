@@ -28,7 +28,8 @@ function X.Get()
     local result={}
     for k,v in pairs(defaults) do
         if type(v)=="boolean" then
-            local given=type(own)=="table" and own[k]
+            local given
+            if type(own)=="table" then given=own[k] end
             if type(given)=="boolean" then result[k]=given else result[k]=v end
         else
             local given=type(own)=="table" and own[k]
