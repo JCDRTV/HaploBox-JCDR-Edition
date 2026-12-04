@@ -1,0 +1,22 @@
+{
+  "version": "JB26.3.55",
+  "base": "f4db55590037bde63bf9c4dadc46214ff696a715",
+  "base_zip": "distribution/jcdrbox-gathering-map/output/JCDRbox_JB26.3.54_Gathering_Map_TEST.zip",
+  "base_sha256": "d079668493f5e6b781c58a6096597eb8bb91819d4ab52f5fe9246ffd650d686a",
+  "sha256": "a489e06cc6e96c1671411e7cdec293e94a5c07919af824471285ac50eac082dd",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/XPSettings.lua"
+  ],
+  "unchanged_files": 205,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "native_xp_border_divider_resize_and_restore_mock": "PASS",
+  "xp_visibility_party_renderer_regression": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Resize native XP container, native bar layout and dividers, preserve original border atlas and XP/rested colors, restore original container when another tracking bar shown. Legacy standalone bar proportional scale; unsupported native layout left unchanged. No new custom XP art. Ingame rendering remains unverified.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
