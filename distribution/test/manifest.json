@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.58",
+  "version": "JB26.3.59",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/607868fb8f6118b2ae4e18445b29058657c3b35f/distribution/jcdrbox-profession-progress/output/JCDRbox_JB26.3.58_Profession_Progress_TEST.zip",
-  "sha256": "2b17aa153fc17a01ece2093e798c4b5170c74c2a51e63886bcf209444753d068",
-  "notes": "Profession Progress replaces Gathering Progress in place: all learned catalog professions, Team Management display order, primary then secondary per member, header-only collapse, JCDRbox MenuStyle lock/close icons, adaptive mousewheel list, retained per-character layout, collapse state included in UI Sync. All clients should update to .58. Lua syntax, profession/ordering/collapse/style/sync and prior regression mocks, independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/d2d4a2b1619bc6ed344eb74293121712bbab7e9b/distribution/jcdrbox-mini-advanced/output/JCDRbox_JB26.3.59_Mini_UI_Advanced_TEST.zip",
+  "sha256": "126d0a271987f64d21b2d4c469378e4aa83e1284bd860c34dbfcb32bd07ff66a",
+  "notes": "Mini UI Advanced: XP clearance and native XP visibility, full-width local cast/channel bar with native duration/timestamp fallback and native bar restoration, Hunter native ranged swing timer, optional Forever Nodes Only alpha mode (default OFF), shared UI Sync toggles. No guessed wind-up timing. Lua syntax, cast/channel/swing/map/XP mocks, UI Sync and prior regressions, independent SHA256 PASS; actual ingame rendering OPEN. STABLE untouched."
 }
