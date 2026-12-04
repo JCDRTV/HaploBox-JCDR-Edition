@@ -1,0 +1,21 @@
+{
+  "version": "JB26.3.65",
+  "base": "0e158b6c42842a39865b7eba469d8b5cd31d16e0",
+  "base_zip": "distribution/jcdrbox-profession-move/output/JCDRbox_JB26.3.64_Profession_Move_TEST.zip",
+  "base_sha256": "be8080b7228b8e02b7a37131bd4ed2118ce2f7ab28e496ea89fd79f2300d1708",
+  "sha256": "9cf7a4ded031ab284a95b9ee66dbb243514882446722f84e516bcf4c241d56a5",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/GatheringProgress.lua",
+    "HaploBox/UISync.lua"
+  ],
+  "unchanged_files": 210,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "profession_sections_order_collapse_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "All primary professions in team order followed by all secondary professions in team order; independent collapsible secondary heading, saved per character and included in UI layout sync, backward compatible v3 decode. Same class colors, scroll, local visibility, movement, live data subscription and whole-window collapse.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
