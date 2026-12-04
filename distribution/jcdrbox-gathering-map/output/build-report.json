@@ -1,0 +1,26 @@
+{
+  "version": "JB26.3.54",
+  "base": "bbd2f744340ad50e3b0e112f5753873ddc9ac51c",
+  "base_zip": "distribution/jcdrbox-xp-settings/output/JCDRbox_JB26.3.53_XP_Settings_TEST.zip",
+  "base_sha256": "e8573f8c373a385a4d29888c987601b20dd223aab3c27728b93f51044c2d1185",
+  "sha256": "d079668493f5e6b781c58a6096597eb8bb91819d4ab52f5fe9246ffd650d686a",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/GatheringMap.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "added_files": [
+    "HaploBox/GatheringPresentation.lua"
+  ],
+  "unchanged_files": 204,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "native_map_scale_and_restore_mock": "PASS",
+  "tracking_and_profession_indicator_mock": "PASS",
+  "character_and_combat_guard_mock": "PASS",
+  "prior_xp_menu_assist_universal_regressions": "PASS",
+  "scope": "Native minimap SetScale plus inverse logical size; AUTO or 100-300% scale; local active Find Minerals/Find Herbs icons and learned Skinning icon, no scanner role. Per-GUID settings, no tracking changes or node database. Native rendered blip size and real-client icon API compatibility require ingame verification.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
