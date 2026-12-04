@@ -1,0 +1,20 @@
+{
+  "version": "JB26.3.61",
+  "base": "f3d2005b21f5f7be77a4bca78c7689c550b0112d",
+  "base_zip": "distribution/jcdrbox-mini-visual-fix/output/JCDRbox_JB26.3.60_Mini_Visual_Fix_TEST.zip",
+  "base_sha256": "5ceabe7013cfd8da59e421ac01a60c9f34311313ae8eee0546fc2d063d346e7a",
+  "sha256": "c413377a6a155f755f0a40e5a2700c39623511986350470ea61635388fc2b224",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/GatheringProgress.lua"
+  ],
+  "unchanged_files": 211,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "dynamic_character_class_colors_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Profession Progress fill uses actual character class, native C_ClassColor then custom/RAID class colors, GUID-checked live identity and registered fallback, neutral unknown, outlined white labels. No changes to order, skill data, settings, combat bars or sync.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
