@@ -1,0 +1,93 @@
+local root=assert(arg[1])
+local group,raid,connected,leader=true,false,true,"P1"
+local sent,frames={},{}
+local members={{guid="P1",name="A",unit="player",trusted=true,online=true},{guid="P2",name="B",unit="party1",trusted=true,online=true},{guid="P3",name="C",unit="party2",trusted=true,online=true}}
+function IsInGroup()return group end
+function IsInRaid()return raid end
+function UnitGUID(u)for _,m in ipairs(members)do if m.unit==u then return m.guid end end end
+function UnitName(u)for _,m in ipairs(members)do if m.unit==u then return m.name end end end
+function UnitIsConnected(u)return u~="party1" or connected end
+function InCombatLockdown()return false end
+function GetTime()return 1 end
+function GetServerTime()return 123 end
+function GetProfessions()return 1 end
+local mySkill,myCap=24,75
+function GetProfessionInfo()return "Mining",nil,mySkill,myCap,nil,nil,186 end
+C_ChatInfo={RegisterAddonMessagePrefix=function()end,SendAddonMessage=function(_,msg)sent[#sent+1]=msg;return true end}
+local function obj()
+    local f={shown=true,width=284,height=100,scale=1,scripts={}}
+    setmetatable(f,{__index=function(_,k)
+        if k=="GetWidth" then return function(self)return self.width end end
+        if k=="GetHeight" then return function(self)return self.height end end
+        if k=="SetSize" then return function(self,w,h)self.width=w;self.height=h end end
+        if k=="SetHeight" then return function(self,h)self.height=h end end
+        if k=="SetScale" then return function(self,v)self.scale=v end end
+        if k=="SetText" then return function(self,t)self.text=t end end
+        if k=="SetValue" then return function(self,v)self.value=v end end
+        if k=="SetMinMaxValues" then return function(self,a,b)self.cap=b end end
+        if k=="SetScript" then return function(self,e,fn)self.scripts[e]=fn end end
+        if k=="CreateTexture" or k=="CreateFontString" then return function()return obj()end end
+        if k=="Show" then return function(self)self.shown=true end end
+        if k=="Hide" then return function(self)self.shown=false end end
+        return function()end
+    end})
+    return f
+end
+UIParent=obj()
+function CreateFrame(_,name,parent)local f=obj();f.name=name;frames[#frames+1]=f;return f end
+HaploBox={db={},UnitIdent=UnitName,UniversalTeam={
+    LiveParty=function()if group and not raid then return {leader=leader,rows=members}end end,
+    LiveProfessionTeam=function()return {id="team"},members end,
+    SoloProfessionTeam=function()return {id="solo"},{members[1]}end},
+    TeamManagement={ResolvePartyMember=function(sender)for _,m in ipairs(members)do if m.name==sender then return m end end end}}
+HaploBoxProfessionGuide={ORDER={"MIN","HERB","SKIN","ALCH","COOK","FISH","FA"},PROFESSIONS={MIN={id=186,name="Mining",icon="pick"},HERB={id=182,name="Herbalism",icon="herb"},SKIN={id=393,name="Skinning",icon="knife"},ALCH={id=171,name="Alchemy",icon="alchemy"},COOK={id=185,name="Cooking",icon="cook"},FISH={id=356,name="Fishing",icon="fish"},FA={id=129,name="First Aid",icon="aid"}},BY_ID={[186]="MIN",[182]="HERB",[393]="SKIN"},BY_NAME={mining="MIN",herbalism="HERB",skinning="SKIN"},SECONDARY={COOK=true,FISH=true,FA=true},PREFIX="HBPG2"}
+local PG=HaploBoxProfessionGuide
+dofile(root.."/ProfessionGuide/Core.lua")
+dofile(root.."/ProfessionGuide/GatheringProgress.lua")
+local M=HaploBox.GatheringProgress
+assert(M==HaploBox.ProfessionProgress)
+local styles={}
+HaploBox.MenuStyle={Window=function()end,HeaderTitle=function()end,HeaderSlot=function()end,Button=function()end,Tooltip=function()end,CloseButton=function()styles.close=true end,LockButton=function()styles.lock=true end}
+local function event(e,...)PG.events.scripts.OnEvent(PG.events,e,...)end
+local function msg(sender,data)event("CHAT_MSG_ADDON","HBPG2",data,"PARTY",sender)end
+local function count(m)local n=0;for _,v in ipairs(sent)do if v==m then n=n+1 end end;return n end
+event("PLAYER_LOGIN")
+M.Update()
+assert(PG.gatheringOpen and not PG.viewOpen and PG.HasSkillConsumers() and count("R|")==1)
+local rows,waiting=M.Rows();assert(#rows==1 and rows[1].skill==24 and rows[1].status=="live" and waiting==2)
+msg("B","S|HERB:11:75,SKIN:5:75");msg("C","S|MIN:32:75")
+rows,waiting=M.Rows();assert(#rows==4 and waiting==0 and rows[2].skill==11 and rows[2].cap==75 and rows[3].code=="SKIN")
+msg("B","S|HERB:12:150,SKIN:5:75")
+rows=M.Rows();assert(rows[2].skill==12 and rows[2].cap==150)
+PG.SetViewOpen(true);PG.SetViewOpen(false)
+assert(PG.gatheringOpen and count("X|")==0 and count("R|")==1)
+msg("B","S|HERB:13:150");rows=M.Rows();assert(rows[2].skill==13 and #rows==3)
+msg("Outsider","S|HERB:99:150");assert(not PG.GetProfessionSkills("Outsider"))
+connected=false;rows,waiting=M.Rows();assert(rows[2].status=="cached" and waiting==1);connected=true
+mySkill=25;event("CHAT_MSG_SKILL");rows=M.Rows();assert(rows[1].skill==25)
+PG.SetViewOpen(true);M.Set("enabled",false);assert(PG.viewOpen and not PG.gatheringOpen and count("X|")==0)
+PG.SetViewOpen(false);assert(not PG.HasSkillConsumers() and count("X|")==1)
+M.Set("enabled",true);assert(PG.gatheringOpen and count("R|")==2)
+leader="P2";M.Update();assert(not PG.gatheringOpen and #M.Rows()==0 and count("X|")==2)
+leader="P1";M.Update();assert(PG.gatheringOpen and count("R|")==3)
+HaploBox.db.miniHealMode=true;M.Update();assert(not PG.gatheringOpen)
+HaploBox.db.miniHealMode=false;M.Update();assert(PG.gatheringOpen)
+raid=true;M.Update();assert(not PG.gatheringOpen);raid=false
+group=false;M.Update();rows=M.Rows();assert(PG.gatheringOpen and #rows==1 and rows[1].guid=="P1")
+M.Set("scale",1.3);assert(M.Get().scale==1.3)
+group=true;M.Update()
+HaploBox.TeamManagement.GetDisplayMembers=function()return {members[3],members[1],members[2],{guid="outsider"}} end
+msg("B","S|HERB:13:150,ALCH:40:75,COOK:11:75,FISH:7:75,FA:22:75")
+msg("C","S|MIN:32:75,COOK:5:75")
+rows=M.Rows()
+assert(#rows==8 and rows[1].guid=="P3" and rows[2].code=="COOK" and rows[3].guid=="P1" and rows[4].guid=="P2" and rows[5].code=="ALCH" and rows[6].code=="COOK")
+local f
+for _,v in ipairs(frames)do if v.name=="HaploBoxGatheringProgress" then f=v end end
+assert(f and styles.close and styles.lock)
+local n=count("X|")
+assert(M.Set("collapsed",true) and f.height==30 and not f.body.shown and PG.gatheringOpen and count("X|")==n)
+msg("B","S|HERB:14:150,ALCH:41:75,COOK:11:75,FISH:7:75,FA:22:75")
+rows=M.Rows();assert(rows[4].skill==14)
+assert(M.Set("collapsed",false) and f.body.shown and f.height>30)
+assert(M.Set("reset",true) and not M.Get().collapsed and M.Get().scale==1)
+print("All learned professions, Team Management order, secondary professions, styled buttons, live sync while collapsed, saved layout and prior progress behavior PASS")
