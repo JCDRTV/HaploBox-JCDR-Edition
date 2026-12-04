@@ -1,0 +1,26 @@
+{
+  "version": "JB26.3.52",
+  "base": "bb9618c37d8538afa2a1d05f6c03da411bba3cc6",
+  "base_zip": "distribution/jcdrbox-assist-recovery/output/JCDRbox_JB26.3.51_Assist_Recovery_TEST.zip",
+  "base_sha256": "4843c6e4f4beebe039c305806a05fb443058337226f7f4dc484ff5f641b0f669",
+  "sha256": "f71898165066d73db8621c21eaa619c608c6a1aa3534c6903647fbfdbd4e86dd",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/LootAdvisor.lua",
+    "HaploBox/LootHover.lua",
+    "HaploBox/LootPlanner.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "added_files": [
+    "HaploBox/MenuAccess.lua"
+  ],
+  "unchanged_files": 201,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "menu_access_and_browse_mock": "PASS",
+  "assist_regression": "PASS",
+  "universal_core_mock": "PASS",
+  "scope": "Actual party leader or solo can open native Dungeon Loot and Run Guide. Unsupported rosters see all AtlasLoot boss drops, unscored, with scan buttons disabled. Original legacy druid ranking remains fenced to compatible approved roster; mixed-class Pawn, Party Pawn, weapon sets and full name removal from legacy scoring remain open. No new private account defaults.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
