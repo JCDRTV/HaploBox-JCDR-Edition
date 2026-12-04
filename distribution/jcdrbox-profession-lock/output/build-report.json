@@ -1,0 +1,20 @@
+{
+  "version": "JB26.3.62",
+  "base": "ff19da43c6f606e391b5bc7b95b143df8a1a4f04",
+  "base_zip": "distribution/jcdrbox-profession-class-colors/output/JCDRbox_JB26.3.61_Profession_Class_Colors_TEST.zip",
+  "base_sha256": "c413377a6a155f755f0a40e5a2700c39623511986350470ea61635388fc2b224",
+  "sha256": "0b4fef0b66b266de5dfd6b124c73ea88b69c8c3080725032822cf49eb4a67f46",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/GatheringProgress.lua"
+  ],
+  "unchanged_files": 211,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "profession_header_click_drag_lock_and_contrast_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Separate title drag region from lock/collapse/close buttons; explicit click registration and frame levels. Dark local text scrims and font at least 12 preserve actual class fill. Original combat deferral, positions, ordering, data and sync retained.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
