@@ -1,0 +1,26 @@
+{
+  "version": "JB26.3.57",
+  "base": "f8187ba8defe238e95bf39b32898527102ea3234",
+  "base_zip": "distribution/jcdrbox-gathering-progress/output/JCDRbox_JB26.3.56_Gathering_Progress_TEST.zip",
+  "base_sha256": "944a9fd26b972d850fd6e0f6c32f247f42a78f5f0f08a9ae84f4277544db84d9",
+  "sha256": "5b7a1895e6684a000a3a590c8f853b2f2edb03429e9a3b2b73a8d6d87db1b8de",
+  "modified_files": [
+    "HaploBox/Alpha4/Sync.lua",
+    "HaploBox/Alpha4/TotalSync.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/HotMonitor.lua",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/GatheringProgress.lua"
+  ],
+  "added_files": [
+    "HaploBox/UISync.lua"
+  ],
+  "unchanged_files": 204,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "ui_snapshot_receiver_guid_and_transport_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "UI-only v3 snapshot with strict typed fields, per-character XP/gathering presentation/monitor remapping, party/aura/hot/tooltip settings, positions and saved window preferences. Main/Mini mode, gathering map activation, roles, bindings and gameplay data kept local. Already-created native resizable windows may require reload. All clients need .57; old full config v2 rejected. Ingame OPEN.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
