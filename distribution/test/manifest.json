@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.64",
+  "version": "JB26.3.65",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/0e158b6c42842a39865b7eba469d8b5cd31d16e0/distribution/jcdrbox-profession-move/output/JCDRbox_JB26.3.64_Profession_Move_TEST.zip",
-  "sha256": "be8080b7228b8e02b7a37131bd4ed2118ce2f7ab28e496ea89fd79f2300d1708",
-  "notes": "Profession Progress Move Fix: reliable header mouse input, dialog raise, centered default and screen-clamped saved position. Advisor Move Progress centers/unlocks/opens monitor and closes Advisor; external Lock/Unlock and reset recovery. Changes out of combat. Existing access, class colors and sync retained. Lua syntax, move/recovery mocks, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/4d91bbd6176f321a344eb14c7c011169e2a1d031/distribution/jcdrbox-profession-sections/output/JCDRbox_JB26.3.65_Profession_Sections_TEST.zip",
+  "sha256": "9cf7a4ded031ab284a95b9ee66dbb243514882446722f84e516bcf4c241d56a5",
+  "notes": "Profession Sections: all primary professions first in team order; secondary professions below in team order with independent collapse, per-character saved state and UI Sync. Hidden secondary skills remain live. Existing colors, movement, layout and whole-window collapse retained. Lua syntax, section ordering/collapse mocks, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
