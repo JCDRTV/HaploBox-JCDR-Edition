@@ -3,7 +3,7 @@ import hashlib,io,json,subprocess,tempfile,zipfile
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 BASE_COMMIT="ff19da43c6f606e391b5bc7b95b143df8a1a4f04"
-BASE_PATH="distribution/jcdrbox-profession-class-colors/output/JCDRbox_JB26.3.61_Profession_Lock_Readability_TEST.zip"
+BASE_PATH="distribution/jcdrbox-profession-class-colors/output/JCDRbox_JB26.3.61_Profession_Class_Colors_TEST.zip"
 BASE_SHA="c413377a6a155f755f0a40e5a2700c39623511986350470ea61635388fc2b224"
 VERSION="JB26.3.62"
 base=subprocess.check_output(["git","show",BASE_COMMIT+":"+BASE_PATH],cwd=ROOT)
