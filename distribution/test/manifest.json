@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.51",
+  "version": "JB26.3.52",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/bb9618c37d8538afa2a1d05f6c03da411bba3cc6/distribution/jcdrbox-assist-recovery/output/JCDRbox_JB26.3.51_Assist_Recovery_TEST.zip",
-  "sha256": "4843c6e4f4beebe039c305806a05fb443058337226f7f4dc484ff5f641b0f669",
-  "notes": "Assist recovery on exact .50 ZIP: restore missing/blank HB Assist only with explicit F3 binding, verify readback, retry unreadable macro, preserve custom macro contents and bindings. Lua syntax, regression mocks and independent SHA256 PASS; ingame OPEN. Existing party1 policy preserved. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/ff161e281dbc008181ad7232f2b21f6b23bb1f31/distribution/jcdrbox-universal-menu-access/output/JCDRbox_JB26.3.52_Universal_Menu_Access_TEST.zip",
+  "sha256": "f71898165066d73db8621c21eaa619c608c6a1aa3534c6903647fbfdbd4e86dd",
+  "notes": "Universal leader menu access: Dungeon Loot and Run Guide open on actual party leader or solo. Mixed/unsupported teams get native AtlasLoot browse mode with unscored boss drops and disabled legacy scan actions; approved legacy druid ranking fenced to its supported roster. Full mixed-class Pawn and weapon-set refactor remains open. Lua syntax, menu/browse, assist and universal core mocks, independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
