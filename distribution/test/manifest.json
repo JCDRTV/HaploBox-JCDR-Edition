@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.59",
+  "version": "JB26.3.60",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/d2d4a2b1619bc6ed344eb74293121712bbab7e9b/distribution/jcdrbox-mini-advanced/output/JCDRbox_JB26.3.59_Mini_UI_Advanced_TEST.zip",
-  "sha256": "126d0a271987f64d21b2d4c469378e4aa83e1284bd860c34dbfcb32bd07ff66a",
-  "notes": "Mini UI Advanced: XP clearance and native XP visibility, full-width local cast/channel bar with native duration/timestamp fallback and native bar restoration, Hunter native ranged swing timer, optional Forever Nodes Only alpha mode (default OFF), shared UI Sync toggles. No guessed wind-up timing. Lua syntax, cast/channel/swing/map/XP mocks, UI Sync and prior regressions, independent SHA256 PASS; actual ingame rendering OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/f3d2005b21f5f7be77a4bca78c7689c550b0112d/distribution/jcdrbox-mini-visual-fix/output/JCDRbox_JB26.3.60_Mini_Visual_Fix_TEST.zip",
+  "sha256": "5ceabe7013cfd8da59e421ac01a60c9f34311313ae8eee0546fc2d063d346e7a",
+  "notes": "Mini UI Visual Fix: persistent native castbar suppression during Mini idle/casts, restores Main UI; unsupported cast fallback. Nodes Only uses generated transparent terrain mask rather than entire minimap alpha, restores prior observed mask or native fallback, avoids competing mask hooks. Toggle retained. Lua syntax, mask/cast mocks, prior regressions, independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
