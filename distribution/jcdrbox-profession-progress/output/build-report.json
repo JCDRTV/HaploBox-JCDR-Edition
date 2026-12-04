@@ -1,0 +1,22 @@
+{
+  "version": "JB26.3.58",
+  "base": "5b56b7706d61f96fdecb98c27a2f8b3340a1f263",
+  "base_zip": "distribution/jcdrbox-complete-ui-sync/output/JCDRbox_JB26.3.57_Complete_UI_Sync_TEST.zip",
+  "base_sha256": "5b7a1895e6684a000a3a590c8f853b2f2edb03429e9a3b2b73a8d6d87db1b8de",
+  "sha256": "2b17aa153fc17a01ece2093e798c4b5170c74c2a51e63886bcf209444753d068",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/GatheringProgress.lua",
+    "HaploBox/UISync.lua"
+  ],
+  "unchanged_files": 206,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "all_professions_team_order_collapse_style_sync_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Replaces gathering monitor in place; all learned professions in PG catalog (primary then secondary per member); TeamManagement.GetDisplayMembers order filtered to trusted live roster. Header-only collapse, adaptive mousewheel list, original JCDRbox header assets, position/scale saved and collapse synced; old v3 incoming snapshots accepted. Ingame OPEN.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
