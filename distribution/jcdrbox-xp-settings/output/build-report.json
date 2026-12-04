@@ -1,0 +1,28 @@
+{
+  "version": "JB26.3.53",
+  "base": "ff161e281dbc008181ad7232f2b21f6b23bb1f31",
+  "base_zip": "distribution/jcdrbox-universal-menu-access/output/JCDRbox_JB26.3.52_Universal_Menu_Access_TEST.zip",
+  "base_sha256": "f71898165066d73db8621c21eaa619c608c6a1aa3534c6903647fbfdbd4e86dd",
+  "sha256": "e8573f8c373a385a4d29888c987601b20dd223aab3c27728b93f51044c2d1185",
+  "modified_files": [
+    "HaploBox/Alpha4/Information.lua",
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/Party.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "added_files": [
+    "HaploBox/XPSettings.lua"
+  ],
+  "unchanged_files": 202,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "xp_settings_and_native_frame_mock": "PASS",
+  "old_party_renderer_mock": "PASS",
+  "assist_regression": "PASS",
+  "universal_core_mock": "PASS",
+  "menu_access_mock": "PASS",
+  "scope": "Local GUID settings via Quick Menu > UI Layout > XP Settings. Native Blizzard XP resize width 25-100%, height 6-48 UI units, bottom center, full width, restore; per-character visibility, native number/hover suppression, chat XP filter, immersive override, recovered original .41 party XP/rested renderer default OFF. Native client world-space floating XP and quest-reward XP are not guaranteed suppressible and not changed. No changes to XP gain, default party geometry, or XP transport.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
