@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.56",
+  "version": "JB26.3.57",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/f8187ba8defe238e95bf39b32898527102ea3234/distribution/jcdrbox-gathering-progress/output/JCDRbox_JB26.3.56_Gathering_Progress_TEST.zip",
-  "sha256": "944a9fd26b972d850fd6e0f6c32f247f42a78f5f0f08a9ae84f4277544db84d9",
-  "notes": "Gathering Progress Monitor for current trusted party leader or solo Main UI, default ON, per-character position/lock/scale. Skill and cap updates through shared Profession Sync with independent menu/monitor subscriptions; cached rows marked. Mini UI profession icons 52 by default (previously 26), adjustable 32–80. Lua syntax, sync/leader/icon mocks and prior regression tests, independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/5b56b7706d61f96fdecb98c27a2f8b3340a1f263/distribution/jcdrbox-complete-ui-sync/output/JCDRbox_JB26.3.57_Complete_UI_Sync_TEST.zip",
+  "sha256": "5b7a1895e6684a000a3a590c8f853b2f2edb03429e9a3b2b73a8d6d87db1b8de",
+  "notes": "Complete UI Sync v3: validated XP, Gathering Map presentation, Gathering Progress, Party, Buff/HoT, tooltip, Quick Menu and saved window layout snapshot. Recipient GUID mapping; local Main/Mini and gathering map activation, character roles, macros/keybinds and gameplay data retained. All clients require .57; existing native windows may need reload. Lua syntax, chunked transport/receiver and prior regression mocks, independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
