@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.57",
+  "version": "JB26.3.58",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/5b56b7706d61f96fdecb98c27a2f8b3340a1f263/distribution/jcdrbox-complete-ui-sync/output/JCDRbox_JB26.3.57_Complete_UI_Sync_TEST.zip",
-  "sha256": "5b7a1895e6684a000a3a590c8f853b2f2edb03429e9a3b2b73a8d6d87db1b8de",
-  "notes": "Complete UI Sync v3: validated XP, Gathering Map presentation, Gathering Progress, Party, Buff/HoT, tooltip, Quick Menu and saved window layout snapshot. Recipient GUID mapping; local Main/Mini and gathering map activation, character roles, macros/keybinds and gameplay data retained. All clients require .57; existing native windows may need reload. Lua syntax, chunked transport/receiver and prior regression mocks, independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/607868fb8f6118b2ae4e18445b29058657c3b35f/distribution/jcdrbox-profession-progress/output/JCDRbox_JB26.3.58_Profession_Progress_TEST.zip",
+  "sha256": "2b17aa153fc17a01ece2093e798c4b5170c74c2a51e63886bcf209444753d068",
+  "notes": "Profession Progress replaces Gathering Progress in place: all learned catalog professions, Team Management display order, primary then secondary per member, header-only collapse, JCDRbox MenuStyle lock/close icons, adaptive mousewheel list, retained per-character layout, collapse state included in UI Sync. All clients should update to .58. Lua syntax, profession/ordering/collapse/style/sync and prior regression mocks, independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
