@@ -1,0 +1,21 @@
+{
+  "version": "JB26.3.64",
+  "base": "61605bcaa801570f3e3900b6e91a8eb1d8f89ef9",
+  "base_zip": "distribution/jcdrbox-profession-progress-access/output/JCDRbox_JB26.3.63_Profession_Progress_Access_TEST.zip",
+  "base_sha256": "d59c0a7dfb4c2aa42343175c2d3cbce29fa700b145a703044cb65a648742156e",
+  "sha256": "be8080b7228b8e02b7a37131bd4ed2118ce2f7ab28e496ea89fd79f2300d1708",
+  "modified_files": [
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/GatheringProgress.lua",
+    "HaploBox/ProfessionGuide/UI.lua"
+  ],
+  "unchanged_files": 210,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "profession_progress_move_and_recovery_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Profession Progress root/header mouse enabled, DIALOG and raise; independent button clicks and guarded title drag, normalized position clamped to screen, centered default. Advisor Move Progress opens, centers, unlocks and closes Advisor; external Lock/Unlock and reset recovery. All local layout changes remain out-of-combat. Existing class colors, access, sync retained.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
