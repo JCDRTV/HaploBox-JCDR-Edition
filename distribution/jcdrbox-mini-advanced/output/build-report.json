@@ -1,0 +1,27 @@
+{
+  "version": "JB26.3.59",
+  "base": "607868fb8f6118b2ae4e18445b29058657c3b35f",
+  "base_zip": "distribution/jcdrbox-profession-progress/output/JCDRbox_JB26.3.58_Profession_Progress_TEST.zip",
+  "base_sha256": "2b17aa153fc17a01ece2093e798c4b5170c74c2a51e63886bcf209444753d068",
+  "sha256": "126d0a271987f64d21b2d4c469378e4aa83e1284bd860c34dbfcb32bd07ff66a",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/GatheringMap.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/MiniHeal.lua",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/UISync.lua",
+    "HaploBox/XPSettings.lua"
+  ],
+  "added_files": [
+    "HaploBox/MiniAdvanced.lua"
+  ],
+  "unchanged_files": 204,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "mini_cast_channel_swing_map_xp_mock": "PASS",
+  "sync_and_prior_regressions": "PASS",
+  "scope": "Native XP height reservation and keep manager visible in Mini; full-width local cast/channel bar using native duration object or readable timestamps, original bar fallback/restoration; Hunter native ranged PLAYER_SWING timing, no guessed wind-up; Forever-only minimap alpha zero option (native marker behavior must be verified), reversible and default OFF. New per-GUID toggles included in UI Sync. No action automation. Ingame OPEN.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
