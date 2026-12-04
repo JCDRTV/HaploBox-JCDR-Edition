@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.62",
+  "version": "JB26.3.63",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/92c64443b04d6386ecebbdd4e87790d21bd21673/distribution/jcdrbox-profession-lock/output/JCDRbox_JB26.3.62_Profession_Class_Colors_TEST.zip",
-  "sha256": "0b4fef0b66b266de5dfd6b124c73ea88b69c8c3080725032822cf49eb4a67f46",
-  "notes": "Profession Progress lock/readability: independent title drag zone and clickable lock/collapse/close controls; font minimum 12 and small dark translucent text scrims preserving class colors. Original combat deferral, positions, ordering, data and sync retained. Lua syntax, lock/click/drag/contrast mocks, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/61605bcaa801570f3e3900b6e91a8eb1d8f89ef9/distribution/jcdrbox-profession-progress-access/output/JCDRbox_JB26.3.63_Profession_Progress_Access_TEST.zip",
+  "sha256": "d59c0a7dfb4c2aa42343175c2d3cbce29fa700b145a703044cb65a648742156e",
+  "notes": "Profession Progress Access: Open/Close Progress under Scan/Sync in Profession Advisor Overview, moved scale/reset controls from Gathering Map Settings. Independent per-character visibility, default closed on migration, Main/Mini and nonleader access; trusted party sync or solo roster, untrusted fallback own skills. UI sync transfers layout not visibility. Lua syntax, access/visibility mocks, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
