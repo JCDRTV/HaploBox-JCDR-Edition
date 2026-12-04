@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.63",
+  "version": "JB26.3.64",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/61605bcaa801570f3e3900b6e91a8eb1d8f89ef9/distribution/jcdrbox-profession-progress-access/output/JCDRbox_JB26.3.63_Profession_Progress_Access_TEST.zip",
-  "sha256": "d59c0a7dfb4c2aa42343175c2d3cbce29fa700b145a703044cb65a648742156e",
-  "notes": "Profession Progress Access: Open/Close Progress under Scan/Sync in Profession Advisor Overview, moved scale/reset controls from Gathering Map Settings. Independent per-character visibility, default closed on migration, Main/Mini and nonleader access; trusted party sync or solo roster, untrusted fallback own skills. UI sync transfers layout not visibility. Lua syntax, access/visibility mocks, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/0e158b6c42842a39865b7eba469d8b5cd31d16e0/distribution/jcdrbox-profession-move/output/JCDRbox_JB26.3.64_Profession_Move_TEST.zip",
+  "sha256": "be8080b7228b8e02b7a37131bd4ed2118ce2f7ab28e496ea89fd79f2300d1708",
+  "notes": "Profession Progress Move Fix: reliable header mouse input, dialog raise, centered default and screen-clamped saved position. Advisor Move Progress centers/unlocks/opens monitor and closes Advisor; external Lock/Unlock and reset recovery. Changes out of combat. Existing access, class colors and sync retained. Lua syntax, move/recovery mocks, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
