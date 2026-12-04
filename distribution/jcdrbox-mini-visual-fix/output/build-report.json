@@ -1,0 +1,26 @@
+{
+  "version": "JB26.3.60",
+  "base": "d2d4a2b1619bc6ed344eb74293121712bbab7e9b",
+  "base_zip": "distribution/jcdrbox-mini-advanced/output/JCDRbox_JB26.3.59_Mini_UI_Advanced_TEST.zip",
+  "base_sha256": "126d0a271987f64d21b2d4c469378e4aa83e1284bd860c34dbfcb32bd07ff66a",
+  "sha256": "5ceabe7013cfd8da59e421ac01a60c9f34311313ae8eee0546fc2d063d346e7a",
+  "modified_files": [
+    "HaploBox/GatheringMap.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/MiniAdvanced.lua",
+    "HaploBox/MiniHeal.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "added_files": [
+    "HaploBox/Media/jcdr-transparent-minimap.tga",
+    "HaploBox/MiniMapMask.lua"
+  ],
+  "unchanged_files": 207,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "persistent_cast_mute_and_mask_restore_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Keep native cast bar muted while Mini custom cast enabled, including idle/stop, reassert on alpha/show, restore in Main or unsupported cast. Nodes Only uses generated transparent TGA mask, minimap alpha remains 1, restore prior observed mask or native fallback, yield to competing mask hook. Existing Nodes Only toggle retained. Ingame OPEN.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
