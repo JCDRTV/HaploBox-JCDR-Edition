@@ -1,0 +1,23 @@
+{
+  "version": "JB26.3.63",
+  "base": "92c64443b04d6386ecebbdd4e87790d21bd21673",
+  "base_zip": "distribution/jcdrbox-profession-lock/output/JCDRbox_JB26.3.62_Profession_Class_Colors_TEST.zip",
+  "base_sha256": "0b4fef0b66b266de5dfd6b124c73ea88b69c8c3080725032822cf49eb4a67f46",
+  "sha256": "d59c0a7dfb4c2aa42343175c2d3cbce29fa700b145a703044cb65a648742156e",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Data.lua",
+    "HaploBox/ProfessionGuide/GatheringProgress.lua",
+    "HaploBox/ProfessionGuide/UI.lua",
+    "HaploBox/UISync.lua"
+  ],
+  "unchanged_files": 208,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "profession_progress_follower_access_and_local_visibility_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Profession Advisor overview owns Open/Close Progress and scale/reset controls. Any character can open monitor in Main or Mini, local saved open state default closed (explicit reopen once on migration), trusted party sync or solo saved roster, untrusted fallback own skills only. UI sync transfers layout not visibility; class colors and independent consumer retained.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
