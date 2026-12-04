@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.60",
+  "version": "JB26.3.61",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/f3d2005b21f5f7be77a4bca78c7689c550b0112d/distribution/jcdrbox-mini-visual-fix/output/JCDRbox_JB26.3.60_Mini_Visual_Fix_TEST.zip",
-  "sha256": "5ceabe7013cfd8da59e421ac01a60c9f34311313ae8eee0546fc2d063d346e7a",
-  "notes": "Mini UI Visual Fix: persistent native castbar suppression during Mini idle/casts, restores Main UI; unsupported cast fallback. Nodes Only uses generated transparent terrain mask rather than entire minimap alpha, restores prior observed mask or native fallback, avoids competing mask hooks. Toggle retained. Lua syntax, mask/cast mocks, prior regressions, independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/ff19da43c6f606e391b5bc7b95b143df8a1a4f04/distribution/jcdrbox-profession-class-colors/output/JCDRbox_JB26.3.61_Profession_Class_Colors_TEST.zip",
+  "sha256": "c413377a6a155f755f0a40e5a2700c39623511986350470ea61635388fc2b224",
+  "notes": "Universal Profession Progress class colors: actual character class, native C_ClassColor then custom/RAID colors, GUID-backed identity, neutral fallback and outlined labels. No changes to order, progress, layout, sync or combat bars. Lua syntax, dynamic class/profession tests, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
