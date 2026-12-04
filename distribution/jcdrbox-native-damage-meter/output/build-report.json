@@ -1,0 +1,24 @@
+{
+  "version": "JB26.3.67",
+  "base": "4d91bbd6176f321a344eb14c7c011169e2a1d031",
+  "base_zip": "distribution/jcdrbox-profession-sections/output/JCDRbox_JB26.3.65_Profession_Sections_TEST.zip",
+  "base_sha256": "9cf7a4ded031ab284a95b9ee66dbb243514882446722f84e516bcf4c241d56a5",
+  "sha256": "c690de8a649f87b128b1f53e8223ca620c89955f6bb71719714d5f8eddcc4d1f",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/MiniHeal.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "new_files": [
+    "HaploBox/NativeDamageMeter.lua"
+  ],
+  "unchanged_files": 210,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "native_damage_meter_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Native Blizzard primary session, JCDRbox skin/chrome, optional party snap/width, local settings, unlock-only scale slider. Native combat data, menus and other sessions unchanged. Opt-in, .65 base; .66 not included. Forever ingame OPEN.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
