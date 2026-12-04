@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.65",
+  "version": "JB26.3.67",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/4d91bbd6176f321a344eb14c7c011169e2a1d031/distribution/jcdrbox-profession-sections/output/JCDRbox_JB26.3.65_Profession_Sections_TEST.zip",
-  "sha256": "9cf7a4ded031ab284a95b9ee66dbb243514882446722f84e516bcf4c241d56a5",
-  "notes": "Profession Sections: all primary professions first in team order; secondary professions below in team order with independent collapse, per-character saved state and UI Sync. Hidden secondary skills remain live. Existing colors, movement, layout and whole-window collapse retained. Lua syntax, section ordering/collapse mocks, prior regressions and independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/224545c0aa87fa6ef4d86b694bef3a3993072537/distribution/jcdrbox-native-damage-meter/output/JCDRbox_JB26.3.67_Native_Damage_Meter_TEST.zip",
+  "sha256": "c690de8a649f87b128b1f53e8223ca620c89955f6bb71719714d5f8eddcc4d1f",
+  "notes": "Native Damage Meter: JCDRbox skin/chrome on Blizzard primary session, independent position/scale, optional party snap/width and per-character opt-in, Main/Mini integration. Native measurements and menus retained; enable/disable uses Blizzard meter CVar. Based on verified .65, .66 not included. Lua syntax, native meter mocks, prior regressions, independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
