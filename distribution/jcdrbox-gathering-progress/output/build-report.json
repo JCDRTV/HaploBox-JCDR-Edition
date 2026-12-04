@@ -1,0 +1,26 @@
+{
+  "version": "JB26.3.56",
+  "base": "5a7aa86c57e13d0890305192e1cf892c5c523607",
+  "base_zip": "distribution/jcdrbox-native-xp-style/output/JCDRbox_JB26.3.55_Native_XP_Style_TEST.zip",
+  "base_sha256": "a489e06cc6e96c1671411e7cdec293e94a5c07919af824471285ac50eac082dd",
+  "sha256": "944a9fd26b972d850fd6e0f6c32f247f42a78f5f0f08a9ae84f4277544db84d9",
+  "modified_files": [
+    "HaploBox/ConfigUI.lua",
+    "HaploBox/GatheringPresentation.lua",
+    "HaploBox/HaploBox.toc",
+    "HaploBox/ProfessionGuide/Core.lua",
+    "HaploBox/ProfessionGuide/Data.lua"
+  ],
+  "added_files": [
+    "HaploBox/ProfessionGuide/GatheringProgress.lua"
+  ],
+  "unchanged_files": 204,
+  "lua_5_1_syntax": "PASS",
+  "zip_crc": "PASS",
+  "gathering_monitor_sync_and_leader_mock": "PASS",
+  "icon_size_and_gathering_map_mock": "PASS",
+  "prior_regressions": "PASS",
+  "scope": "Main UI gathering monitor for trusted current party leader or solo, default ON, per-GUID layout and scale; existing skill sync has independent monitor and profession-view consumers, cached rows marked. Larger Mini UI profession icons default 52, adjustable 32-80 UI units, wrap on narrow maps. No change to native node scaling or XP behavior.",
+  "ingame": "OPEN",
+  "manifest": "NOT UPDATED"
+}
