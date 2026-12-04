@@ -1,0 +1,28 @@
+name: JB26.3.56 Gathering Progress candidate
+on:
+  push:
+    branches: ['test/jb26.3.56-gathering-progress']
+    paths:
+      - 'distribution/jcdrbox-gathering-progress/**'
+      - '.github/workflows/jb26-3-56-gathering-progress.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: sudo apt-get update -qq && sudo apt-get install -y lua5.1
+      - run: python3 distribution/jcdrbox-gathering-progress/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JB26.3.56-Gathering-Progress-TEST
+          path: distribution/jcdrbox-gathering-progress/output/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f distribution/jcdrbox-gathering-progress/output/
+          git commit -m "Build verified JB26.3.56 candidate [skip ci]"
+          git push origin HEAD:refs/heads/test/jb26.3.56-gathering-progress
