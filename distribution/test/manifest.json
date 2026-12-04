@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.52",
+  "version": "JB26.3.53",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/ff161e281dbc008181ad7232f2b21f6b23bb1f31/distribution/jcdrbox-universal-menu-access/output/JCDRbox_JB26.3.52_Universal_Menu_Access_TEST.zip",
-  "sha256": "f71898165066d73db8621c21eaa619c608c6a1aa3534c6903647fbfdbd4e86dd",
-  "notes": "Universal leader menu access: Dungeon Loot and Run Guide open on actual party leader or solo. Mixed/unsupported teams get native AtlasLoot browse mode with unscored boss drops and disabled legacy scan actions; approved legacy druid ranking fenced to its supported roster. Full mixed-class Pawn and weapon-set refactor remains open. Lua syntax, menu/browse, assist and universal core mocks, independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/bbd2f744340ad50e3b0e112f5753873ddc9ac51c/distribution/jcdrbox-xp-settings/output/JCDRbox_JB26.3.53_XP_Settings_TEST.zip",
+  "sha256": "e8573f8c373a385a4d29888c987601b20dd223aab3c27728b93f51044c2d1185",
+  "notes": "XP Settings via Quick Menu > UI Layout. Native XP width 25-100%, height 6-48 UI units, full width bottom, restore original. Per-character visibility, numbers/hover, XP chat filter, immersive override, recovered .41 party XP/rested bars default OFF. World-space floating XP and quest-reward text not changed. Lua syntax, XP and prior regression mocks, independent SHA256 PASS; ingame OPEN. STABLE untouched."
 }
