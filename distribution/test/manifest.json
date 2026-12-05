@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "test",
-  "version": "JB26.3.67",
+  "version": "JB26.3.85",
   "addon_folder": "HaploBox",
-  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/224545c0aa87fa6ef4d86b694bef3a3993072537/distribution/jcdrbox-native-damage-meter/output/JCDRbox_JB26.3.67_Native_Damage_Meter_TEST.zip",
-  "sha256": "c690de8a649f87b128b1f53e8223ca620c89955f6bb71719714d5f8eddcc4d1f",
-  "notes": "Native Damage Meter: JCDRbox skin/chrome on Blizzard primary session, independent position/scale, optional party snap/width and per-character opt-in, Main/Mini integration. Native measurements and menus retained; enable/disable uses Blizzard meter CVar. Based on verified .65, .66 not included. Lua syntax, native meter mocks, prior regressions, independent SHA256 PASS; ingame OPEN. STABLE untouched."
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/33408f62cab11bf3abe0fc5982fa895c1ecf28b2/distribution/stable/JCDRbox_JB26.3.85_Party_Frame_Follow_STABLE.zip",
+  "sha256": "3671b2a87d755db544b8beeb277c3cd7e6c17d9a8f9179bfd9bfbdaa66084d6d",
+  "notes": "JCDRbox Base: Party Management and compact Party Frame follow indicator; promoted to STABLE channel on user request. Automated tests passed in development; ingame validation of .85 pending. Only version metadata and README changed from the .85 TEST package."
 }

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "JB26.3.85",
+  "addon_folder": "HaploBox",
+  "zip_url": "https://raw.githubusercontent.com/JCDRTV/HaploBox-JCDR-Edition/33408f62cab11bf3abe0fc5982fa895c1ecf28b2/distribution/stable/JCDRbox_JB26.3.85_Party_Frame_Follow_STABLE.zip",
+  "sha256": "3671b2a87d755db544b8beeb277c3cd7e6c17d9a8f9179bfd9bfbdaa66084d6d",
+  "notes": "JCDRbox Base: Party Management and compact Party Frame follow indicator; promoted to STABLE channel on user request. Automated tests passed in development; ingame validation of .85 pending. Only version metadata and README changed from the .85 TEST package."
+}
